@@ -6,3 +6,4 @@ rain_street 10250422
 hummingbird 10250270
 staircase 10250295
 lightning_city 10250454
+stranger_human 10259503

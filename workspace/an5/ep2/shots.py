@@ -212,3 +212,11 @@ WIN = (" Outside the big window only soft out-of-focus city lights and rain: abs
 # QA lesson (batch 3): "frozen" made the model paint ice and snow (D5, D7, D9, Y11, Y16). Use "time stopped" plus NOICE.
 NOICE = (" Time is stopped, but nothing is icy: normal mild dry weather, no snow, no ice, no frost; people look like ordinary people paused mid-action.")
 # Soles: seated and cross-legged poses kept showing soles (D3, Y8, Y15). Ask for "feet tucked out of view" or frame waist-up.
+# STYLE RULE (Tesh, 29 Nov): everyone except the hero and his twin is a HUMAN in the Ep 1 tribe style
+# (stylised 3D feature-animation humans, natural skin tones), in photoreal worlds. Stranger master is now 10259503.
+REF['s'] = 10259503
+REF['p'] = 10187806   # Ep 1 tribe sheet = style reference for all other people
+PEOPLE = (" All other people are HUMANS drawn in the same stylised 3D feature-animation human style as the tribe reference "
+          "(realistic human proportions, natural skin tones, expressive animated faces), never bean-heads and never brightly coloured skin.")
+STRANGER_H = (" The woman from the stranger reference: an adult human woman with warm light-brown skin, dark curly hair in a loose bun, "
+              "mustard-yellow hooded raincoat over a cream jumper, dark trousers, brown ankle boots.")
