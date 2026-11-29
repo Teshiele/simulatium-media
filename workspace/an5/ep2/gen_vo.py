@@ -5,7 +5,7 @@ K = open('/home/claude/bbc/.key').read().strip(); H = {'xi-api-key': K}
 V = 'VQsuBbuxLjnKBgYLa5sd'; SR = 44100; SEED = 20000; SEP = '\n\n'
 os.chdir('/home/claude/an5/ep2')
 lines = []
-for m in re.finditer(r'^\*\*([a-z_0-9]+)\*\* (.+)$', open('Ep2_script_v2_1.md').read(), re.M):
+for m in re.finditer(r'^\*\*([a-z_0-9]+)\*\* (.+)$', open('Ep2_script_v2_2.md').read(), re.M):
     lines.append([m.group(1), m.group(2).strip()])
 TAG = {'cold_01':'[intrigued]','cold_03':'[dramatic pause]','cold_05':'[serious]','cold_06':'[curious]','welcome':'[warm, confident]',
  'where_01':'[engaging]','sec_01':'[curious]','sec_03':'[excited]','sec_05':'[urgent]','sec_07':'[serious]','sec_08':'[intrigued]',

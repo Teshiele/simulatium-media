@@ -123,7 +123,7 @@
 
 **day_02** You get hungry. Food works: pick up an apple and it's yours, in your time. But nothing new will ever be cooked, grown or delivered.
 
-**day_03** You get tired. But night never comes. The Sun is nailed to the same spot in the sky. Your body clock has nothing to follow.
+**day_03** You get tired. But here, the night never ends. The same dark, the same rain, hour after hour. Your body clock has nothing to follow.
 
 **day_04** And then it gets quiet in a different way.
 
