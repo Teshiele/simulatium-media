@@ -1,0 +1,457 @@
+[
+{
+"id": "C1",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258343,
+"prompt": "The hero reaches lazily for the glass with his right hand and clumsily knocks it; the glass tips off the edge of the table. His twin keeps looking at his phone. Rain on the window, soft room tone. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "C2",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258112,
+"prompt": "He snaps his fingers sharply with his right hand, eyes wide. A crisp finger snap sound, then sudden total silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "C4",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258655,
+"prompt": "Slow dolly across the room. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "C6",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258348,
+"prompt": "He glances down at his watch, then looks up with growing alarm and puts a hand to his throat as if he cannot breathe. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "C7",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258124,
+"prompt": "He narrows his eyes thoughtfully, then the corner of his mouth lifts in a small knowing smile. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "WL1",
+"model": "google_veo_3_1",
+"dur": 8,
+"start": 10258130,
+"prompt": "Very slow push-in on the glowing watch face, the hand perfectly still. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "S2",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258128,
+"prompt": "The light drains away around him until he is almost in darkness; he blinks and gropes forward with open hands, lost. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "S4",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258140,
+"prompt": "Camera drifts slowly through the frozen field of particles. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "S5",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258152,
+"prompt": "He tries to breathe in, chest straining, nothing comes; panic in his eyes, he clutches his chest. Strained silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "S6",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258117,
+"prompt": "He holds his breath with puffed cheeks and stares at his watch, a bead of sweat runs down. Heartbeat sound. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "S7",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258924,
+"prompt": "He sways, eyes fluttering, and slowly sinks to his knees, hands on the floor, feet tucked behind him. Fading heartbeat. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "S9",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258353,
+"prompt": "Colour floods back into the room; he gasps a huge breath of air and looks at his flashing watch in astonishment. A deep whoosh of air. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "S10",
+"model": "google_veo_3_1",
+"dur": 8,
+"start": 10258176,
+"prompt": "He gently touches the frozen arc of water with his right hand; the water he touches comes alive and splashes into his palm while the rest stays frozen. Then he lets a single drop fall from his fingertip; it stops dead in mid-air. Tiny water sounds. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "S12",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258121,
+"prompt": "He admires the hanging drop, then his smile fades and he glances uneasily at his watch. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "N1",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258428,
+"prompt": "He steps out of the doorway into the street and stops, staring in wonder at the rain hanging in the air. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "N2",
+"model": "google_veo_3_1",
+"dur": 8,
+"start": 10259568,
+"prompt": "He walks slowly forward through the frozen rain; drops burst softly as they touch him, every other drop and person stays frozen. Soft tiny splash sounds. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "N5",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258657,
+"prompt": "He leans in slowly to study the frozen hummingbird, a delighted smile spreading, hands clasped behind his back. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "N6",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10250446,
+"prompt": "Very slow crane up from the hero to the curling lip of the wave. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "N7",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258665,
+"prompt": "He gazes up in awe, slowly reaching up with an open right hand toward a hanging droplet. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "N11",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258476,
+"prompt": "Slow orbit around the frozen airliner. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "N13",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258448,
+"prompt": "He checks his watch, then slowly looks up with a puzzled frown, sensing something is wrong. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "O1",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259735,
+"prompt": "He steps over the rope with an exaggerated tiptoe and a cheeky grin. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "O2",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259610,
+"prompt": "He gently turns the frozen man's hat around, then covers his mouth to stifle a laugh. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "O3",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258518,
+"prompt": "Slow crane up and back revealing the endless frozen traffic around the tiny figure. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "O4",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258531,
+"prompt": "He pulls out his phone and taps the screen eagerly, waiting. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "O6",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258536,
+"prompt": "Slow push between the frozen ripples. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "O7",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10259581,
+"prompt": "Slow pull back from the lonely figure to reveal the vast frozen city. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "O8",
+"model": "google_veo_3_1",
+"dur": 8,
+"start": 10259569,
+"prompt": "He gently takes her hand; she blinks and comes to life, staring around at the frozen rain in astonishment, then at him. The rain around them stays frozen. Soft gasp. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "O9",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259567,
+"prompt": "She laughs in wonder and touches a hanging raindrop with her free hand; it bursts. They share a delighted look. Soft laughter. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "O10",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259571,
+"prompt": "He lets go of her hand and she instantly freezes mid-word, completely still. He lowers his hand slowly, his smile fading. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "D1",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259656,
+"prompt": "He picks the apple with his right hand, takes a bite and chews, looking around the frozen shop. Crunch. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "D3",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258956,
+"prompt": "He tosses on the bench, squints at the unmoving sun, then pulls his arm over his eyes in frustration. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "D4",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258724,
+"prompt": "Slow tilt down from the unmoving sun to the silent city. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "D5",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259609,
+"prompt": "He sits hugging his knees, rocking very slightly, eyes distant, his cowlick drooping. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "D7",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259608,
+"prompt": "He whips his head round, wide-eyed, at a flicker in the corner of his eye; nothing there. He swallows. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "D8",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10259705,
+"prompt": "Slow aerial drift over the frozen crowd, following the one moving figure. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "D9",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258889,
+"prompt": "He opens his hand, looks at it, then slowly closes it into a fist, eyes glistening. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "Y1",
+"model": "google_veo_3_1",
+"dur": 8,
+"start": 10259573,
+"prompt": "They walk hand in hand through the frozen rain, chatting and smiling; she gestures with her free open hand as she talks. Soft footsteps. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "Y2",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259576,
+"prompt": "They laugh together on the bench, still holding hands; she wipes a tear of laughter. Soft laughter. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "Y3",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259575,
+"prompt": "His fingers slowly loosen and let go of hers. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "Y4",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259574,
+"prompt": "He steps back from her frozen smiling figure, his face falling, hands dropping limply to his sides. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "Y6",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258723,
+"prompt": "Slow tracking shot alongside the distant walking figure. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "Y7",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258721,
+"prompt": "Slow push following the small figure through the pass. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "Y8",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258918,
+"prompt": "He turns a page and adds the finished book to the tall stack beside him. Page turn. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "Y9",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258735,
+"prompt": "Slow push down the frozen street. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "Y11",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259734,
+"prompt": "He walks along giving friendly open-hand waves to the frozen people as if they were neighbours. Footsteps. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "Y14",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10259733,
+"prompt": "Slow dolly past the frozen ambulance. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "Y15",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258897,
+"prompt": "He raises his hand to snap, hesitates, then slowly lowers it, choosing to wait. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "Y16",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10259739,
+"prompt": "He limps forward on the makeshift crutch, determined. Slow uneven footsteps. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "Y17",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258738,
+"prompt": "He looks at his flashing watch and his expression slowly shifts to realisation. A soft alarm beep. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "T1",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258752,
+"prompt": "He touches his face, studying the older reflection, startled. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "T3",
+"model": "google_veo_3_1",
+"dur": 8,
+"start": 10258755,
+"prompt": "Both turn to look at each other; the older hero's face is weary, the twin's surprised. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "T4",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258902,
+"prompt": "He sits quietly, breathing slowly, looking at the frozen pigeons. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "T5",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258767,
+"prompt": "Slow pull back from the lonely walking figure. The camera moves slowly; NOTHING in the scene moves at all, every object, drop and particle stays perfectly frozen in place."
+},
+{
+"id": "R1",
+"model": "google_veo_3_1",
+"dur": 8,
+"start": 10258740,
+"prompt": "He walks slowly into the room and stops beside the hanging glass, looking at his frozen twin with deep emotion. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "R2",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258742,
+"prompt": "He snaps his fingers with his right hand. Sharp snap, then the room sound rushes back. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "R3",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258745,
+"prompt": "He catches the falling glass with his right hand just before it hits the floor, a little water sloshes. Rain and room sound rush back. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "R4",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258757,
+"prompt": "He glances up from his phone casually, then does a slow double take, his eyes widening in shock. Rain on the window. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "R5",
+"model": "google_veo_3_1",
+"dur": 8,
+"start": 10258746,
+"prompt": "They stare at each other in silence; the older hero gives a small sad smile. Rain on the window, a clock ticking. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "X2",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258741,
+"prompt": "Slow orbit following the satellite across the Earth."
+},
+{
+"id": "X4",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258754,
+"prompt": "Slow tracking shot alongside the space station."
+},
+{
+"id": "X5",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258758,
+"prompt": "They both look at their watches, then at each other, puzzled. Silence. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "X7",
+"model": "google_veo_3_1",
+"dur": 6,
+"start": 10258923,
+"prompt": "He looks down at his feet, then up into the distance with a slow wondering smile. Rain on the window. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "E2",
+"model": "google_veo_3_1",
+"dur": 8,
+"start": 10258759,
+"prompt": "He looks toward the window as the rain grows heavier and heavier, streaming down the glass; he looks worried. Heavy rain building. No speech, no music. The hero's cowlick is a smooth glossy orange cartoon cowlick made of the same skin as his head. Keep both characters' designs exactly as in the start frame. No text appears."
+},
+{
+"id": "E3",
+"model": "minimax_h3_image_to_video",
+"dur": 6,
+"start": 10258749,
+"prompt": "Very slow push towards the window, rain running down the glass."
+}
+]

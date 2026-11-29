@@ -146,3 +146,10 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 | Upload arrived as Unlisted | Check privacy after every Studio upload; set it in the metadata PUT |
 | Channel PUT with brandingSettings plus localizations returned 400 | Send two separate PUTs |
 | Background encodes die when a turn is interrupted | Keep long renders inside an active turn, or restart them |
+
+## Lessons from Ep 2 (29 Nov)
+- Narration must sound like one recording: as few takes as possible (eleven_v3 max 5,000 characters per take, so 2 takes for about 7,800), split at a scene break, keep each take's own pacing inside a section (timeline2.py), add beats only between sections. Direct Isla brightly (curious, intrigued, excited); whispers and "softly" everywhere put viewers to sleep.
+- Veo animates background crowds even when told the world is frozen: freeze_bg.py keeps the acting characters live in a soft box and freezes the rest to the clip's own first frame (alphamerge + overlay; maskedmerge with a gray mask ghosts).
+- H3 animates "frozen" objects and people too: use local keyframe push-ins for frozen scenery.
+- Tracking/walking shots in a frozen world can't be fixed in post: use a keyframe push-in.
+- Short sections: slow the K/G/H shots (up to 3x) before ever slowing acting.

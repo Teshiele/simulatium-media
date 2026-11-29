@@ -1,0 +1,586 @@
+[
+{
+"key": "cold_01",
+"text": "[intrigued] Tonight, you knock a glass off the table.",
+"take": "A",
+"dur": 2.41,
+"ta": 0,
+"tb": 2.41
+},
+{
+"key": "cold_02",
+"text": "You snap your fingers...",
+"take": "A",
+"dur": 1.69,
+"ta": 2.57,
+"tb": 4.26
+},
+{
+"key": "cold_03",
+"text": "[dramatic pause] ...and everything stops.",
+"take": "A",
+"dur": 1.65,
+"ta": 5.03,
+"tb": 6.68
+},
+{
+"key": "cold_04",
+"text": "The water hangs in the air like glass. The clock on the wall forgets how to tick. Outside, a bird is pinned to the sky.",
+"take": "A",
+"dur": 8.72,
+"ta": 7.18,
+"tb": 15.9
+},
+{
+"key": "cold_05",
+"text": "[serious] You have just stopped time. And you have about one minute to live.",
+"take": "A",
+"dur": 4.3,
+"ta": 16.67,
+"tb": 20.97
+},
+{
+"key": "cold_06",
+"text": "[curious] And by the end of this, you'll find out that part of you is already living in slowed time.",
+"take": "A",
+"dur": 5.24,
+"ta": 21.69,
+"tb": 26.93
+},
+{
+"key": "welcome",
+"text": "[warm, confident] Welcome to Simulatium. Every simulation starts with one change to the rules. Tonight, the clock stops... for everyone but you. Now.",
+"take": "A",
+"dur": 11.25,
+"ta": 27.56,
+"tb": 38.81
+},
+{
+"key": "where_01",
+"text": "[engaging] Before the clock stops for good: tell us where you're watching from. We'll find out what time it is there... when time comes back.",
+"take": "A",
+"dur": 8.16,
+"ta": 39.05,
+"tb": 47.21
+},
+{
+"key": "sec_01",
+"text": "[curious] Let's play it the way physics says it would go.",
+"take": "A",
+"dur": 2.83,
+"ta": 47.75,
+"tb": 50.58
+},
+{
+"key": "sec_02",
+"text": "If time truly stopped, light would stop too. Nothing new would reach your eyes. The room wouldn't go dark. You would simply go blind.",
+"take": "A",
+"dur": 9.96,
+"ta": 50.89,
+"tb": 60.85
+},
+{
+"key": "sec_03",
+"text": "[excited] Sound is just air moving, and the air has stopped. So: total silence. Not quiet. Nothing at all.",
+"take": "A",
+"dur": 8.36,
+"ta": 61.22,
+"tb": 69.58
+},
+{
+"key": "sec_04",
+"text": "Then you try to take a breath. Every molecule of air is frozen in place, as solid as a wall. Your lungs pull, and nothing comes.",
+"take": "A",
+"dur": 9.75,
+"ta": 70.02,
+"tb": 79.77
+},
+{
+"key": "sec_05",
+"text": "[urgent] Hold your breath right now. That's your clock. For most people, it's about a minute.",
+"take": "A",
+"dur": 5.5,
+"ta": 80.09,
+"tb": 85.59
+},
+{
+"key": "sec_06",
+"text": "After that, you black out. Within about four minutes, your brain starts to be damaged.",
+"take": "A",
+"dur": 5.5,
+"ta": 85.73,
+"tb": 91.23
+},
+{
+"key": "sec_07",
+"text": "[serious] In real physics, stopping time isn't a superpower. It's a trap.",
+"take": "A",
+"dur": 4.74,
+"ta": 91.44,
+"tb": 96.18
+},
+{
+"key": "sec_08",
+"text": "[intrigued] So the simulation does what simulations do. It patches the rules.",
+"take": "A",
+"dur": 4.98,
+"ta": 96.57,
+"tb": 101.55
+},
+{
+"key": "sec_09",
+"text": "Light, air and sound now move for you. And anything you touch moves in your time... until you let it go.",
+"take": "A",
+"dur": 7.44,
+"ta": 101.78,
+"tb": 109.22
+},
+{
+"key": "sec_10",
+"text": "But the patch has a side effect. You won't notice it for years.",
+"take": "A",
+"dur": 4.09,
+"ta": 109.57,
+"tb": 113.66
+},
+{
+"key": "min_01",
+"text": "[curious] Now step outside.",
+"take": "A",
+"dur": 1.55,
+"ta": 113.97,
+"tb": 115.52
+},
+{
+"key": "min_02",
+"text": "[amazed] Rain hangs in the street like a beaded curtain. Each drop was falling at about thirty kilometres an hour. Now you walk through them, and they burst against your skin.",
+"take": "A",
+"dur": 11.18,
+"ta": 115.96,
+"tb": 127.14
+},
+{
+"key": "min_03",
+"text": "A hummingbird hovers over a flower, its wings caught mid-beat. In real time, they beat dozens of times a second.",
+"take": "A",
+"dur": 8.09,
+"ta": 127.67,
+"tb": 135.76
+},
+{
+"key": "min_04",
+"text": "[awed] On the beach, a wave has frozen as it breaks, a wall of glass taller than a house. You can walk under it.",
+"take": "A",
+"dur": 7.4,
+"ta": 136.12,
+"tb": 143.52
+},
+{
+"key": "min_05",
+"text": "And above you, the sunlight. Light from the Sun takes about eight minutes and twenty seconds to reach us. Right now, eight minutes of sunlight are hanging between here and the Sun, waiting.",
+"take": "A",
+"dur": 12.38,
+"ta": 143.78,
+"tb": 156.16
+},
+{
+"key": "min_06",
+"text": "Over the city, a bolt of lightning hangs like a crack in the sky. In real time, it lasts a fraction of a second. Now you can stand beneath it for as long as you like, and it will never finish striking.",
+"take": "A",
+"dur": 13.79,
+"ta": 156.69,
+"tb": 170.48
+},
+{
+"key": "min_07",
+"text": "High above, an airliner is parked in the clouds, three hundred people mid-sentence, mid-sip, mid-dream.",
+"take": "A",
+"dur": 7.49,
+"ta": 170.95,
+"tb": 178.44
+},
+{
+"key": "min_08",
+"text": "The world clock reads zero. Your clock reads one minute.",
+"take": "A",
+"dur": 4.14,
+"ta": 178.86,
+"tb": 183.0
+},
+{
+"key": "min_09",
+"text": "[uneasy] Then you notice the one thing the patch didn't fix.",
+"take": "A",
+"dur": 3.22,
+"ta": 183.38,
+"tb": 186.6
+},
+{
+"key": "hour_01",
+"text": "[playful] For the first hour, you'd do what anyone would do.",
+"take": "A",
+"dur": 3.22,
+"ta": 187.0,
+"tb": 190.22
+},
+{
+"key": "hour_02",
+"text": "You'd walk into places you're not allowed. You'd move things around, just to see faces later. You'd stand on a motorway between frozen lorries.",
+"take": "A",
+"dur": 9.35,
+"ta": 190.37,
+"tb": 199.72
+},
+{
+"key": "hour_03",
+"text": "Then you'd take out your phone to tell someone.",
+"take": "A",
+"dur": 2.49,
+"ta": 199.88,
+"tb": 202.37
+},
+{
+"key": "hour_04",
+"text": "No signal. Your phone is moving in your time, because you're holding it. But the radio waves out there are frozen in the air. Every message in the world is stuck mid-flight.",
+"take": "A",
+"dur": 11.49,
+"ta": 202.77,
+"tb": 214.26
+},
+{
+"key": "hour_05",
+"text": "You can see eight billion people. And you can't reach a single one.",
+"take": "A",
+"dur": 3.99,
+"ta": 214.69,
+"tb": 218.68
+},
+{
+"key": "hour_06",
+"text": "[intrigued] Unless you touch them.",
+"take": "A",
+"dur": 1.41,
+"ta": 219.08,
+"tb": 220.49
+},
+{
+"key": "hour_07",
+"text": "Take someone's hand, and they move in your time. They blink. They look around at a world that has stopped, and you get to explain.",
+"take": "A",
+"dur": 8.64,
+"ta": 220.77,
+"tb": 229.41
+},
+{
+"key": "hour_08",
+"text": "[sadly] But the moment you let go, they freeze again. Mid-word. Mid-step. And they will remember nothing.",
+"take": "A",
+"dur": 7.17,
+"ta": 230.01,
+"tb": 237.18
+},
+{
+"key": "day_01",
+"text": "By your first day, your body starts to argue with the world.",
+"take": "A",
+"dur": 3.79,
+"ta": 237.73,
+"tb": 241.52
+},
+{
+"key": "day_02",
+"text": "You get hungry. Food works: pick up an apple and it's yours, in your time. But nothing new will ever be cooked, grown or delivered.",
+"take": "A",
+"dur": 9.84,
+"ta": 241.68,
+"tb": 251.52
+},
+{
+"key": "day_03",
+"text": "You get tired. But night never comes. The Sun is nailed to the same spot in the sky. Your body clock has nothing to follow.",
+"take": "A",
+"dur": 8.75,
+"ta": 251.95,
+"tb": 260.7
+},
+{
+"key": "day_04",
+"text": "And then it gets quiet in a different way.",
+"take": "A",
+"dur": 2.36,
+"ta": 261.09,
+"tb": 263.45
+},
+{
+"key": "day_05",
+"text": "[serious] In a famous experiment in the 1950s, students were paid to lie alone in a room with almost nothing to see, hear or touch. It was meant to last six weeks. Not one of them lasted more than seven days. Some began to see things that weren't there.",
+"take": "A",
+"dur": 17.51,
+"ta": 263.92,
+"tb": 281.43
+},
+{
+"key": "day_06",
+"text": "You are alone in a world of eight billion statues. And the only company you can have lasts exactly as long as you hold on.",
+"take": "A",
+"dur": 8.12,
+"ta": 281.89,
+"tb": 290.01
+},
+{
+"key": "day_07",
+"text": "[ominous] And on day forty, you'd make a mistake you can never undo.",
+"take": "A",
+"dur": 3.87,
+"ta": 290.45,
+"tb": 294.32
+},
+{
+"key": "year_01",
+"text": "On day forty, you find someone to hold on to. A stranger in the frozen street. You keep her hand in yours for weeks. You talk, you walk, you laugh.",
+"take": "B",
+"dur": 12.01,
+"ta": 0,
+"tb": 12.01
+},
+{
+"key": "year_02",
+"text": "[sadly] Then you let go. She freezes mid-smile, and she will remember none of it. But her body lived every one of those weeks. You took part of her life, and she will never know where it went.",
+"take": "B",
+"dur": 12.82,
+"ta": 12.69,
+"tb": 25.51
+},
+{
+"key": "sub_01",
+"text": "[warm, playful] If this is messing with your head, subscribe. It gets stranger.",
+"take": "B",
+"dur": 3.82,
+"ta": 26.31,
+"tb": 30.13
+},
+{
+"key": "year_03",
+"text": "So you walk on alone. And for you, every deadline is gone.",
+"take": "B",
+"dur": 4.16,
+"ta": 30.57,
+"tb": 34.73
+},
+{
+"key": "year_04",
+"text": "[excited] You could read every book in a library. Learn a language. Walk the length of a continent, and the world clock would still read zero.",
+"take": "B",
+"dur": 7.96,
+"ta": 35.2,
+"tb": 43.16
+},
+{
+"key": "year_05",
+"text": "The seasons never change. The leaves on the trees never fall. The same clouds hang over the same cities, every day, for a year.",
+"take": "B",
+"dur": 8.68,
+"ta": 43.58,
+"tb": 52.26
+},
+{
+"key": "year_06",
+"text": "You learn to sleep under a Sun that never moves. You learn which streets were mid-rush-hour and which were empty. You start to know the frozen faces like neighbours.",
+"take": "B",
+"dur": 10.42,
+"ta": 52.73,
+"tb": 63.15
+},
+{
+"key": "year_07",
+"text": "[tense] Then one day, you slip on a frozen staircase and something in your leg cracks.",
+"take": "B",
+"dur": 4.29,
+"ta": 63.25,
+"tb": 67.54
+},
+{
+"key": "year_08",
+"text": "What happens now? Every doctor on Earth is a statue. Every ambulance is parked mid-siren. You could snap your fingers and get help... but only by giving up the stopped world.",
+"take": "B",
+"dur": 12.69,
+"ta": 68.04,
+"tb": 80.73
+},
+{
+"key": "year_09",
+"text": "You wait it out. It heals, slowly, crookedly. A year passes for you. Not one second passes for anyone else.",
+"take": "B",
+"dur": 9.05,
+"ta": 81.26,
+"tb": 90.31
+},
+{
+"key": "year_10",
+"text": "[ominous] And that's when you finally notice the side effect.",
+"take": "B",
+"dur": 2.73,
+"ta": 91.21,
+"tb": 93.94
+},
+{
+"key": "cost_00",
+"text": "[intrigued] You stop in front of a shop window... and a stranger looks back at you. Grey in the eyebrows. Lines around the eyes. It's you.",
+"take": "B",
+"dur": 9.01,
+"ta": 94.46,
+"tb": 103.47
+},
+{
+"key": "cost_01",
+"text": "[serious] Every second you spend in stopped time, you still get older.",
+"take": "B",
+"dur": 4.04,
+"ta": 104.09,
+"tb": 108.13
+},
+{
+"key": "cost_02",
+"text": "Say you stopped time for four hours every day. Just to sleep in, or get ahead, or be alone.",
+"take": "B",
+"dur": 5.89,
+"ta": 108.69,
+"tb": 114.58
+},
+{
+"key": "cost_03",
+"text": "After fifty years, you'd have lived an extra eight years that nobody else did.",
+"take": "B",
+"dur": 4.71,
+"ta": 115.2,
+"tb": 119.91
+},
+{
+"key": "cost_04",
+"text": "[dramatic] Your twin would still look fifty. You would look fifty-eight. Same birthday. Different ages.",
+"take": "B",
+"dur": 6.57,
+"ta": 120.33,
+"tb": 126.9
+},
+{
+"key": "cost_05",
+"text": "And it's worse if you stay longer. Stop time for forty years, and you come back old, to a world where nobody has had time to miss you.",
+"take": "B",
+"dur": 8.0,
+"ta": 126.9,
+"tb": 134.9
+},
+{
+"key": "cost_06",
+"text": "[sincere] Stopping time doesn't give you more time. It just gives you time alone.",
+"take": "B",
+"dur": 4.45,
+"ta": 135.73,
+"tb": 140.18
+},
+{
+"key": "restart_01",
+"text": "So you go back to the sofa. You stand under the glass, still hanging where it fell, years ago for you.",
+"take": "B",
+"dur": 6.67,
+"ta": 140.73,
+"tb": 147.4
+},
+{
+"key": "restart_02",
+"text": "[dramatic] You snap your fingers.",
+"take": "B",
+"dur": 1.44,
+"ta": 148.02,
+"tb": 149.46
+},
+{
+"key": "restart_03",
+"text": "And to everyone else, nothing happened. Except, in one blink, you look a little older...",
+"take": "B",
+"dur": 6.55,
+"ta": 150.01,
+"tb": 156.56
+},
+{
+"key": "restart_04",
+"text": "...and one person notices.",
+"take": "B",
+"dur": 1.86,
+"ta": 157.02,
+"tb": 158.88
+},
+{
+"key": "restart_05",
+"text": "[emotional] Your twin. Who was a minute younger than you this morning... and is now years younger.",
+"take": "B",
+"dur": 5.72,
+"ta": 159.45,
+"tb": 165.17
+},
+{
+"key": "twist_01",
+"text": "[intrigued] And here's the strange part. Real twins do drift apart in time. Not in a simulation. Here. Because time already runs at different speeds.",
+"take": "B",
+"dur": 10.57,
+"ta": 166.0,
+"tb": 176.57
+},
+{
+"key": "twist_02",
+"text": "Put one twin's clock in orbit, on a GPS satellite, and it ticks faster than the clock on the ground, by about thirty-eight millionths of a second a day. Small? Without corrections, your phone's map would drift by kilometres every single day.",
+"take": "B",
+"dur": 16.35,
+"ta": 177.03,
+"tb": 193.38
+},
+{
+"key": "twist_03",
+"text": "[excited] It has happened to real twins. Astronaut Scott Kelly spent nearly a year on the space station. His identical twin Mark stayed on Earth. Mark used to be six minutes older than Scott. Now, he says, he's six minutes and a few milliseconds older.",
+"take": "B",
+"dur": 15.94,
+"ta": 194.08,
+"tb": 210.02
+},
+{
+"key": "twist_04",
+"text": "And scientists have measured clocks running faster just thirty centimetres higher. Which means, right now, your head is ageing faster than your feet.",
+"take": "B",
+"dur": 8.74,
+"ta": 210.43,
+"tb": 219.17
+},
+{
+"key": "twist_05",
+"text": "[warm] You can't stop time. But you are already living in it at more than one speed.",
+"take": "B",
+"dur": 4.87,
+"ta": 219.84,
+"tb": 224.71
+},
+{
+"key": "twist_06",
+"text": "[warm, curious] So now you know what it costs. If you could stop time... would you? Tell us below.",
+"take": "B",
+"dur": 6.5,
+"ta": 225.31,
+"tb": 231.81
+},
+{
+"key": "outro_02",
+"text": "[mysterious] Next time: the rain starts... and it never stops.",
+"take": "B",
+"dur": 4.08,
+"ta": 232.37,
+"tb": 236.45
+},
+{
+"key": "outro_01",
+"text": "[confident] Simulation complete.",
+"take": "B",
+"dur": 1.57,
+"ta": 237.07,
+"tb": 238.64
+}
+]

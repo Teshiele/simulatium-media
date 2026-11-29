@@ -1,6 +1,6 @@
-# Simulatium Ep 2: What If You Could Stop Time? (script v2, for Gate B: open loops added)
+# Simulatium Ep 2: What If You Could Stop Time? (script v2.1: engagement prompts, image-first Cost, twist ending on a question, tease before the exit)
 
-**Target:** about 11.5 min (1,259 narration words; Ep 1 paced 1,228 words to 11:22). Tier A keyword: "what if you could stop time", about 483k searches a month.
+**Target:** about 12.5 min (1,360 narration words; Ep 1 paced 1,228 words to 11:22). Tier A keyword: "what if you could stop time", about 483k searches a month.
 
 ## Title options
 1. **What If You Could Stop Time?** (recommended: the exact keyword, and it matches the series pattern)
@@ -44,6 +44,8 @@
 *[Load-in welcome: sigil, rez, beats as in Ep 1.]*
 
 **welcome** Welcome to Simulatium. Every simulation starts with one change to the rules. Tonight, the clock stops… for everyone but you. Now…
+
+**where_01** Before the clock stops for good: tell us where you're watching from. We'll find out what time it is there… when time comes back.
 
 ## CH 1: SECOND ONE. Real physics
 
@@ -139,6 +141,8 @@
 
 *[The hero lets go of the stranger's hand. She freezes. He steps back, stricken. No pointing; his hands drop to his sides.]*
 
+**sub_01** If this is messing with your head, subscribe. It gets stranger.
+
 **year_03** So you walk on alone. And for you, every deadline is gone.
 
 **year_04** You could read every book in a library. Learn a language. Walk the length of a continent, and the world clock would still read zero.
@@ -160,6 +164,8 @@
 **year_10** And that's when you finally notice the side effect.
 
 ## CH 6: THE COST
+
+**cost_00** You stop in front of a shop window… and a stranger looks back at you. Grey in the eyebrows. Lines around the eyes. It's you.
 
 **cost_01** Every second you spend in stopped time, you still get older.
 
@@ -193,23 +199,25 @@
 
 ## CH 8: THE TWIST
 
-**twist_01** And here's the strange part. Twins really do drift apart in time. Time already runs at different speeds. Not in a simulation. Here.
+**twist_01** And here's the strange part. Real twins do drift apart in time. Not in a simulation. Here. Because time already runs at different speeds.
 
-**twist_02** The satellites that run your phone's map have clocks that tick faster than ours, by about thirty-eight millionths of a second a day. Without corrections, your map would drift by kilometres every day.
+**twist_02** Put one twin's clock in orbit, on a GPS satellite, and it ticks faster than the clock on the ground, by about thirty-eight millionths of a second a day. Small? Without corrections, your phone's map would drift by kilometres every single day.
 
-**twist_03** Astronaut Scott Kelly spent nearly a year on the space station. His twin brother Mark says he's now a few milliseconds older than he used to be, compared with Scott.
+**twist_03** It has happened to real twins. Astronaut Scott Kelly spent nearly a year on the space station. His identical twin Mark stayed on Earth. Mark used to be six minutes older than Scott. Now, he says, he's six minutes and a few milliseconds older.
 
 **twist_04** And scientists have measured clocks running faster just thirty centimetres higher. Which means, right now, your head is ageing faster than your feet.
 
 **twist_05** You can't stop time. But you are already living in it at more than one speed.
 
+**twist_06** So now you know what it costs. If you could stop time… would you? Tell us below.
+
 ## OUTRO
 
 *[Exit rez. The sigil fades.]*
 
-**outro_01** Simulation complete.
-
 **outro_02** Next time: the rain starts… and it never stops.
+
+**outro_01** Simulation complete.
 
 ---
 
