@@ -1,4 +1,4 @@
-# Simulatium episode playbook (v1, 29 Nov 2026, distilled from Ep 1 "20,000 Years Ago")
+# Simulatium episode playbook (v1.1, 29 Nov 2026, distilled from Ep 1 "20,000 Years Ago"; 16:9 from Ep 2)
 
 The standard is world-class Hollywood-documentary quality. Every video is treated as if its KPI is to go viral from upload one.
 Work through the stages in order. Each one ends in a **gate**; don't start the next stage until it passes.
@@ -35,7 +35,7 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 ## 3. Visual production (Atlabs)
 - **Masters first:** hero master 10181212, expressions 10181219, hide-cloak 10190061, tribe sheet 10187806, sleeping wrist 10199780, cave lion (maneless) 10242194.
   - Make a master for **every recurring creature or character** before any shots, then use it as the reference everywhere.
-- **Keyframes:** nano_banana_pro (21:9 for the episode, 9:16 for Shorts, 2K) with reference ids. Prompt blocks live in `workspace/an5/ep/shots.py` (HERO, CLOAK, ST/STW…).
+- **Keyframes:** nano_banana_pro (**16:9** for the episode from Ep 2, 9:16 for Shorts, 2K) with reference ids. Prompt blocks live in `workspace/an5/ep/shots.py` (HERO, CLOAK, ST/STW…).
 - **Motion:**
   - **Veo 3.1** for acting: 42/56 credits for 6/8 s; 1080p; generate_audio for ambience. It supports an end frame (used for loops).
   - **MiniMax H3 2K** for scenery: 4 credits per second.
@@ -52,7 +52,8 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 ## 4. Edit and build (`workspace/an5/ep`)
 - `edl.py` holds the sections as (shot, clip, in, out, transition, extras).
 - `build_ep.py <section>` renders each section chunk. Per-shot grade, tail handles so crossfades are covered, ambience placed per segment, chunk audio level-matched.
-- **Native 2.39:1 (1920×804) with no baked letterbox.** The bug sits inside the picture.
+- **From Ep 2: full-frame 16:9 (1920×1080 build, 3840×2160 upload), no letterbox bars.** Ep 1's 2.39:1 frame made YouTube disable end screens ("unsupported aspect ratio"), and YouTube advises against baked bars. Keep the film look through lighting and grade. The bug sits inside the picture.
+- **End screen:** reserve the last 20 s for 4 end-screen elements (Subscribe, Best for viewer, playlist, next episode), and keep the picture calm there.
 - `simbuild.py` builds the load-in insert with the sigil tracked on the watch display (connected-component mask), then the grid rez and HUD.
   - The insert length X follows from the welcome's length.
 - `simexit.py` builds the exit rez.
@@ -92,7 +93,7 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 - Check them at phone size. Lead with the strongest; Tesh runs Test & Compare with the other two.
 
 ## 8. Shorts, 3–4 per episode (`workspace/an5/shorts`)
-- **Native 9:16 footage.** New keyframes plus Veo/H3, never crops of the 2.39:1 frames. About 290 credits per Short.
+- **Native 9:16 footage.** New keyframes plus Veo/H3, never crops of the episode frames. About 290 credits per Short.
 - **Structure:**
   - a hook in the first second;
   - a new beat every 2–4 s;
@@ -111,7 +112,7 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
   - the format line first ("Simulatium runs real-science simulations, and you're the one inside them.");
   - hook paragraph; chapters; sources; comment prompt; language line; hashtags.
 - **Tags** (≤480 characters) across the audience clusters: what-if and science explainers · nature documentaries · survival and bushcraft · prehistory and anthropology · ancestry and DNA · animation · games. **Never misleading tags** (no ASMR unless it is ASMR).
-- **Episode upload master:** 4K HEVC 3840×1608, about 5.5 Mbps, ≤500 MB (chat file limit). YouTube gives uploads of 1440p and above its better codec. Tesh uploads it in Studio as Private (the Atlabs CDN caps at 200 MB).
+- **Episode upload master:** 4K HEVC **3840×2160**, ≤4.3 Mbps for an 11-min film (about 350 MiB). The chat file limit is **below 440 MiB** (a 462 MB file was refused). Encode in about 85 s segments in the foreground and join them with -c copy (`workspace/an5/ep/out/hseg/enc.sh`). YouTube gives uploads of 1440p and above its better codec. Tesh uploads it in Studio as Private (the Atlabs CDN caps at 200 MB).
 - **Shorts:** host on the Atlabs CDN, upload via Zapier `upload_video`, private.
 - **One PUT for all metadata:** `videos?part=snippet,localizations,status`, including `containsSyntheticMedia: true`.
 - Thumbnail via Zapier; add the video to its playlists.
@@ -140,5 +141,8 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 | Lion had a mane | Maneless master reference for every lion shot |
 | Disk full corrupted the audio | Keep ≥1 GB free; verify the master decodes cleanly |
 | alimiter auto level raised loudness | `level=disabled` |
-| 991 MB master couldn't be sent | 4K HEVC about 5.5 Mbps, ≤500 MB |
+| 991 MB master couldn't be sent | 4K HEVC ≤4.3 Mbps, about 350 MiB (limit is below 440 MiB) |
+| End screen disabled: "unsupported aspect ratio" (2.39:1) | 16:9 full frame from Ep 2; Ep 1 uses Cards instead |
+| Upload arrived as Unlisted | Check privacy after every Studio upload; set it in the metadata PUT |
+| Channel PUT with brandingSettings plus localizations returned 400 | Send two separate PUTs |
 | Background encodes die when a turn is interrupted | Keep long renders inside an active turn, or restart them |
