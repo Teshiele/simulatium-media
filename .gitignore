@@ -1,0 +1,13 @@
+*.key
+.key
+*.mp4
+*.mov
+*.wav
+*.flac
+*.pcm
+*.m4a
+*.mp3
+*.zip
+*.png
+*.jpg
+__pycache__/

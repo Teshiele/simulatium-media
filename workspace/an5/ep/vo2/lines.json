@@ -1,0 +1,752 @@
+[
+{
+"key": "l1",
+"text": "[softly] Tonight, you fall asleep on your sofa like any other night.",
+"out": "/home/claude/an5/co2/aud2/l1.wav",
+"win": 7.4,
+"take": "A",
+"dur": 3.79,
+"tempo": 1.0,
+"over": -3.61
+},
+{
+"key": "welcome",
+"text": "[softly, intimate] Welcome to Simulatium. Every simulation runs on real science. [pause] This one starts... [whispers] now.",
+"out": "sim/welcome.wav",
+"win": 8.6,
+"take": "A",
+"dur": 8.46,
+"tempo": 1.0,
+"over": -0.14
+},
+{
+"key": "l2",
+"text": "[hushed] But when you open your eyes...",
+"out": "/home/claude/an5/co2/aud2/l2.wav",
+"win": 3.0999999999999988,
+"take": "A",
+"dur": 1.72,
+"tempo": 1.0,
+"over": -1.38
+},
+{
+"key": "l3",
+"text": "[awed, quietly] You're in your pyjamas in the snow 20,000 years before you were born.",
+"out": "/home/claude/an5/co2/aud2/l3.wav",
+"win": 19.41666666666667,
+"take": "A",
+"dur": 5.76,
+"tempo": 1.0,
+"over": -13.66
+},
+{
+"key": "l4",
+"text": "[slow, reverent] No roads, no houses, nobody who speaks your language, just the wind and them.",
+"out": "/home/claude/an5/co2/aud2/l4.wav",
+"win": 10.200000000000001,
+"take": "A",
+"dur": 7.44,
+"tempo": 1.0,
+"over": -2.76
+},
+{
+"key": "l5",
+"text": "[low, serious] Most people dropped here wouldn't see tomorrow's sunrise.",
+"out": "/home/claude/an5/co2/aud2/l5.wav",
+"win": 3.850000000000004,
+"take": "A",
+"dur": 2.97,
+"tempo": 1.0,
+"over": -0.88
+},
+{
+"key": "l6",
+"text": "[warm, determined] But you're going to try, and the clock on your wrist has just started.",
+"out": "/home/claude/an5/co2/aud2/l6.wav",
+"win": 9.5,
+"take": "A",
+"dur": 4.25,
+"tempo": 1.0,
+"over": -5.25
+},
+{
+"key": "promise_00",
+"text": "[softly] By the end of this, you'll know exactly how long you'd last.",
+"out": "vo2/promise_00.wav",
+"win": 4.487999999999997,
+"take": "B",
+"dur": 3.79,
+"tempo": 1.0,
+"over": -0.7
+},
+{
+"key": "promise_01",
+"text": "[intrigued, quietly] And you'll find out something about yourself... that's true right now.",
+"out": "vo2/promise_01.wav",
+"win": 8.978999999999996,
+"take": "B",
+"dur": 4.79,
+"tempo": 1.0,
+"over": -4.19
+},
+{
+"key": "where_00",
+"text": "[calm, wonder] This is the coldest the planet has been in a hundred thousand years.",
+"out": "vo2/where_00.wav",
+"win": 5.8210000000000095,
+"take": "B",
+"dur": 4.05,
+"tempo": 1.0,
+"over": -1.77
+},
+{
+"key": "where_01",
+"text": "Ice three kilometres thick buries Canada and northern Europe. So much ocean is locked inside it, the sea has dropped a hundred and twenty-five metres.",
+"out": "vo2/where_01.wav",
+"win": 11.254999999999992,
+"take": "B",
+"dur": 10.24,
+"tempo": 1.0,
+"over": -1.01
+},
+{
+"key": "where_02",
+"text": "You could walk from London to Paris. From Siberia to Alaska.",
+"out": "vo2/where_02.wav",
+"win": 5.665000000000004,
+"take": "B",
+"dur": 4.24,
+"tempo": 1.0,
+"over": -1.43
+},
+{
+"key": "where_03",
+"text": "On the ice sheet, you'd last hours. In the tropics, maybe a night. [low] But you've woken up here: the mammoth steppe.",
+"out": "vo2/where_03.wav",
+"win": 9.58199999999999,
+"take": "B",
+"dur": 9.33,
+"tempo": 1.0,
+"over": -0.25
+},
+{
+"key": "where_04",
+"text": "[light, inviting] Where are you watching from? Tell us in the comments, and we'll tell you if you'd have made it through the first night.",
+"out": "vo2/where_04.wav",
+"win": 7.650000000000003,
+"take": "B",
+"dur": 5.37,
+"tempo": 1.0,
+"over": -2.28
+},
+{
+"key": "where_05",
+"text": "[low, ominous] Because somewhere out there... something has already noticed you.",
+"out": "vo2/where_05.wav",
+"win": 7.820000000000005,
+"take": "B",
+"dur": 4.03,
+"tempo": 1.0,
+"over": -3.79
+},
+{
+"key": "minutes_00",
+"text": "[tense] Minute three. Your body has already made a decision without you.",
+"out": "vo2/minutes_00.wav",
+"win": 4.683000000000004,
+"take": "B",
+"dur": 4.33,
+"tempo": 1.0,
+"over": -0.35
+},
+{
+"key": "minutes_01",
+"text": "To protect your heart and your brain, it's pulling the blood out of your hands and feet.",
+"out": "vo2/minutes_01.wav",
+"win": 5.702999999999986,
+"take": "B",
+"dur": 4.93,
+"tempo": 1.0,
+"over": -0.77
+},
+{
+"key": "minutes_02",
+"text": "Then the wind finds you.",
+"out": "vo2/minutes_02.wav",
+"win": 2.2800000000000127,
+"take": "B",
+"dur": 1.75,
+"tempo": 1.0,
+"over": -0.53
+},
+{
+"key": "minutes_03",
+"text": "[urgent] At minus twenty, a thirty-kilometre-an-hour wind feels like minus thirty-three. Frostbite can start in under half an hour.",
+"out": "vo2/minutes_03.wav",
+"win": 9.228999999999996,
+"take": "B",
+"dur": 8.74,
+"tempo": 1.0,
+"over": -0.49
+},
+{
+"key": "minutes_04",
+"text": "Rule one of survival: get out of the wind.",
+"out": "vo2/minutes_04.wav",
+"win": 4.108999999999992,
+"take": "B",
+"dur": 3.24,
+"tempo": 1.0,
+"over": -0.87
+},
+{
+"key": "minutes_05",
+"text": "[relieved, softly] And for the first time since you woke up... you can feel your fingers.",
+"out": "vo2/minutes_05.wav",
+"win": 6.121000000000021,
+"take": "B",
+"dur": 4.47,
+"tempo": 1.0,
+"over": -1.65
+},
+{
+"key": "minutes_06",
+"text": "[ominous] But the light is already going.",
+"out": "vo2/minutes_06.wav",
+"win": 5.493999999999983,
+"take": "B",
+"dur": 1.7,
+"tempo": 1.0,
+"over": -3.79
+},
+{
+"key": "night_00",
+"text": "[tense] Hour three. The sun is gone, and the temperature drops another ten degrees.",
+"out": "vo2/night_00.wav",
+"win": 6.6890000000000045,
+"take": "C",
+"dur": 5.13,
+"tempo": 1.0,
+"over": -1.56
+},
+{
+"key": "night_01",
+"text": "You need fire.",
+"out": "vo2/night_01.wav",
+"win": 2.5100000000000025,
+"take": "C",
+"dur": 1.23,
+"tempo": 1.0,
+"over": -1.28
+},
+{
+"key": "night_02",
+"text": "People here could make it from almost nothing: a spinning stick against dry wood, or flint struck against a stone called pyrite.",
+"out": "vo2/night_02.wav",
+"win": 10.111,
+"take": "C",
+"dur": 8.08,
+"tempo": 1.0,
+"over": -2.03
+},
+{
+"key": "night_03",
+"text": "[wry] In the movies, it takes seconds. For you, it takes an hour of spinning... two blisters... one thin thread of smoke... [flat] and then nothing.",
+"out": "vo2/night_03.wav",
+"win": 12.043999999999993,
+"take": "C",
+"dur": 10.3,
+"tempo": 1.0,
+"over": -1.74
+},
+{
+"key": "night_04",
+"text": "So you do what survival experts do. You stuff dry grass inside your pyjamas. It traps air, like a duvet.",
+"out": "vo2/night_04.wav",
+"win": 9.406000000000017,
+"take": "C",
+"dur": 7.72,
+"tempo": 1.0,
+"over": -1.69
+},
+{
+"key": "night_05",
+"text": "Then you dig into a snowdrift. Snow is mostly trapped air. Inside a snow hole, it can stay near zero, even when it's minus thirty outside.",
+"out": "vo2/night_05.wav",
+"win": 11.729999999999972,
+"take": "C",
+"dur": 9.82,
+"tempo": 1.0,
+"over": -1.91
+},
+{
+"key": "night_06",
+"text": "[hushed] It is the longest night of your life.",
+"out": "vo2/night_06.wav",
+"win": 3.7900000000000036,
+"take": "C",
+"dur": 2.4,
+"tempo": 1.0,
+"over": -1.39
+},
+{
+"key": "night_07",
+"text": "[warm, relieved] But at sunrise... you're still here.",
+"out": "vo2/night_07.wav",
+"win": 3.97200000000002,
+"take": "C",
+"dur": 2.53,
+"tempo": 1.0,
+"over": -1.44
+},
+{
+"key": "night_08",
+"text": "[intrigued] And on the horizon... a thin line of smoke. Smoke means fire. And fire means people.",
+"out": "vo2/night_08.wav",
+"win": 10.92799999999998,
+"take": "C",
+"dur": 7.15,
+"tempo": 1.0,
+"over": -3.78
+},
+{
+"key": "days_00",
+"text": "[weary] Day three. You've walked towards the smoke for two days, and your body is running on empty.",
+"out": "vo2/days_00.wav",
+"win": 8.405000000000012,
+"take": "C",
+"dur": 5.51,
+"tempo": 1.0,
+"over": -2.9
+},
+{
+"key": "days_01",
+"text": "In this cold, you burn three and a half thousand calories a day. You've eaten nothing.",
+"out": "vo2/days_01.wav",
+"win": 7.752000000000021,
+"take": "C",
+"dur": 5.16,
+"tempo": 1.0,
+"over": -2.59
+},
+{
+"key": "days_02",
+"text": "You're thirsty, but you don't eat the snow. Melting it inside you would cost heat you don't have.",
+"out": "vo2/days_02.wav",
+"win": 8.718999999999948,
+"take": "C",
+"dur": 5.9,
+"tempo": 1.0,
+"over": -2.82
+},
+{
+"key": "days_03",
+"text": "[frustrated] And all around you... food. Reindeer. Wild horses. Bison. Mammoths heavier than a truck. But without a spear, none of it is yours.",
+"out": "vo2/days_03.wav",
+"win": 14.074000000000023,
+"take": "C",
+"dur": 11.05,
+"tempo": 1.0,
+"over": -3.02
+},
+{
+"key": "days_04",
+"text": "Then you find it. A bison. Half eaten. Still warm.",
+"out": "vo2/days_04.wav",
+"win": 6.081000000000029,
+"take": "C",
+"dur": 4.45,
+"tempo": 1.0,
+"over": -1.63
+},
+{
+"key": "days_05",
+"text": "Most people would go for the meat. But lean meat alone won't keep you alive out here. What your body needs is fat.",
+"out": "vo2/days_05.wav",
+"win": 9.684999999999956,
+"take": "C",
+"dur": 7.6,
+"tempo": 1.0,
+"over": -2.08
+},
+{
+"key": "days_06",
+"text": "So you crack open the bones... and eat the marrow. Pure fuel.",
+"out": "vo2/days_06.wav",
+"win": 8.249000000000034,
+"take": "C",
+"dur": 4.65,
+"tempo": 1.0,
+"over": -3.6
+},
+{
+"key": "days_07",
+"text": "[slow, whispering] And then it hits you. Whatever killed this bison... is still here.",
+"out": "vo2/days_07.wav",
+"win": 8.42199999999998,
+"take": "C",
+"dur": 4.61,
+"tempo": 1.0,
+"over": -3.81
+},
+{
+"key": "lion_00",
+"text": "[barely a whisper] A cave lion. Bigger than any lion alive today.",
+"out": "vo2/lion_00.wav",
+"win": 5.586000000000024,
+"take": "D",
+"dur": 3.83,
+"tempo": 1.0,
+"over": -1.76
+},
+{
+"key": "lion_01",
+"text": "[tense, measured] Every instinct tells you to run. Don't. To a lion, running is what prey does.",
+"out": "vo2/lion_01.wav",
+"win": 9.03299999999997,
+"take": "D",
+"dur": 6.77,
+"tempo": 1.0,
+"over": -2.26
+},
+{
+"key": "lion_02",
+"text": "So you do the hardest thing in the world. You stand tall. You make yourself big. And you step back. Slowly.",
+"out": "vo2/lion_02.wav",
+"win": 9.68599999999999,
+"take": "D",
+"dur": 9.726,
+"tempo": 1.06,
+"over": 0.04
+},
+{
+"key": "lion_03",
+"text": "[exhales, relieved] The lion watches... and goes back to its kill. It already ate last night.",
+"out": "vo2/lion_03.wav",
+"win": 8.328000000000042,
+"take": "D",
+"dur": 6.41,
+"tempo": 1.0,
+"over": -1.92
+},
+{
+"key": "lion_04",
+"text": "[warm, direct] If you're still alive at this point, you're doing better than most people would. Stay with me... and subscribe. Because what happens next is where it gets strange.",
+"out": "vo2/lion_04.wav",
+"win": 13.983999999999991,
+"take": "D",
+"dur": 10.69,
+"tempo": 1.0,
+"over": -3.29
+},
+{
+"key": "tribe_00",
+"text": "[tense] Week three. You reach the smoke.",
+"out": "vo2/tribe_00.wav",
+"win": 4.388999999999965,
+"take": "D",
+"dur": 2.66,
+"tempo": 1.0,
+"over": -1.73
+},
+{
+"key": "tribe_01",
+"text": "Twenty-five people. Tents of hide. Children. A fire.",
+"out": "vo2/tribe_01.wav",
+"win": 7.10500000000003,
+"take": "D",
+"dur": 4.78,
+"tempo": 1.0,
+"over": -2.33
+},
+{
+"key": "tribe_02",
+"text": "They might be the only humans for a hundred kilometres. In this world, there are fewer people on the whole planet than live in one big city today.",
+"out": "vo2/tribe_02.wav",
+"win": 11.57099999999998,
+"take": "D",
+"dur": 8.84,
+"tempo": 1.0,
+"over": -2.73
+},
+{
+"key": "tribe_03",
+"text": "[tense, quiet] Walking into their camp is the most dangerous thing you've done yet. You don't know a single word of their language. Nobody alive today does.",
+"out": "vo2/tribe_03.wav",
+"win": 10.136000000000035,
+"take": "D",
+"dur": 8.57,
+"tempo": 1.0,
+"over": -1.57
+},
+{
+"key": "tribe_04",
+"text": "So you keep your hands open. You sit at a distance. You smile. And you offer the only thing you have: the marrow bones you saved.",
+"out": "vo2/tribe_04.wav",
+"win": 11.885000000000002,
+"take": "D",
+"dur": 9.62,
+"tempo": 1.0,
+"over": -2.27
+},
+{
+"key": "tribe_05",
+"text": "[warm] Sharing food means the same thing in every human culture. They let you stay.",
+"out": "vo2/tribe_05.wav",
+"win": 6.947999999999991,
+"take": "D",
+"dur": 5.21,
+"tempo": 1.0,
+"over": -1.74
+},
+{
+"key": "tribe_06",
+"text": "[wry] Within a week, you learn the truth. You are the least useful person in this camp.",
+"out": "vo2/tribe_06.wav",
+"win": 7.3399999999999865,
+"take": "D",
+"dur": 5.84,
+"tempo": 1.0,
+"over": -1.5
+},
+{
+"key": "tribe_07",
+"text": "You can't sew; they have needles made of bone. You can't make a spear. You can't track an animal. [amused] Kira is six... and she's better at surviving than you are.",
+"out": "vo2/tribe_07.wav",
+"win": 15.656000000000017,
+"take": "D",
+"dur": 11.01,
+"tempo": 1.0,
+"over": -4.65
+},
+{
+"key": "wound_00",
+"text": "[serious] Then, on a hunt, the hunter who first raised his spear at you is gashed open by a horn.",
+"out": "vo2/wound_00.wav",
+"win": 8.398999999999955,
+"take": "E",
+"dur": 6.11,
+"tempo": 1.0,
+"over": -2.29
+},
+{
+"key": "wound_01",
+"text": "Days later, the wound is red and hot. The elders shake their heads. Out here, a wound like this kills.",
+"out": "vo2/wound_01.wav",
+"win": 10.384000000000025,
+"take": "E",
+"dur": 9.23,
+"tempo": 1.0,
+"over": -1.15
+},
+{
+"key": "wound_02",
+"text": "[intrigued] But you know one thing nobody else on Earth knows yet: germs.",
+"out": "vo2/wound_02.wav",
+"win": 6.387000000000012,
+"take": "E",
+"dur": 4.6,
+"tempo": 1.0,
+"over": -1.79
+},
+{
+"key": "wound_03",
+"text": "You can't boil water in a wooden bowl. But you can heat stones in the fire and drop them into water in a hide pouch, until it boils.",
+"out": "vo2/wound_03.wav",
+"win": 10.801999999999975,
+"take": "E",
+"dur": 8.53,
+"tempo": 1.0,
+"over": -2.27
+},
+{
+"key": "wound_04",
+"text": "You clean the wound. You keep it covered. You wash your hands. And you wait.",
+"out": "vo2/wound_04.wav",
+"win": 7.274999999999989,
+"take": "E",
+"dur": 5.51,
+"tempo": 1.0,
+"over": -1.76
+},
+{
+"key": "wound_05",
+"text": "[warm, relieved] He lives. And from that day, you're not a stranger anymore.",
+"out": "vo2/wound_05.wav",
+"win": 6.962000000000001,
+"take": "E",
+"dur": 4.35,
+"tempo": 1.0,
+"over": -2.61
+},
+{
+"key": "wound_06",
+"text": "Right now, in southern China, people are making the oldest cooking pots ever found. You'd love to invent farming too. You can't: there's too little carbon dioxide in the air, and the climate swings too wildly. Farming is eight thousand years away.",
+"out": "vo2/wound_06.wav",
+"win": 18.79499999999997,
+"take": "E",
+"dur": 17.12,
+"tempo": 1.0,
+"over": -1.67
+},
+{
+"key": "wound_07",
+"text": "[ominous] And now the real test is coming. Winter.",
+"out": "vo2/wound_07.wav",
+"win": 6.061000000000104,
+"take": "E",
+"dur": 3.55,
+"tempo": 1.0,
+"over": -2.51
+},
+{
+"key": "years_00",
+"text": "[tense] The storms come. Weeks of darkness, wind and hunger.",
+"out": "vo2/years_00.wav",
+"win": 5.947999999999934,
+"take": "F",
+"dur": 4.93,
+"tempo": 1.0,
+"over": -1.02
+},
+{
+"key": "years_01",
+"text": "[warm] You survive, because the camp survives together. Nobody survives the ice age alone.",
+"out": "vo2/years_01.wav",
+"win": 7.383999999999969,
+"take": "F",
+"dur": 6.1,
+"tempo": 1.0,
+"over": -1.28
+},
+{
+"key": "years_02",
+"text": "Year three. [warm] The hunter hands you a spear of your own.",
+"out": "vo2/years_02.wav",
+"win": 5.0590000000000375,
+"take": "F",
+"dur": 4.59,
+"tempo": 1.0,
+"over": -0.47
+},
+{
+"key": "years_03",
+"text": "So how long could you really last?",
+"out": "vo2/years_03.wav",
+"win": 3.3879999999999884,
+"take": "F",
+"dur": 2.5,
+"tempo": 1.0,
+"over": -0.89
+},
+{
+"key": "years_04",
+"text": "Most people think hunter-gatherers all died at thirty. They didn't. That average is dragged down by how many children died young.",
+"out": "vo2/years_04.wav",
+"win": 10.179000000000041,
+"take": "F",
+"dur": 9.1,
+"tempo": 1.0,
+"over": -1.08
+},
+{
+"key": "years_05",
+"text": "Make it to adulthood, and you had a real chance of seeing sixty... even seventy.",
+"out": "vo2/years_05.wav",
+"win": 6.33900000000001,
+"take": "F",
+"dur": 6.17,
+"tempo": 1.0,
+"over": -0.17
+},
+{
+"key": "years_06",
+"text": "[measured] So here's your final score. Wake up on the ice: a few hours. Alone on the steppe: a night, maybe two. [warm, building] Find people, and earn your place: years. Maybe a lifetime.",
+"out": "vo2/years_06.wav",
+"win": 14.829999999999995,
+"take": "F",
+"dur": 15.292,
+"tempo": 1.06,
+"over": 0.46
+},
+{
+"key": "years_07",
+"text": "[mysterious] But if you stay... something strange happens.",
+"out": "vo2/years_07.wav",
+"win": 5.5310000000000175,
+"take": "F",
+"dur": 3.61,
+"tempo": 1.0,
+"over": -1.92
+},
+{
+"key": "twist_00",
+"text": "You stay. You have children. They have children. Twenty thousand years is about eight hundred generations.",
+"out": "vo2/twist_00.wav",
+"win": 10.748999999999977,
+"take": "F",
+"dur": 9.44,
+"tempo": 1.0,
+"over": -1.31
+},
+{
+"key": "twist_01",
+"text": "In 2004, scientists Rohde, Olson and Chang worked out something astonishing.",
+"out": "vo2/twist_01.wav",
+"win": 8.998999999999977,
+"take": "F",
+"dur": 6.74,
+"tempo": 1.0,
+"over": -2.26
+},
+{
+"key": "twist_02",
+"text": "Go back far enough, somewhere between five and fifteen thousand years, and every person alive is either an ancestor of nobody alive today... or an ancestor of everyone.",
+"out": "vo2/twist_02.wav",
+"win": 13.963000000000033,
+"take": "F",
+"dur": 13.62,
+"tempo": 1.0,
+"over": -0.34
+},
+{
+"key": "twist_03",
+"text": "[awed, building] You went back twenty thousand years. If your family line survives... you become an ancestor of all eight point two billion people alive today.",
+"out": "vo2/twist_03.wav",
+"win": 17.07099999999998,
+"take": "F",
+"dur": 13.41,
+"tempo": 1.0,
+"over": -3.66
+},
+{
+"key": "twist_04",
+"text": "[whispers] Including... you.",
+"out": "vo2/twist_04.wav",
+"win": 5.779999999999927,
+"take": "F",
+"dur": 2.65,
+"tempo": 1.0,
+"over": -3.13
+},
+{
+"key": "end_00",
+"text": "[softly, intrigued] Next time... the clock doesn't count up. [pause] It stops.",
+"out": "vo2/end_00.wav",
+"win": 6.186000000000104,
+"take": "F",
+"dur": 5.24,
+"tempo": 1.0,
+"over": -0.95
+},
+{
+"key": "end_01",
+"text": "[warm] How long would you have lasted? Hours, a night, or a lifetime? Tell us below.",
+"out": "vo2/end_01.wav",
+"win": 10.013999999999964,
+"take": "F",
+"dur": 7.55,
+"tempo": 1.0,
+"over": -2.46
+}
+]

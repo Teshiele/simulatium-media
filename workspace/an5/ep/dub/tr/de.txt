@@ -1,0 +1,75 @@
+l1|[softly] Heute Abend schläfst du auf deinem Sofa ein, wie an jedem anderen Abend.
+welcome|[softly, intimate] Willkommen bei Simulatium. Jede Simulation beruht auf echter Wissenschaft. [pause] Diese beginnt... [whispers] jetzt.
+l2|[hushed] Doch als du die Augen öffnest...
+l3|[awed, quietly] Du stehst im Schlafanzug im Schnee, zwanzigtausend Jahre vor deiner Geburt.
+l4|[slow, reverent] Keine Straßen, keine Häuser, niemand, der deine Sprache spricht. Nur der Wind... und sie.
+l5|[low, serious] Die meisten würden den nächsten Sonnenaufgang nicht erleben.
+l6|[warm, determined] Aber du wirst es versuchen. Und die Uhr an deinem Handgelenk läuft gerade los.
+promise_00|[softly] Am Ende weißt du genau, wie lange du durchhalten würdest.
+promise_01|[intrigued, quietly] Und du erfährst etwas über dich... das genau jetzt wahr ist.
+where_00|[calm, wonder] So kalt war es auf der Erde seit hunderttausend Jahren nicht.
+where_01|Drei Kilometer dickes Eis bedeckt Kanada und Nordeuropa. Darin ist so viel Wasser gebunden, dass der Meeresspiegel um hundertfünfundzwanzig Meter gesunken ist.
+where_02|Du könntest von London nach Paris laufen. Von Sibirien nach Alaska.
+where_03|Auf dem Eis hieltest du Stunden durch. In den Tropen vielleicht eine Nacht. [low] Aber du bist hier aufgewacht: in der Mammutsteppe.
+where_04|[light, inviting] Von wo aus schaust du zu? Schreib es in die Kommentare, und wir sagen dir, ob du die erste Nacht überstanden hättest.
+where_05|[low, ominous] Denn irgendwo da draußen... hat dich etwas schon bemerkt.
+minutes_00|[tense] Minute drei. Dein Körper hat schon ohne dich entschieden.
+minutes_01|Um Herz und Gehirn zu schützen, zieht er das Blut aus deinen Händen und Füßen ab.
+minutes_02|Dann findet dich der Wind.
+minutes_03|[urgent] Bei minus zwanzig fühlt sich ein Wind mit dreißig Kilometern pro Stunde an wie minus dreiunddreißig. Erfrierungen können in unter einer halben Stunde beginnen.
+minutes_04|Regel Nummer eins: Raus aus dem Wind.
+minutes_05|[relieved, softly] Und zum ersten Mal seit dem Aufwachen... spürst du deine Finger.
+minutes_06|[ominous] Aber das Licht schwindet schon.
+night_00|[tense] Stunde drei. Die Sonne ist weg, und die Temperatur fällt um weitere zehn Grad.
+night_01|Du brauchst Feuer.
+night_02|Die Menschen hier konnten es fast aus dem Nichts machen: ein Stab, der auf trockenem Holz quirlt, oder Feuerstein, geschlagen auf einen Stein namens Pyrit.
+night_03|[wry] Im Film dauert es Sekunden. Bei dir: eine Stunde Quirlen... zwei Blasen... ein dünner Rauchfaden... [flat] und dann nichts.
+night_04|Also machst du, was Überlebensexperten tun. Du stopfst trockenes Gras in deinen Schlafanzug. Es hält Luft fest, wie eine Bettdecke.
+night_05|Dann gräbst du dich in eine Schneewehe. Schnee ist größtenteils Luft. In einer Schneehöhle bleibt es nahe null, selbst bei minus dreißig draußen.
+night_06|[hushed] Es ist die längste Nacht deines Lebens.
+night_07|[warm, relieved] Aber bei Sonnenaufgang... bist du noch da.
+night_08|[intrigued] Und am Horizont... eine dünne Rauchsäule. Rauch heißt Feuer. Und Feuer heißt Menschen.
+days_00|[weary] Tag drei. Seit zwei Tagen läufst du auf den Rauch zu, und dein Körper läuft auf Reserve.
+days_01|In dieser Kälte verbrennst du dreieinhalbtausend Kalorien am Tag. Du hast nichts gegessen.
+days_02|Du hast Durst, aber du isst keinen Schnee. Ihn in dir zu schmelzen, kostet Wärme, die du nicht hast.
+days_03|[frustrated] Und überall um dich herum... Nahrung. Rentiere. Wildpferde. Bisons. Mammuts, schwerer als ein Lastwagen. Aber ohne Speer gehört dir nichts davon.
+days_04|Dann findest du ihn. Einen Bison. Halb gefressen. Noch warm.
+days_05|Die meisten würden sich aufs Fleisch stürzen. Aber mageres Fleisch allein hält dich hier nicht am Leben. Was dein Körper braucht, ist Fett.
+days_06|Also brichst du die Knochen auf... und isst das Mark. Reiner Treibstoff.
+days_07|[slow, whispering] Und dann wird dir klar: Was diesen Bison getötet hat... ist noch hier.
+lion_00|[barely a whisper] Ein Höhlenlöwe. Größer als jeder Löwe von heute.
+lion_01|[tense, measured] Jeder Instinkt sagt dir: Lauf. Tu es nicht. Für einen Löwen ist Weglaufen das, was Beute tut.
+lion_02|Also tust du das Schwerste der Welt. Du richtest dich auf. Du machst dich groß. Und du gehst zurück. Langsam.
+lion_03|[exhales, relieved] Der Löwe beobachtet dich... und kehrt zu seiner Beute zurück. Er hat letzte Nacht schon gefressen.
+lion_04|[warm, direct] Wenn du jetzt noch lebst, schlägst du dich besser als die meisten. Bleib bei mir... und abonniere. Denn was jetzt kommt, wird richtig seltsam.
+tribe_00|[tense] Woche drei. Du erreichst den Rauch.
+tribe_01|Fünfundzwanzig Menschen. Zelte aus Fell. Kinder. Ein Feuer.
+tribe_02|Vielleicht sind sie die einzigen Menschen im Umkreis von hundert Kilometern. In dieser Welt leben auf dem ganzen Planeten weniger Menschen als heute in einer Großstadt.
+tribe_03|[tense, quiet] Ihr Lager zu betreten ist das Gefährlichste, was du bisher getan hast. Du kennst kein einziges Wort ihrer Sprache. Niemand, der heute lebt, kennt es.
+tribe_04|Also zeigst du offene Hände. Du setzt dich mit Abstand hin. Du lächelst. Und du bietest das Einzige an, was du hast: die Markknochen, die du aufbewahrt hast.
+tribe_05|[warm] Essen zu teilen bedeutet in jeder Kultur dasselbe. Sie lassen dich bleiben.
+tribe_06|[wry] Nach einer Woche erkennst du die Wahrheit. Du bist der nutzloseste Mensch im Lager.
+tribe_07|Du kannst nicht nähen; sie haben Nadeln aus Knochen. Du kannst keinen Speer bauen. Du kannst keine Spuren lesen. [amused] Kira ist sechs... und sie überlebt besser als du.
+wound_00|[serious] Dann wird auf einer Jagd der Jäger, der zuerst seinen Speer gegen dich erhob, von einem Horn aufgerissen.
+wound_01|Tage später ist die Wunde rot und heiß. Die Alten schütteln den Kopf. Hier draußen tötet so eine Wunde.
+wound_02|[intrigued] Aber du weißt etwas, das noch niemand auf der Erde weiß: Keime.
+wound_03|In einer Holzschale kannst du kein Wasser kochen. Aber du kannst Steine im Feuer erhitzen und sie in Wasser in einem Fellbeutel werfen, bis es kocht.
+wound_04|Du reinigst die Wunde. Du hältst sie bedeckt. Du wäschst dir die Hände. Und du wartest.
+wound_05|[warm, relieved] Er überlebt. Und von diesem Tag an bist du kein Fremder mehr.
+wound_06|Genau jetzt stellen Menschen in Südchina die ältesten Kochtöpfe her, die je gefunden wurden. Du würdest gern den Ackerbau erfinden. Geht nicht: Es ist zu wenig Kohlendioxid in der Luft, und das Klima schwankt zu stark. Ackerbau ist noch achttausend Jahre entfernt.
+wound_07|[ominous] Und jetzt kommt die eigentliche Prüfung. Der Winter.
+years_00|[tense] Die Stürme kommen. Wochen voller Dunkelheit, Wind und Hunger.
+years_01|[warm] Du überlebst, weil das Lager gemeinsam überlebt. Niemand übersteht die Eiszeit allein.
+years_02|Jahr drei. [warm] Der Jäger reicht dir einen eigenen Speer.
+years_03|Wie lange würdest du also wirklich durchhalten?
+years_04|Viele glauben, Jäger und Sammler starben mit dreißig. Stimmt nicht. Der Durchschnitt wird von den vielen Kindern gedrückt, die jung starben.
+years_05|Wer erwachsen wurde, hatte echte Chancen auf sechzig... sogar siebzig.
+years_06|[measured] Hier ist also dein Endergebnis. Aufwachen auf dem Eis: ein paar Stunden. Allein in der Steppe: eine Nacht, vielleicht zwei. [warm, building] Menschen finden und dir deinen Platz verdienen: Jahre. Vielleicht ein ganzes Leben.
+years_07|[mysterious] Aber wenn du bleibst... passiert etwas Seltsames.
+twist_00|Du bleibst. Du bekommst Kinder. Sie bekommen Kinder. Zwanzigtausend Jahre sind etwa achthundert Generationen.
+twist_01|2004 haben die Forscher Rohde, Olson und Chang etwas Erstaunliches berechnet.
+twist_02|Geh weit genug zurück, irgendwo zwischen fünf- und fünfzehntausend Jahren, und jeder damals lebende Mensch ist entweder Vorfahre von niemandem heute... oder Vorfahre von allen.
+twist_03|[awed, building] Du bist zwanzigtausend Jahre zurückgegangen. Wenn deine Familienlinie überlebt... wirst du zum Vorfahren aller acht Komma zwei Milliarden Menschen, die heute leben.
+twist_04|[whispers] Auch... von dir.
+end_00|[softly, intrigued] Nächstes Mal... zählt die Uhr nicht hoch. [pause] Sie bleibt stehen.
+end_01|[warm] Wie lange hättest du durchgehalten? Stunden, eine Nacht oder ein ganzes Leben? Schreib es unten rein.

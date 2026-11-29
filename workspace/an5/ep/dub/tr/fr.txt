@@ -1,0 +1,75 @@
+l1|[softly] Ce soir, tu t'endors sur ton canapé, comme n'importe quel autre soir.
+welcome|[softly, intimate] Bienvenue dans Simulatium. Ici, tout est vraie science. [pause] Ça commence... [whispers] maintenant.
+l2|[hushed] Mais quand tu ouvres les yeux...
+l3|[awed, quietly] Tu es en pyjama, dans la neige, vingt mille ans avant ta naissance.
+l4|[slow, reverent] Pas de routes, pas de maisons, personne qui parle ta langue. Juste le vent... et eux.
+l5|[low, serious] La plupart ne verraient pas le jour se lever.
+l6|[warm, determined] Mais toi, tu vas essayer. Et l'horloge à ton poignet vient de démarrer.
+promise_00|[softly] À la fin, tu sauras exactement combien de temps tu tiendrais.
+promise_01|[intrigued, quietly] Et tu découvriras quelque chose sur toi... qui est vrai en ce moment même.
+where_00|[calm, wonder] La planète n'a jamais été aussi froide depuis cent mille ans.
+where_01|Une glace épaisse de trois kilomètres recouvre le Canada et le nord de l'Europe. Elle retient tant d'eau que la mer a baissé de cent vingt-cinq mètres.
+where_02|Tu pourrais aller à pied de Londres à Paris. De la Sibérie à l'Alaska.
+where_03|Sur la glace, tu tiendrais des heures. Sous les tropiques, une nuit. [low] Mais tu es ici : la steppe à mammouths.
+where_04|[light, inviting] D'où regardes-tu ? Dis-le-nous en commentaire, et on te dira si tu aurais survécu à la première nuit.
+where_05|[low, ominous] Parce que quelque part, là-dehors... quelque chose t'a déjà repéré.
+minutes_00|[tense] Minute trois. Ton corps a déjà pris une décision sans toi.
+minutes_01|Pour protéger ton cœur et ton cerveau, il retire le sang de tes mains et de tes pieds.
+minutes_02|Puis le vent te trouve.
+minutes_03|[urgent] À moins vingt, avec un vent à trente à l'heure, on ressent moins trente-trois. Les gelures peuvent venir en moins d'une demi-heure.
+minutes_04|Règle numéro un : sors du vent.
+minutes_05|[relieved, softly] Et pour la première fois depuis ton réveil... tu sens tes doigts.
+minutes_06|[ominous] Mais la lumière s'en va déjà.
+night_00|[tense] Heure trois. Le soleil a disparu, et la température chute encore de dix degrés.
+night_01|Il te faut du feu.
+night_02|Les gens d'ici savaient le faire presque à partir de rien : un bâton qui tourne contre du bois sec, ou du silex frappé contre une pierre appelée pyrite.
+night_03|[wry] Dans les films, ça prend quelques secondes. Toi, il te faut une heure à tourner... deux ampoules... un mince filet de fumée... [flat] et puis rien.
+night_04|Alors tu fais comme les experts. Tu bourres ton pyjama d'herbe sèche. Elle piège l'air, comme une couette.
+night_05|Puis tu creuses dans une congère. La neige, c'est surtout de l'air. À l'intérieur, il peut faire près de zéro, même à moins trente dehors.
+night_06|[hushed] C'est la nuit la plus longue de ta vie.
+night_07|[warm, relieved] Mais au lever du soleil... tu es toujours là.
+night_08|[intrigued] Et à l'horizon... un mince filet de fumée. La fumée, c'est du feu. Et le feu, ce sont des gens.
+days_00|[weary] Jour trois. Tu marches vers la fumée depuis deux jours, et ton corps est à bout.
+days_01|Par ce froid, tu brûles trois mille cinq cents calories par jour. Tu n'as rien mangé.
+days_02|Tu as soif, mais tu ne manges pas la neige. La faire fondre en toi coûterait une chaleur que tu n'as pas.
+days_03|[frustrated] Et tout autour de toi... de la nourriture. Des rennes. Des chevaux sauvages. Des bisons. Des mammouths plus lourds qu'un camion. Mais sans lance, rien n'est à toi.
+days_04|Puis tu le trouves. Un bison. À moitié dévoré. Encore chaud.
+days_05|La plupart iraient droit à la viande. Mais la viande maigre seule ne te gardera pas en vie. Ce dont ton corps a besoin, c'est de gras.
+days_06|Alors tu brises les os... et tu manges la moelle. Du carburant pur.
+days_07|[slow, whispering] Et là, tu comprends. Ce qui a tué ce bison... est toujours là.
+lion_00|[barely a whisper] Un lion des cavernes. Plus grand que n'importe quel lion d'aujourd'hui.
+lion_01|[tense, measured] Tout ton instinct te dit de courir. Ne cours pas. Pour un lion, courir, c'est ce que fait une proie.
+lion_02|Alors tu fais le plus dur. Tu te redresses. Tu te fais grand. Et tu recules. Lentement.
+lion_03|[exhales, relieved] Le lion t'observe... et retourne à sa proie. Il a déjà mangé hier soir.
+lion_04|[warm, direct] Si tu es encore en vie à ce stade, tu t'en sors mieux que la plupart des gens. Reste avec moi... et abonne-toi. Parce que la suite devient vraiment étrange.
+tribe_00|[tense] Semaine trois. Tu atteins la fumée.
+tribe_01|Vingt-cinq personnes. Des tentes en peau. Des enfants. Un feu.
+tribe_02|Ce sont peut-être les seuls humains à cent kilomètres. Dans ce monde, il y a moins de gens sur toute la planète que dans une grande ville d'aujourd'hui.
+tribe_03|[tense, quiet] Entrer dans leur camp, c'est ton plus grand danger. Tu ne connais pas un mot de leur langue. Personne aujourd'hui ne le connaît.
+tribe_04|Alors tu montres tes mains ouvertes. Tu t'assois à l'écart. Tu souris. Et tu offres ce que tu as : les os à moelle gardés.
+tribe_05|[warm] Partager la nourriture veut dire la même chose dans toutes les cultures. Ils te laissent rester.
+tribe_06|[wry] En une semaine, tu découvres la vérité. Tu es la personne la moins utile du camp.
+tribe_07|Tu ne sais pas coudre ; ils ont des aiguilles en os. Tu ne sais pas faire une lance. Tu ne sais pas pister. [amused] Kira a six ans... et elle survit mieux que toi.
+wound_00|[serious] Puis, lors d'une chasse, le chasseur qui t'avait menacé de sa lance est éventré par une corne.
+wound_01|Quelques jours plus tard, la plaie est rouge et chaude. Les anciens secouent la tête. Ici, une plaie comme ça tue.
+wound_02|[intrigued] Mais tu sais une chose que personne sur Terre ne sait encore : les microbes.
+wound_03|Impossible de faire bouillir de l'eau dans un bol en bois. Mais tu peux chauffer des pierres dans le feu et les jeter dans l'eau d'une poche en peau, jusqu'à ébullition.
+wound_04|Tu nettoies la plaie. Tu la couvres. Tu te laves les mains. Et tu attends.
+wound_05|[warm, relieved] Il survit. Et depuis ce jour, tu n'es plus un étranger.
+wound_06|En ce moment, dans le sud de la Chine, on fabrique les plus vieilles poteries de cuisine jamais trouvées. Tu aimerais inventer l'agriculture. Impossible : il y a trop peu de dioxyde de carbone dans l'air, et le climat varie trop. L'agriculture, c'est dans huit mille ans.
+wound_07|[ominous] Et maintenant arrive la vraie épreuve. L'hiver.
+years_00|[tense] Les tempêtes arrivent. Des semaines de nuit, de vent et de faim.
+years_01|[warm] Tu survis, parce que le camp survit ensemble. Personne ne survit seul à l'ère glaciaire.
+years_02|Année trois. [warm] Le chasseur te tend ta propre lance.
+years_03|Alors, combien de temps tiendrais-tu vraiment ?
+years_04|Beaucoup pensent que les chasseurs-cueilleurs mouraient à trente ans. C'est faux. Cette moyenne est tirée vers le bas par tous les enfants morts jeunes.
+years_05|Adulte, tu avais de vraies chances d'atteindre soixante ans... voire soixante-dix.
+years_06|[measured] Ton score final. Réveillé sur la glace : quelques heures. Seul dans la steppe : une nuit ou deux. [warm, building] Avec des gens, à ta place : des années. Peut-être une vie.
+years_07|[mysterious] Mais si tu restes... il se passe quelque chose d'étrange.
+twist_00|Tu restes. Tu as des enfants. Ils ont des enfants. Vingt mille ans, c'est environ huit cents générations.
+twist_01|En 2004, les scientifiques Rohde, Olson et Chang ont calculé quelque chose d'étonnant.
+twist_02|Remonte assez loin, entre cinq et quinze mille ans, et chaque personne de l'époque est l'ancêtre de personne aujourd'hui... ou l'ancêtre de tout le monde.
+twist_03|[awed, building] Toi, tu es remonté de vingt mille ans. Si ta lignée survit... tu deviens l'ancêtre des huit virgule deux milliards de personnes vivantes aujourd'hui.
+twist_04|[whispers] Y compris... toi.
+end_00|[softly, intrigued] La prochaine fois... l'horloge n'avance plus. [pause] Elle s'arrête.
+end_01|[warm] Combien de temps aurais-tu tenu ? Des heures, une nuit ou toute une vie ? Dis-le-nous en dessous.

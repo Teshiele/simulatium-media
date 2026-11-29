@@ -1,0 +1,677 @@
+[
+{
+"key": "l1",
+"text": "[softly] Esta noche, te quedas dormido en el sofá, como cualquier otra noche.",
+"out": "dub/es/l1.wav",
+"win": 7.4,
+"dur": 4.78,
+"tempo": 1.0,
+"over": -2.62
+},
+{
+"key": "welcome",
+"text": "[softly, intimate] Bienvenido a Simulatium. Cada simulación se basa en ciencia real. [pause] Esta empieza... [whispers] ahora.",
+"out": "dub/es/welcome.wav",
+"win": 9.1,
+"dur": 8.8,
+"tempo": 1.0,
+"over": -0.3
+},
+{
+"key": "l2",
+"text": "[hushed] Pero cuando abres los ojos...",
+"out": "dub/es/l2.wav",
+"win": 3.0999999999999988,
+"dur": 1.87,
+"tempo": 1.0,
+"over": -1.23
+},
+{
+"key": "l3",
+"text": "[awed, quietly] Estás en pijama, en la nieve, veinte mil años antes de nacer.",
+"out": "dub/es/l3.wav",
+"win": 19.41666666666667,
+"dur": 4.86,
+"tempo": 1.0,
+"over": -14.56
+},
+{
+"key": "l4",
+"text": "[slow, reverent] Sin caminos, sin casas, nadie que hable tu idioma. Solo el viento... y ellos.",
+"out": "dub/es/l4.wav",
+"win": 10.200000000000001,
+"dur": 7.72,
+"tempo": 1.0,
+"over": -2.48
+},
+{
+"key": "l5",
+"text": "[low, serious] La mayoría no vería el amanecer de mañana.",
+"out": "dub/es/l5.wav",
+"win": 3.850000000000004,
+"dur": 2.4,
+"tempo": 1.0,
+"over": -1.45
+},
+{
+"key": "l6",
+"text": "[warm, determined] Pero tú lo vas a intentar. Y el reloj de tu muñeca acaba de empezar.",
+"out": "dub/es/l6.wav",
+"win": 9.5,
+"dur": 4.74,
+"tempo": 1.0,
+"over": -4.76
+},
+{
+"key": "promise_00",
+"text": "[softly] Al final, sabrás exactamente cuánto durarías.",
+"out": "dub/es/promise_00.wav",
+"win": 4.487999999999997,
+"dur": 3.96,
+"tempo": 1.0,
+"over": -0.53
+},
+{
+"key": "promise_01",
+"text": "[intrigued, quietly] Y descubrirás algo sobre ti... que es verdad ahora mismo.",
+"out": "dub/es/promise_01.wav",
+"win": 8.978999999999996,
+"dur": 3.82,
+"tempo": 1.0,
+"over": -5.16
+},
+{
+"key": "where_00",
+"text": "[calm, wonder] Es el momento más frío del planeta en cien mil años.",
+"out": "dub/es/where_00.wav",
+"win": 5.8210000000000095,
+"dur": 3.67,
+"tempo": 1.0,
+"over": -2.15
+},
+{
+"key": "where_01",
+"text": "Hielo de tres kilómetros de grosor cubre Canadá y el norte de Europa. Tanta agua está atrapada en él que el mar ha bajado ciento veinticinco metros.",
+"out": "dub/es/where_01.wav",
+"win": 11.254999999999992,
+"dur": 10.19,
+"tempo": 1.0,
+"over": -1.06
+},
+{
+"key": "where_02",
+"text": "Podrías caminar de Londres a París. De Siberia a Alaska.",
+"out": "dub/es/where_02.wav",
+"win": 5.665000000000004,
+"dur": 4.3,
+"tempo": 1.0,
+"over": -1.37
+},
+{
+"key": "where_03",
+"text": "Sobre el hielo, durarías horas. En el trópico, quizá una noche. [low] Pero has despertado aquí: la estepa del mamut.",
+"out": "dub/es/where_03.wav",
+"win": 9.58199999999999,
+"dur": 8.88,
+"tempo": 1.0,
+"over": -0.7
+},
+{
+"key": "where_04",
+"text": "[light, inviting] ¿Desde dónde nos ves? Cuéntanoslo en los comentarios y te diremos si superarías la primera noche.",
+"out": "dub/es/where_04.wav",
+"win": 7.650000000000003,
+"dur": 6.48,
+"tempo": 1.0,
+"over": -1.17
+},
+{
+"key": "where_05",
+"text": "[low, ominous] Porque, en algún lugar ahí fuera... algo ya te ha visto.",
+"out": "dub/es/where_05.wav",
+"win": 7.820000000000005,
+"dur": 4.0,
+"tempo": 1.0,
+"over": -3.82
+},
+{
+"key": "minutes_00",
+"text": "[tense] Minuto tres. Tu cuerpo ya ha decidido sin ti.",
+"out": "dub/es/minutes_00.wav",
+"win": 4.683000000000004,
+"dur": 3.69,
+"tempo": 1.0,
+"over": -0.99
+},
+{
+"key": "minutes_01",
+"text": "Para proteger tu corazón y tu cerebro, saca la sangre de tus manos y tus pies.",
+"out": "dub/es/minutes_01.wav",
+"win": 5.702999999999986,
+"dur": 4.93,
+"tempo": 1.0,
+"over": -0.77
+},
+{
+"key": "minutes_02",
+"text": "Entonces llega el viento.",
+"out": "dub/es/minutes_02.wav",
+"win": 2.2800000000000127,
+"dur": 1.82,
+"tempo": 1.0,
+"over": -0.46
+},
+{
+"key": "minutes_03",
+"text": "[urgent] A veinte bajo cero, un viento de treinta por hora se siente como treinta y tres bajo cero. La congelación puede empezar en menos de media hora.",
+"out": "dub/es/minutes_03.wav",
+"win": 9.228999999999996,
+"dur": 9.229,
+"tempo": 1.027,
+"over": 0.0
+},
+{
+"key": "minutes_04",
+"text": "Regla número uno: sal del viento.",
+"out": "dub/es/minutes_04.wav",
+"win": 4.108999999999992,
+"dur": 2.81,
+"tempo": 1.0,
+"over": -1.3
+},
+{
+"key": "minutes_05",
+"text": "[relieved, softly] Y por primera vez desde que despertaste... sientes los dedos.",
+"out": "dub/es/minutes_05.wav",
+"win": 6.121000000000021,
+"dur": 4.07,
+"tempo": 1.0,
+"over": -2.05
+},
+{
+"key": "minutes_06",
+"text": "[ominous] Pero la luz ya se está yendo.",
+"out": "dub/es/minutes_06.wav",
+"win": 5.493999999999983,
+"dur": 1.64,
+"tempo": 1.0,
+"over": -3.85
+},
+{
+"key": "night_00",
+"text": "[tense] Hora tres. El sol se ha ido y la temperatura baja otros diez grados.",
+"out": "dub/es/night_00.wav",
+"win": 6.6890000000000045,
+"dur": 5.29,
+"tempo": 1.0,
+"over": -1.4
+},
+{
+"key": "night_01",
+"text": "Necesitas fuego.",
+"out": "dub/es/night_01.wav",
+"win": 2.5100000000000025,
+"dur": 1.36,
+"tempo": 1.0,
+"over": -1.15
+},
+{
+"key": "night_02",
+"text": "Aquí sabían hacerlo casi de la nada: un palo girando contra madera seca, o sílex contra una piedra llamada pirita.",
+"out": "dub/es/night_02.wav",
+"win": 10.111,
+"dur": 8.01,
+"tempo": 1.0,
+"over": -2.1
+},
+{
+"key": "night_03",
+"text": "[wry] En las películas, son segundos. A ti te cuesta una hora girando... dos ampollas... un hilo de humo... [flat] y luego nada.",
+"out": "dub/es/night_03.wav",
+"win": 12.043999999999993,
+"dur": 9.55,
+"tempo": 1.0,
+"over": -2.49
+},
+{
+"key": "night_04",
+"text": "Así que haces lo que hacen los expertos. Te metes hierba seca en el pijama. Atrapa el aire, como un edredón.",
+"out": "dub/es/night_04.wav",
+"win": 9.406000000000017,
+"dur": 6.95,
+"tempo": 1.0,
+"over": -2.46
+},
+{
+"key": "night_05",
+"text": "Después cavas en un ventisquero. La nieve es casi todo aire. Dentro, puede quedarse cerca de cero, aunque fuera haga treinta bajo cero.",
+"out": "dub/es/night_05.wav",
+"win": 11.729999999999972,
+"dur": 9.12,
+"tempo": 1.0,
+"over": -2.61
+},
+{
+"key": "night_06",
+"text": "[hushed] Es la noche más larga de tu vida.",
+"out": "dub/es/night_06.wav",
+"win": 3.7900000000000036,
+"dur": 2.49,
+"tempo": 1.0,
+"over": -1.3
+},
+{
+"key": "night_07",
+"text": "[warm, relieved] Pero al amanecer... sigues aquí.",
+"out": "dub/es/night_07.wav",
+"win": 3.97200000000002,
+"dur": 2.36,
+"tempo": 1.0,
+"over": -1.61
+},
+{
+"key": "night_08",
+"text": "[intrigued] Y en el horizonte... una fina columna de humo. Humo significa fuego. Y fuego significa gente.",
+"out": "dub/es/night_08.wav",
+"win": 10.92799999999998,
+"dur": 7.18,
+"tempo": 1.0,
+"over": -3.75
+},
+{
+"key": "days_00",
+"text": "[weary] Día tres. Llevas dos días caminando hacia el humo, y tu cuerpo va en reserva.",
+"out": "dub/es/days_00.wav",
+"win": 8.405000000000012,
+"dur": 5.09,
+"tempo": 1.0,
+"over": -3.32
+},
+{
+"key": "days_01",
+"text": "Con este frío, quemas tres mil quinientas calorías al día. No has comido nada.",
+"out": "dub/es/days_01.wav",
+"win": 7.752000000000021,
+"dur": 5.02,
+"tempo": 1.0,
+"over": -2.73
+},
+{
+"key": "days_02",
+"text": "Tienes sed, pero no comes nieve. Derretirla dentro de ti te costaría un calor que no tienes.",
+"out": "dub/es/days_02.wav",
+"win": 8.718999999999948,
+"dur": 5.7,
+"tempo": 1.0,
+"over": -3.02
+},
+{
+"key": "days_03",
+"text": "[frustrated] Y a tu alrededor... comida. Renos. Caballos salvajes. Bisontes. Mamuts más pesados que un camión. Pero sin una lanza, nada es tuyo.",
+"out": "dub/es/days_03.wav",
+"win": 14.074000000000023,
+"dur": 10.62,
+"tempo": 1.0,
+"over": -3.45
+},
+{
+"key": "days_04",
+"text": "Entonces lo encuentras. Un bisonte. Medio comido. Aún caliente.",
+"out": "dub/es/days_04.wav",
+"win": 6.081000000000029,
+"dur": 5.22,
+"tempo": 1.0,
+"over": -0.86
+},
+{
+"key": "days_05",
+"text": "Casi todos irían a por la carne. Pero la carne magra sola no te mantendrá vivo aquí. Lo que tu cuerpo necesita es grasa.",
+"out": "dub/es/days_05.wav",
+"win": 9.684999999999956,
+"dur": 7.55,
+"tempo": 1.0,
+"over": -2.13
+},
+{
+"key": "days_06",
+"text": "Así que rompes los huesos... y comes el tuétano. Combustible puro.",
+"out": "dub/es/days_06.wav",
+"win": 8.249000000000034,
+"dur": 4.69,
+"tempo": 1.0,
+"over": -3.56
+},
+{
+"key": "days_07",
+"text": "[slow, whispering] Y entonces lo entiendes. Lo que mató a este bisonte... sigue aquí.",
+"out": "dub/es/days_07.wav",
+"win": 8.42199999999998,
+"dur": 4.63,
+"tempo": 1.0,
+"over": -3.79
+},
+{
+"key": "lion_00",
+"text": "[barely a whisper] Un león de las cavernas. Más grande que cualquier león de hoy.",
+"out": "dub/es/lion_00.wav",
+"win": 5.586000000000024,
+"dur": 4.96,
+"tempo": 1.0,
+"over": -0.63
+},
+{
+"key": "lion_01",
+"text": "[tense, measured] Todo tu instinto te dice que corras. No lo hagas. Para un león, correr es lo que hace la presa.",
+"out": "dub/es/lion_01.wav",
+"win": 9.03299999999997,
+"dur": 8.05,
+"tempo": 1.0,
+"over": -0.98
+},
+{
+"key": "lion_02",
+"text": "Así que haces lo más difícil del mundo. Te yergues. Te haces grande. Y retrocedes. Despacio.",
+"out": "dub/es/lion_02.wav",
+"win": 9.68599999999999,
+"dur": 8.29,
+"tempo": 1.0,
+"over": -1.4
+},
+{
+"key": "lion_03",
+"text": "[exhales, relieved] El león te mira... y vuelve a su presa. Ya comió anoche.",
+"out": "dub/es/lion_03.wav",
+"win": 8.328000000000042,
+"dur": 5.04,
+"tempo": 1.0,
+"over": -3.29
+},
+{
+"key": "lion_04",
+"text": "[warm, direct] Si sigues vivo a estas alturas, lo estás haciendo mejor que casi todos. Quédate conmigo... y suscríbete. Porque lo que viene ahora es aún más extraño.",
+"out": "dub/es/lion_04.wav",
+"win": 13.983999999999991,
+"dur": 12.09,
+"tempo": 1.0,
+"over": -1.89
+},
+{
+"key": "tribe_00",
+"text": "[tense] Semana tres. Llegas al humo.",
+"out": "dub/es/tribe_00.wav",
+"win": 4.388999999999965,
+"dur": 2.87,
+"tempo": 1.0,
+"over": -1.52
+},
+{
+"key": "tribe_01",
+"text": "Veinticinco personas. Tiendas de piel. Niños. Un fuego.",
+"out": "dub/es/tribe_01.wav",
+"win": 7.10500000000003,
+"dur": 5.68,
+"tempo": 1.0,
+"over": -1.43
+},
+{
+"key": "tribe_02",
+"text": "Quizá sean los únicos humanos en cien kilómetros. En este mundo, hay menos personas en todo el planeta que en una gran ciudad de hoy.",
+"out": "dub/es/tribe_02.wav",
+"win": 11.57099999999998,
+"dur": 10.1,
+"tempo": 1.0,
+"over": -1.47
+},
+{
+"key": "tribe_03",
+"text": "[tense, quiet] Entrar en su campamento es lo más peligroso que has hecho. No sabes ni una palabra de su idioma. Nadie vivo hoy la sabe.",
+"out": "dub/es/tribe_03.wav",
+"win": 10.136000000000035,
+"dur": 9.22,
+"tempo": 1.0,
+"over": -0.92
+},
+{
+"key": "tribe_04",
+"text": "Así que muestras las manos abiertas. Te sientas a distancia. Sonríes. Y ofreces lo único que tienes: los huesos con tuétano que guardaste.",
+"out": "dub/es/tribe_04.wav",
+"win": 11.885000000000002,
+"dur": 11.28,
+"tempo": 1.0,
+"over": -0.61
+},
+{
+"key": "tribe_05",
+"text": "[warm] Compartir comida significa lo mismo en todas las culturas. Te dejan quedarte.",
+"out": "dub/es/tribe_05.wav",
+"win": 6.947999999999991,
+"dur": 6.5,
+"tempo": 1.0,
+"over": -0.45
+},
+{
+"key": "tribe_06",
+"text": "[wry] En una semana, descubres la verdad. Eres la persona menos útil del campamento.",
+"out": "dub/es/tribe_06.wav",
+"win": 7.3399999999999865,
+"dur": 6.58,
+"tempo": 1.0,
+"over": -0.76
+},
+{
+"key": "tribe_07",
+"text": "No sabes coser; ellos tienen agujas de hueso. No sabes hacer una lanza. No sabes rastrear. [amused] Kira tiene seis años... y sobrevive mejor que tú.",
+"out": "dub/es/tribe_07.wav",
+"win": 15.656000000000017,
+"dur": 12.84,
+"tempo": 1.0,
+"over": -2.82
+},
+{
+"key": "wound_00",
+"text": "[serious] Entonces, en una cacería, el cazador que te apuntó con su lanza es herido por un cuerno.",
+"out": "dub/es/wound_00.wav",
+"win": 8.398999999999955,
+"dur": 6.65,
+"tempo": 1.0,
+"over": -1.75
+},
+{
+"key": "wound_01",
+"text": "Días después, la herida está roja y caliente. Los ancianos niegan con la cabeza. Aquí, una herida así mata.",
+"out": "dub/es/wound_01.wav",
+"win": 10.384000000000025,
+"dur": 9.71,
+"tempo": 1.0,
+"over": -0.67
+},
+{
+"key": "wound_02",
+"text": "[intrigued] Pero tú sabes algo que nadie en la Tierra sabe todavía: los gérmenes.",
+"out": "dub/es/wound_02.wav",
+"win": 6.387000000000012,
+"dur": 5.03,
+"tempo": 1.0,
+"over": -1.36
+},
+{
+"key": "wound_03",
+"text": "No puedes hervir agua en un cuenco de madera. Pero puedes calentar piedras en el fuego y echarlas al agua en una bolsa de piel, hasta que hierva.",
+"out": "dub/es/wound_03.wav",
+"win": 10.801999999999975,
+"dur": 8.84,
+"tempo": 1.0,
+"over": -1.96
+},
+{
+"key": "wound_04",
+"text": "Limpias la herida. La mantienes tapada. Te lavas las manos. Y esperas.",
+"out": "dub/es/wound_04.wav",
+"win": 7.274999999999989,
+"dur": 6.6,
+"tempo": 1.0,
+"over": -0.67
+},
+{
+"key": "wound_05",
+"text": "[warm, relieved] Sobrevive. Y desde ese día, ya no eres un extraño.",
+"out": "dub/es/wound_05.wav",
+"win": 6.962000000000001,
+"dur": 4.84,
+"tempo": 1.0,
+"over": -2.12
+},
+{
+"key": "wound_06",
+"text": "Ahora mismo, en el sur de China, se están haciendo las ollas más antiguas jamás encontradas. Te encantaría inventar la agricultura. No puedes: hay muy poco dióxido de carbono en el aire y el clima cambia demasiado. La agricultura está a ocho mil años.",
+"out": "dub/es/wound_06.wav",
+"win": 18.79499999999997,
+"dur": 18.795,
+"tempo": 1.054,
+"over": 0.0
+},
+{
+"key": "wound_07",
+"text": "[ominous] Y ahora llega la verdadera prueba. El invierno.",
+"out": "dub/es/wound_07.wav",
+"win": 6.061000000000104,
+"dur": 3.82,
+"tempo": 1.0,
+"over": -2.24
+},
+{
+"key": "years_00",
+"text": "[tense] Llegan las tormentas. Semanas de oscuridad, viento y hambre.",
+"out": "dub/es/years_00.wav",
+"win": 5.947999999999934,
+"dur": 5.05,
+"tempo": 1.0,
+"over": -0.9
+},
+{
+"key": "years_01",
+"text": "[warm] Sobrevives porque el campamento sobrevive unido. Nadie sobrevive solo a la edad de hielo.",
+"out": "dub/es/years_01.wav",
+"win": 7.383999999999969,
+"dur": 6.18,
+"tempo": 1.0,
+"over": -1.2
+},
+{
+"key": "years_02",
+"text": "Año tres. [warm] El cazador te da tu propia lanza.",
+"out": "dub/es/years_02.wav",
+"win": 5.0590000000000375,
+"dur": 4.05,
+"tempo": 1.0,
+"over": -1.01
+},
+{
+"key": "years_03",
+"text": "¿Cuánto podrías durar de verdad?",
+"out": "dub/es/years_03.wav",
+"win": 3.3879999999999884,
+"dur": 1.93,
+"tempo": 1.0,
+"over": -1.46
+},
+{
+"key": "years_04",
+"text": "Mucha gente cree que los cazadores-recolectores morían a los treinta. No es así. La media baja por los muchos niños que morían jóvenes.",
+"out": "dub/es/years_04.wav",
+"win": 10.179000000000041,
+"dur": 9.69,
+"tempo": 1.0,
+"over": -0.49
+},
+{
+"key": "years_05",
+"text": "Si llegabas a adulto, tenías opciones reales de ver los sesenta... incluso los setenta.",
+"out": "dub/es/years_05.wav",
+"win": 6.33900000000001,
+"dur": 6.26,
+"tempo": 1.0,
+"over": -0.08
+},
+{
+"key": "years_06",
+"text": "[measured] Así que esta es tu puntuación final. Despertar sobre el hielo: unas horas. Solo en la estepa: una noche, quizá dos. [warm, building] Encontrar gente y ganarte tu sitio: años. Quizá toda una vida.",
+"out": "dub/es/years_06.wav",
+"win": 14.829999999999995,
+"dur": 14.66,
+"tempo": 1.0,
+"over": -0.17
+},
+{
+"key": "years_07",
+"text": "[mysterious] Pero si te quedas... pasa algo extraño.",
+"out": "dub/es/years_07.wav",
+"win": 5.5310000000000175,
+"dur": 3.0,
+"tempo": 1.0,
+"over": -2.53
+},
+{
+"key": "twist_00",
+"text": "Te quedas. Tienes hijos. Ellos tienen hijos. Veinte mil años son unas ochocientas generaciones.",
+"out": "dub/es/twist_00.wav",
+"win": 10.748999999999977,
+"dur": 8.37,
+"tempo": 1.0,
+"over": -2.38
+},
+{
+"key": "twist_01",
+"text": "En 2004, los científicos Rohde, Olson y Chang calcularon algo asombroso.",
+"out": "dub/es/twist_01.wav",
+"win": 8.998999999999977,
+"dur": 5.88,
+"tempo": 1.0,
+"over": -3.12
+},
+{
+"key": "twist_02",
+"text": "Si retrocedes lo suficiente, entre cinco mil y quince mil años, cada persona viva entonces es antepasada de nadie que viva hoy... o antepasada de todos.",
+"out": "dub/es/twist_02.wav",
+"win": 13.963000000000033,
+"dur": 11.01,
+"tempo": 1.0,
+"over": -2.95
+},
+{
+"key": "twist_03",
+"text": "[awed, building] Tú retrocediste veinte mil años. Si tu linaje sobrevive... te conviertes en antepasado de los ocho mil doscientos millones de personas que viven hoy.",
+"out": "dub/es/twist_03.wav",
+"win": 17.07099999999998,
+"dur": 9.98,
+"tempo": 1.0,
+"over": -7.09
+},
+{
+"key": "twist_04",
+"text": "[whispers] Incluido... tú.",
+"out": "dub/es/twist_04.wav",
+"win": 5.779999999999927,
+"dur": 1.74,
+"tempo": 1.0,
+"over": -4.04
+},
+{
+"key": "end_00",
+"text": "[softly, intrigued] La próxima vez... el reloj no avanza. [pause] Se detiene.",
+"out": "dub/es/end_00.wav",
+"win": 6.186000000000104,
+"dur": 4.21,
+"tempo": 1.0,
+"over": -1.98
+},
+{
+"key": "end_01",
+"text": "[warm] ¿Cuánto habrías durado? ¿Horas, una noche o toda una vida? Cuéntanoslo abajo.",
+"out": "dub/es/end_01.wav",
+"win": 10.013999999999964,
+"dur": 7.08,
+"tempo": 1.0,
+"over": -2.93
+}
+]

@@ -1,0 +1,677 @@
+[
+{
+"key": "l1",
+"text": "[softly] Malam ini, kamu tertidur di sofa, seperti malam-malam biasanya.",
+"out": "dub/id/l1.wav",
+"win": 7.4,
+"dur": 4.67,
+"tempo": 1.0,
+"over": -2.73
+},
+{
+"key": "welcome",
+"text": "[softly, intimate] Selamat datang di Simulatium. Setiap simulasi berbasis sains nyata. [pause] Dimulai... [whispers] sekarang.",
+"out": "dub/id/welcome.wav",
+"win": 9.1,
+"dur": 8.82,
+"tempo": 1.0,
+"over": -0.28
+},
+{
+"key": "l2",
+"text": "[hushed] Tapi saat kamu membuka mata...",
+"out": "dub/id/l2.wav",
+"win": 3.0999999999999988,
+"dur": 2.13,
+"tempo": 1.0,
+"over": -0.97
+},
+{
+"key": "l3",
+"text": "[awed, quietly] Kamu memakai piyama, di tengah salju, dua puluh ribu tahun sebelum kamu lahir.",
+"out": "dub/id/l3.wav",
+"win": 19.41666666666667,
+"dur": 5.51,
+"tempo": 1.0,
+"over": -13.91
+},
+{
+"key": "l4",
+"text": "[slow, reverent] Tak ada jalan, tak ada rumah, tak ada yang bicara bahasamu. Hanya angin... dan mereka.",
+"out": "dub/id/l4.wav",
+"win": 10.200000000000001,
+"dur": 7.29,
+"tempo": 1.0,
+"over": -2.91
+},
+{
+"key": "l5",
+"text": "[low, serious] Kebanyakan orang tak akan melihat matahari terbit besok.",
+"out": "dub/id/l5.wav",
+"win": 3.850000000000004,
+"dur": 3.21,
+"tempo": 1.0,
+"over": -0.64
+},
+{
+"key": "l6",
+"text": "[warm, determined] Tapi kamu akan mencoba. Dan jam di pergelangan tanganmu baru saja mulai.",
+"out": "dub/id/l6.wav",
+"win": 9.5,
+"dur": 5.09,
+"tempo": 1.0,
+"over": -4.41
+},
+{
+"key": "promise_00",
+"text": "[softly] Di akhir video ini, kamu akan tahu persis berapa lama kamu bertahan.",
+"out": "dub/id/promise_00.wav",
+"win": 4.487999999999997,
+"dur": 4.26,
+"tempo": 1.0,
+"over": -0.23
+},
+{
+"key": "promise_01",
+"text": "[intrigued, quietly] Dan kamu akan tahu sesuatu tentang dirimu... yang benar saat ini juga.",
+"out": "dub/id/promise_01.wav",
+"win": 8.978999999999996,
+"dur": 4.67,
+"tempo": 1.0,
+"over": -4.31
+},
+{
+"key": "where_00",
+"text": "[calm, wonder] Ini masa terdingin bumi dalam seratus ribu tahun.",
+"out": "dub/id/where_00.wav",
+"win": 5.8210000000000095,
+"dur": 3.33,
+"tempo": 1.0,
+"over": -2.49
+},
+{
+"key": "where_01",
+"text": "Es setebal tiga kilometer menutupi Kanada dan Eropa utara. Begitu banyak air terkunci di dalamnya, sampai laut turun seratus dua puluh lima meter.",
+"out": "dub/id/where_01.wav",
+"win": 11.254999999999992,
+"dur": 9.96,
+"tempo": 1.0,
+"over": -1.29
+},
+{
+"key": "where_02",
+"text": "Kamu bisa berjalan kaki dari London ke Paris. Dari Siberia ke Alaska.",
+"out": "dub/id/where_02.wav",
+"win": 5.665000000000004,
+"dur": 4.89,
+"tempo": 1.0,
+"over": -0.78
+},
+{
+"key": "where_03",
+"text": "Di atas lapisan es, kamu bertahan beberapa jam. Di daerah tropis, mungkin semalam. [low] Tapi kamu terbangun di sini: stepa mamut.",
+"out": "dub/id/where_03.wav",
+"win": 9.58199999999999,
+"dur": 9.582,
+"tempo": 1.029,
+"over": 0.0
+},
+{
+"key": "where_04",
+"text": "[light, inviting] Kamu menonton dari mana? Tulis di kolom komentar, dan kami beri tahu apakah kamu bisa melewati malam pertama.",
+"out": "dub/id/where_04.wav",
+"win": 7.650000000000003,
+"dur": 6.89,
+"tempo": 1.0,
+"over": -0.76
+},
+{
+"key": "where_05",
+"text": "[low, ominous] Karena di luar sana... sesuatu sudah melihatmu.",
+"out": "dub/id/where_05.wav",
+"win": 7.820000000000005,
+"dur": 3.55,
+"tempo": 1.0,
+"over": -4.27
+},
+{
+"key": "minutes_00",
+"text": "[tense] Menit ketiga. Tubuhmu sudah memutuskan sesuatu tanpamu.",
+"out": "dub/id/minutes_00.wav",
+"win": 4.683000000000004,
+"dur": 4.14,
+"tempo": 1.0,
+"over": -0.54
+},
+{
+"key": "minutes_01",
+"text": "Untuk melindungi jantung dan otakmu, darah ditarik dari tangan dan kakimu.",
+"out": "dub/id/minutes_01.wav",
+"win": 5.702999999999986,
+"dur": 4.58,
+"tempo": 1.0,
+"over": -1.12
+},
+{
+"key": "minutes_02",
+"text": "Lalu angin datang.",
+"out": "dub/id/minutes_02.wav",
+"win": 2.2800000000000127,
+"dur": 1.46,
+"tempo": 1.0,
+"over": -0.82
+},
+{
+"key": "minutes_03",
+"text": "[urgent] Pada minus dua puluh, angin tiga puluh kilometer per jam terasa seperti minus tiga puluh tiga. Radang dingin bisa mulai dalam waktu kurang dari setengah jam.",
+"out": "dub/id/minutes_03.wav",
+"win": 9.228999999999996,
+"dur": 9.229,
+"tempo": 1.086,
+"over": 0.0
+},
+{
+"key": "minutes_04",
+"text": "Aturan pertama bertahan hidup: menjauh dari angin.",
+"out": "dub/id/minutes_04.wav",
+"win": 4.108999999999992,
+"dur": 3.51,
+"tempo": 1.0,
+"over": -0.6
+},
+{
+"key": "minutes_05",
+"text": "[relieved, softly] Dan untuk pertama kalinya sejak terbangun... kamu bisa merasakan jarimu.",
+"out": "dub/id/minutes_05.wav",
+"win": 6.121000000000021,
+"dur": 4.51,
+"tempo": 1.0,
+"over": -1.61
+},
+{
+"key": "minutes_06",
+"text": "[ominous] Tapi cahaya sudah mulai hilang.",
+"out": "dub/id/minutes_06.wav",
+"win": 5.493999999999983,
+"dur": 2.19,
+"tempo": 1.0,
+"over": -3.3
+},
+{
+"key": "night_00",
+"text": "[tense] Jam ketiga. Matahari terbenam, dan suhu turun sepuluh derajat lagi.",
+"out": "dub/id/night_00.wav",
+"win": 6.6890000000000045,
+"dur": 5.24,
+"tempo": 1.0,
+"over": -1.45
+},
+{
+"key": "night_01",
+"text": "Kamu butuh api.",
+"out": "dub/id/night_01.wav",
+"win": 2.5100000000000025,
+"dur": 1.49,
+"tempo": 1.0,
+"over": -1.02
+},
+{
+"key": "night_02",
+"text": "Orang di sini bisa membuatnya hampir dari ketiadaan: tongkat yang diputar di atas kayu kering, atau batu api yang dipukulkan ke batu bernama pirit.",
+"out": "dub/id/night_02.wav",
+"win": 10.111,
+"dur": 9.07,
+"tempo": 1.0,
+"over": -1.04
+},
+{
+"key": "night_03",
+"text": "[wry] Di film, hanya butuh beberapa detik. Kamu butuh sejam memutar... dua lecet... seutas asap tipis... [flat] lalu tak ada apa-apa.",
+"out": "dub/id/night_03.wav",
+"win": 12.043999999999993,
+"dur": 10.09,
+"tempo": 1.0,
+"over": -1.95
+},
+{
+"key": "night_04",
+"text": "Jadi kamu melakukan apa yang dilakukan para ahli. Kamu isi piyamamu dengan rumput kering. Rumput menahan udara, seperti selimut tebal.",
+"out": "dub/id/night_04.wav",
+"win": 9.406000000000017,
+"dur": 9.16,
+"tempo": 1.0,
+"over": -0.25
+},
+{
+"key": "night_05",
+"text": "Lalu kamu menggali gundukan salju. Salju sebagian besar adalah udara. Di dalamnya, suhu bisa mendekati nol, meski di luar minus tiga puluh.",
+"out": "dub/id/night_05.wav",
+"win": 11.729999999999972,
+"dur": 10.38,
+"tempo": 1.0,
+"over": -1.35
+},
+{
+"key": "night_06",
+"text": "[hushed] Ini malam terpanjang dalam hidupmu.",
+"out": "dub/id/night_06.wav",
+"win": 3.7900000000000036,
+"dur": 2.33,
+"tempo": 1.0,
+"over": -1.46
+},
+{
+"key": "night_07",
+"text": "[warm, relieved] Tapi saat matahari terbit... kamu masih di sini.",
+"out": "dub/id/night_07.wav",
+"win": 3.97200000000002,
+"dur": 3.43,
+"tempo": 1.0,
+"over": -0.54
+},
+{
+"key": "night_08",
+"text": "[intrigued] Dan di cakrawala... segaris asap tipis. Asap berarti api. Dan api berarti manusia.",
+"out": "dub/id/night_08.wav",
+"win": 10.92799999999998,
+"dur": 7.22,
+"tempo": 1.0,
+"over": -3.71
+},
+{
+"key": "days_00",
+"text": "[weary] Hari ketiga. Sudah dua hari kamu berjalan menuju asap itu, dan tenagamu hampir habis.",
+"out": "dub/id/days_00.wav",
+"win": 8.405000000000012,
+"dur": 6.18,
+"tempo": 1.0,
+"over": -2.23
+},
+{
+"key": "days_01",
+"text": "Dalam dingin seperti ini, kamu membakar tiga ribu lima ratus kalori sehari. Kamu belum makan apa pun.",
+"out": "dub/id/days_01.wav",
+"win": 7.752000000000021,
+"dur": 6.85,
+"tempo": 1.0,
+"over": -0.9
+},
+{
+"key": "days_02",
+"text": "Kamu haus, tapi kamu tidak makan salju. Mencairkannya di dalam tubuh akan menghabiskan panas yang tak kamu punya.",
+"out": "dub/id/days_02.wav",
+"win": 8.718999999999948,
+"dur": 7.39,
+"tempo": 1.0,
+"over": -1.33
+},
+{
+"key": "days_03",
+"text": "[frustrated] Dan di sekelilingmu... makanan. Rusa kutub. Kuda liar. Bison. Mamut yang lebih berat dari truk. Tapi tanpa tombak, tak satu pun milikmu.",
+"out": "dub/id/days_03.wav",
+"win": 14.074000000000023,
+"dur": 11.1,
+"tempo": 1.0,
+"over": -2.97
+},
+{
+"key": "days_04",
+"text": "Lalu kamu menemukannya. Seekor bison. Setengah dimakan. Masih hangat.",
+"out": "dub/id/days_04.wav",
+"win": 6.081000000000029,
+"dur": 6.081,
+"tempo": 1.02,
+"over": -0.0
+},
+{
+"key": "days_05",
+"text": "Kebanyakan orang akan mengincar dagingnya. Tapi daging tanpa lemak saja tak akan membuatmu bertahan. Yang tubuhmu butuhkan adalah lemak.",
+"out": "dub/id/days_05.wav",
+"win": 9.684999999999956,
+"dur": 9.09,
+"tempo": 1.0,
+"over": -0.59
+},
+{
+"key": "days_06",
+"text": "Jadi kamu memecahkan tulangnya... dan memakan sumsumnya. Bahan bakar murni.",
+"out": "dub/id/days_06.wav",
+"win": 8.249000000000034,
+"dur": 5.68,
+"tempo": 1.0,
+"over": -2.57
+},
+{
+"key": "days_07",
+"text": "[slow, whispering] Lalu kamu sadar. Apa pun yang membunuh bison ini... masih ada di sini.",
+"out": "dub/id/days_07.wav",
+"win": 8.42199999999998,
+"dur": 5.15,
+"tempo": 1.0,
+"over": -3.27
+},
+{
+"key": "lion_00",
+"text": "[barely a whisper] Singa gua. Lebih besar dari singa mana pun saat ini.",
+"out": "dub/id/lion_00.wav",
+"win": 5.586000000000024,
+"dur": 5.2,
+"tempo": 1.0,
+"over": -0.39
+},
+{
+"key": "lion_01",
+"text": "[tense, measured] Semua nalurimu menyuruhmu lari. Jangan. Bagi singa, lari adalah tanda mangsa.",
+"out": "dub/id/lion_01.wav",
+"win": 9.03299999999997,
+"dur": 5.93,
+"tempo": 1.0,
+"over": -3.1
+},
+{
+"key": "lion_02",
+"text": "Jadi kamu melakukan hal tersulit di dunia. Kamu berdiri tegak. Membuat dirimu tampak besar. Dan mundur. Perlahan.",
+"out": "dub/id/lion_02.wav",
+"win": 9.68599999999999,
+"dur": 8.94,
+"tempo": 1.0,
+"over": -0.75
+},
+{
+"key": "lion_03",
+"text": "[exhales, relieved] Singa itu memperhatikan... lalu kembali ke buruannya. Ia sudah makan semalam.",
+"out": "dub/id/lion_03.wav",
+"win": 8.328000000000042,
+"dur": 5.84,
+"tempo": 1.0,
+"over": -2.49
+},
+{
+"key": "lion_04",
+"text": "[warm, direct] Kalau kamu masih hidup sampai sini, kamu lebih hebat dari kebanyakan orang. Tetap bersamaku... dan subscribe. Karena yang terjadi selanjutnya makin aneh.",
+"out": "dub/id/lion_04.wav",
+"win": 13.983999999999991,
+"dur": 10.53,
+"tempo": 1.0,
+"over": -3.45
+},
+{
+"key": "tribe_00",
+"text": "[tense] Minggu ketiga. Kamu sampai di asap itu.",
+"out": "dub/id/tribe_00.wav",
+"win": 4.388999999999965,
+"dur": 2.92,
+"tempo": 1.0,
+"over": -1.47
+},
+{
+"key": "tribe_01",
+"text": "Dua puluh lima orang. Tenda dari kulit. Anak-anak. Api unggun.",
+"out": "dub/id/tribe_01.wav",
+"win": 7.10500000000003,
+"dur": 5.19,
+"tempo": 1.0,
+"over": -1.92
+},
+{
+"key": "tribe_02",
+"text": "Mungkin mereka satu-satunya manusia dalam radius seratus kilometer. Di dunia ini, penduduk seluruh planet lebih sedikit dari satu kota besar hari ini.",
+"out": "dub/id/tribe_02.wav",
+"win": 11.57099999999998,
+"dur": 9.05,
+"tempo": 1.0,
+"over": -2.52
+},
+{
+"key": "tribe_03",
+"text": "[tense, quiet] Masuk ke perkemahan mereka adalah hal paling berbahaya yang pernah kamu lakukan. Kamu tak tahu satu kata pun bahasa mereka. Tak ada orang hidup hari ini yang tahu.",
+"out": "dub/id/tribe_03.wav",
+"win": 10.136000000000035,
+"dur": 10.04,
+"tempo": 1.0,
+"over": -0.1
+},
+{
+"key": "tribe_04",
+"text": "Jadi kamu tunjukkan tangan terbuka. Duduk agak jauh. Tersenyum. Dan menawarkan satu-satunya yang kamu punya: tulang sumsum yang kamu simpan.",
+"out": "dub/id/tribe_04.wav",
+"win": 11.885000000000002,
+"dur": 9.44,
+"tempo": 1.0,
+"over": -2.45
+},
+{
+"key": "tribe_05",
+"text": "[warm] Berbagi makanan punya arti yang sama di semua budaya. Mereka membiarkanmu tinggal.",
+"out": "dub/id/tribe_05.wav",
+"win": 6.947999999999991,
+"dur": 5.53,
+"tempo": 1.0,
+"over": -1.42
+},
+{
+"key": "tribe_06",
+"text": "[wry] Dalam seminggu, kamu tahu kenyataannya. Kamu orang paling tidak berguna di perkemahan.",
+"out": "dub/id/tribe_06.wav",
+"win": 7.3399999999999865,
+"dur": 5.68,
+"tempo": 1.0,
+"over": -1.66
+},
+{
+"key": "tribe_07",
+"text": "Kamu tak bisa menjahit; mereka punya jarum dari tulang. Kamu tak bisa membuat tombak. Tak bisa melacak hewan. [amused] Kira baru enam tahun... dan dia lebih jago bertahan hidup darimu.",
+"out": "dub/id/tribe_07.wav",
+"win": 15.656000000000017,
+"dur": 11.65,
+"tempo": 1.0,
+"over": -4.01
+},
+{
+"key": "wound_00",
+"text": "[serious] Lalu, saat berburu, pemburu yang dulu mengacungkan tombak padamu terkoyak oleh tanduk.",
+"out": "dub/id/wound_00.wav",
+"win": 8.398999999999955,
+"dur": 5.14,
+"tempo": 1.0,
+"over": -3.26
+},
+{
+"key": "wound_01",
+"text": "Beberapa hari kemudian, lukanya merah dan panas. Para tetua menggeleng. Di sini, luka seperti itu mematikan.",
+"out": "dub/id/wound_01.wav",
+"win": 10.384000000000025,
+"dur": 7.74,
+"tempo": 1.0,
+"over": -2.64
+},
+{
+"key": "wound_02",
+"text": "[intrigued] Tapi kamu tahu satu hal yang belum diketahui siapa pun di Bumi: kuman.",
+"out": "dub/id/wound_02.wav",
+"win": 6.387000000000012,
+"dur": 5.07,
+"tempo": 1.0,
+"over": -1.32
+},
+{
+"key": "wound_03",
+"text": "Kamu tak bisa merebus air di mangkuk kayu. Tapi kamu bisa memanaskan batu di api dan memasukkannya ke air dalam kantong kulit, sampai mendidih.",
+"out": "dub/id/wound_03.wav",
+"win": 10.801999999999975,
+"dur": 9.19,
+"tempo": 1.0,
+"over": -1.61
+},
+{
+"key": "wound_04",
+"text": "Kamu membersihkan lukanya. Menjaganya tetap tertutup. Mencuci tanganmu. Dan menunggu.",
+"out": "dub/id/wound_04.wav",
+"win": 7.274999999999989,
+"dur": 6.55,
+"tempo": 1.0,
+"over": -0.73
+},
+{
+"key": "wound_05",
+"text": "[warm, relieved] Dia selamat. Dan sejak hari itu, kamu bukan orang asing lagi.",
+"out": "dub/id/wound_05.wav",
+"win": 6.962000000000001,
+"dur": 5.04,
+"tempo": 1.0,
+"over": -1.92
+},
+{
+"key": "wound_06",
+"text": "Saat ini, di Tiongkok selatan, orang sedang membuat periuk masak tertua yang pernah ditemukan. Kamu ingin menciptakan pertanian. Tapi tak bisa: karbon dioksida di udara terlalu sedikit, dan iklim terlalu berubah-ubah. Pertanian baru muncul delapan ribu tahun lagi.",
+"out": "dub/id/wound_06.wav",
+"win": 18.79499999999997,
+"dur": 17.77,
+"tempo": 1.0,
+"over": -1.02
+},
+{
+"key": "wound_07",
+"text": "[ominous] Dan sekarang ujian sesungguhnya datang. Musim dingin.",
+"out": "dub/id/wound_07.wav",
+"win": 6.061000000000104,
+"dur": 4.26,
+"tempo": 1.0,
+"over": -1.8
+},
+{
+"key": "years_00",
+"text": "[tense] Badai datang. Berminggu-minggu gelap, angin, dan kelaparan.",
+"out": "dub/id/years_00.wav",
+"win": 5.947999999999934,
+"dur": 4.84,
+"tempo": 1.0,
+"over": -1.11
+},
+{
+"key": "years_01",
+"text": "[warm] Kamu selamat, karena perkemahan bertahan bersama. Tak ada yang selamat dari zaman es sendirian.",
+"out": "dub/id/years_01.wav",
+"win": 7.383999999999969,
+"dur": 6.23,
+"tempo": 1.0,
+"over": -1.15
+},
+{
+"key": "years_02",
+"text": "Tahun ketiga. [warm] Sang pemburu memberimu tombakmu sendiri.",
+"out": "dub/id/years_02.wav",
+"win": 5.0590000000000375,
+"dur": 3.89,
+"tempo": 1.0,
+"over": -1.17
+},
+{
+"key": "years_03",
+"text": "Jadi, berapa lama kamu bisa bertahan?",
+"out": "dub/id/years_03.wav",
+"win": 3.3879999999999884,
+"dur": 2.58,
+"tempo": 1.0,
+"over": -0.81
+},
+{
+"key": "years_04",
+"text": "Banyak yang mengira pemburu-pengumpul semuanya mati di usia tiga puluh. Tidak. Rata-rata itu turun karena banyaknya anak yang meninggal muda.",
+"out": "dub/id/years_04.wav",
+"win": 10.179000000000041,
+"dur": 8.79,
+"tempo": 1.0,
+"over": -1.39
+},
+{
+"key": "years_05",
+"text": "Kalau berhasil dewasa, kamu punya peluang nyata mencapai enam puluh... bahkan tujuh puluh.",
+"out": "dub/id/years_05.wav",
+"win": 6.33900000000001,
+"dur": 5.74,
+"tempo": 1.0,
+"over": -0.6
+},
+{
+"key": "years_06",
+"text": "[measured] Jadi inilah skor akhirmu. Bangun di atas es: beberapa jam. Sendirian di stepa: semalam, mungkin dua. [warm, building] Menemukan manusia dan mendapat tempatmu: bertahun-tahun. Mungkin seumur hidup.",
+"out": "dub/id/years_06.wav",
+"win": 14.829999999999995,
+"dur": 14.58,
+"tempo": 1.0,
+"over": -0.25
+},
+{
+"key": "years_07",
+"text": "[mysterious] Tapi kalau kamu tetap tinggal... sesuatu yang aneh terjadi.",
+"out": "dub/id/years_07.wav",
+"win": 5.5310000000000175,
+"dur": 3.94,
+"tempo": 1.0,
+"over": -1.59
+},
+{
+"key": "twist_00",
+"text": "Kamu tinggal. Kamu punya anak. Mereka punya anak. Dua puluh ribu tahun itu sekitar delapan ratus generasi.",
+"out": "dub/id/twist_00.wav",
+"win": 10.748999999999977,
+"dur": 7.91,
+"tempo": 1.0,
+"over": -2.84
+},
+{
+"key": "twist_01",
+"text": "Pada 2004, ilmuwan Rohde, Olson, dan Chang menghitung sesuatu yang menakjubkan.",
+"out": "dub/id/twist_01.wav",
+"win": 8.998999999999977,
+"dur": 5.76,
+"tempo": 1.0,
+"over": -3.24
+},
+{
+"key": "twist_02",
+"text": "Mundurlah cukup jauh, antara lima dan lima belas ribu tahun, dan setiap orang yang hidup saat itu adalah leluhur dari tak seorang pun hari ini... atau leluhur semua orang.",
+"out": "dub/id/twist_02.wav",
+"win": 13.963000000000033,
+"dur": 10.76,
+"tempo": 1.0,
+"over": -3.2
+},
+{
+"key": "twist_03",
+"text": "[awed, building] Kamu mundur dua puluh ribu tahun. Jika garis keturunanmu bertahan... kamu menjadi leluhur dari delapan koma dua miliar orang yang hidup hari ini.",
+"out": "dub/id/twist_03.wav",
+"win": 17.07099999999998,
+"dur": 9.29,
+"tempo": 1.0,
+"over": -7.78
+},
+{
+"key": "twist_04",
+"text": "[whispers] Termasuk... kamu.",
+"out": "dub/id/twist_04.wav",
+"win": 5.779999999999927,
+"dur": 1.62,
+"tempo": 1.0,
+"over": -4.16
+},
+{
+"key": "end_00",
+"text": "[softly, intrigued] Lain kali... jamnya tidak maju. [pause] Jamnya berhenti.",
+"out": "dub/id/end_00.wav",
+"win": 6.186000000000104,
+"dur": 4.45,
+"tempo": 1.0,
+"over": -1.74
+},
+{
+"key": "end_01",
+"text": "[warm] Berapa lama kamu akan bertahan? Beberapa jam, semalam, atau seumur hidup? Tulis di bawah.",
+"out": "dub/id/end_01.wav",
+"win": 10.013999999999964,
+"dur": 6.71,
+"tempo": 1.0,
+"over": -3.3
+}
+]

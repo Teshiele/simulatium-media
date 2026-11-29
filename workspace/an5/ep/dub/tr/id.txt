@@ -1,0 +1,75 @@
+l1|[softly] Malam ini, kamu tertidur di sofa, seperti malam-malam biasanya.
+welcome|[softly, intimate] Selamat datang di Simulatium. Setiap simulasi berbasis sains nyata. [pause] Dimulai... [whispers] sekarang.
+l2|[hushed] Tapi saat kamu membuka mata...
+l3|[awed, quietly] Kamu memakai piyama, di tengah salju, dua puluh ribu tahun sebelum kamu lahir.
+l4|[slow, reverent] Tak ada jalan, tak ada rumah, tak ada yang bicara bahasamu. Hanya angin... dan mereka.
+l5|[low, serious] Kebanyakan orang tak akan melihat matahari terbit besok.
+l6|[warm, determined] Tapi kamu akan mencoba. Dan jam di pergelangan tanganmu baru saja mulai.
+promise_00|[softly] Di akhir video ini, kamu akan tahu persis berapa lama kamu bertahan.
+promise_01|[intrigued, quietly] Dan kamu akan tahu sesuatu tentang dirimu... yang benar saat ini juga.
+where_00|[calm, wonder] Ini masa terdingin bumi dalam seratus ribu tahun.
+where_01|Es setebal tiga kilometer menutupi Kanada dan Eropa utara. Begitu banyak air terkunci di dalamnya, sampai laut turun seratus dua puluh lima meter.
+where_02|Kamu bisa berjalan kaki dari London ke Paris. Dari Siberia ke Alaska.
+where_03|Di atas lapisan es, kamu bertahan beberapa jam. Di daerah tropis, mungkin semalam. [low] Tapi kamu terbangun di sini: stepa mamut.
+where_04|[light, inviting] Kamu menonton dari mana? Tulis di kolom komentar, dan kami beri tahu apakah kamu bisa melewati malam pertama.
+where_05|[low, ominous] Karena di luar sana... sesuatu sudah melihatmu.
+minutes_00|[tense] Menit ketiga. Tubuhmu sudah memutuskan sesuatu tanpamu.
+minutes_01|Untuk melindungi jantung dan otakmu, darah ditarik dari tangan dan kakimu.
+minutes_02|Lalu angin datang.
+minutes_03|[urgent] Pada minus dua puluh, angin tiga puluh kilometer per jam terasa seperti minus tiga puluh tiga. Radang dingin bisa mulai dalam waktu kurang dari setengah jam.
+minutes_04|Aturan pertama bertahan hidup: menjauh dari angin.
+minutes_05|[relieved, softly] Dan untuk pertama kalinya sejak terbangun... kamu bisa merasakan jarimu.
+minutes_06|[ominous] Tapi cahaya sudah mulai hilang.
+night_00|[tense] Jam ketiga. Matahari terbenam, dan suhu turun sepuluh derajat lagi.
+night_01|Kamu butuh api.
+night_02|Orang di sini bisa membuatnya hampir dari ketiadaan: tongkat yang diputar di atas kayu kering, atau batu api yang dipukulkan ke batu bernama pirit.
+night_03|[wry] Di film, hanya butuh beberapa detik. Kamu butuh sejam memutar... dua lecet... seutas asap tipis... [flat] lalu tak ada apa-apa.
+night_04|Jadi kamu melakukan apa yang dilakukan para ahli. Kamu isi piyamamu dengan rumput kering. Rumput menahan udara, seperti selimut tebal.
+night_05|Lalu kamu menggali gundukan salju. Salju sebagian besar adalah udara. Di dalamnya, suhu bisa mendekati nol, meski di luar minus tiga puluh.
+night_06|[hushed] Ini malam terpanjang dalam hidupmu.
+night_07|[warm, relieved] Tapi saat matahari terbit... kamu masih di sini.
+night_08|[intrigued] Dan di cakrawala... segaris asap tipis. Asap berarti api. Dan api berarti manusia.
+days_00|[weary] Hari ketiga. Sudah dua hari kamu berjalan menuju asap itu, dan tenagamu hampir habis.
+days_01|Dalam dingin seperti ini, kamu membakar tiga ribu lima ratus kalori sehari. Kamu belum makan apa pun.
+days_02|Kamu haus, tapi kamu tidak makan salju. Mencairkannya di dalam tubuh akan menghabiskan panas yang tak kamu punya.
+days_03|[frustrated] Dan di sekelilingmu... makanan. Rusa kutub. Kuda liar. Bison. Mamut yang lebih berat dari truk. Tapi tanpa tombak, tak satu pun milikmu.
+days_04|Lalu kamu menemukannya. Seekor bison. Setengah dimakan. Masih hangat.
+days_05|Kebanyakan orang akan mengincar dagingnya. Tapi daging tanpa lemak saja tak akan membuatmu bertahan. Yang tubuhmu butuhkan adalah lemak.
+days_06|Jadi kamu memecahkan tulangnya... dan memakan sumsumnya. Bahan bakar murni.
+days_07|[slow, whispering] Lalu kamu sadar. Apa pun yang membunuh bison ini... masih ada di sini.
+lion_00|[barely a whisper] Singa gua. Lebih besar dari singa mana pun saat ini.
+lion_01|[tense, measured] Semua nalurimu menyuruhmu lari. Jangan. Bagi singa, lari adalah tanda mangsa.
+lion_02|Jadi kamu melakukan hal tersulit di dunia. Kamu berdiri tegak. Membuat dirimu tampak besar. Dan mundur. Perlahan.
+lion_03|[exhales, relieved] Singa itu memperhatikan... lalu kembali ke buruannya. Ia sudah makan semalam.
+lion_04|[warm, direct] Kalau kamu masih hidup sampai sini, kamu lebih hebat dari kebanyakan orang. Tetap bersamaku... dan subscribe. Karena yang terjadi selanjutnya makin aneh.
+tribe_00|[tense] Minggu ketiga. Kamu sampai di asap itu.
+tribe_01|Dua puluh lima orang. Tenda dari kulit. Anak-anak. Api unggun.
+tribe_02|Mungkin mereka satu-satunya manusia dalam radius seratus kilometer. Di dunia ini, penduduk seluruh planet lebih sedikit dari satu kota besar hari ini.
+tribe_03|[tense, quiet] Masuk ke perkemahan mereka adalah hal paling berbahaya yang pernah kamu lakukan. Kamu tak tahu satu kata pun bahasa mereka. Tak ada orang hidup hari ini yang tahu.
+tribe_04|Jadi kamu tunjukkan tangan terbuka. Duduk agak jauh. Tersenyum. Dan menawarkan satu-satunya yang kamu punya: tulang sumsum yang kamu simpan.
+tribe_05|[warm] Berbagi makanan punya arti yang sama di semua budaya. Mereka membiarkanmu tinggal.
+tribe_06|[wry] Dalam seminggu, kamu tahu kenyataannya. Kamu orang paling tidak berguna di perkemahan.
+tribe_07|Kamu tak bisa menjahit; mereka punya jarum dari tulang. Kamu tak bisa membuat tombak. Tak bisa melacak hewan. [amused] Kira baru enam tahun... dan dia lebih jago bertahan hidup darimu.
+wound_00|[serious] Lalu, saat berburu, pemburu yang dulu mengacungkan tombak padamu terkoyak oleh tanduk.
+wound_01|Beberapa hari kemudian, lukanya merah dan panas. Para tetua menggeleng. Di sini, luka seperti itu mematikan.
+wound_02|[intrigued] Tapi kamu tahu satu hal yang belum diketahui siapa pun di Bumi: kuman.
+wound_03|Kamu tak bisa merebus air di mangkuk kayu. Tapi kamu bisa memanaskan batu di api dan memasukkannya ke air dalam kantong kulit, sampai mendidih.
+wound_04|Kamu membersihkan lukanya. Menjaganya tetap tertutup. Mencuci tanganmu. Dan menunggu.
+wound_05|[warm, relieved] Dia selamat. Dan sejak hari itu, kamu bukan orang asing lagi.
+wound_06|Saat ini, di Tiongkok selatan, orang sedang membuat periuk masak tertua yang pernah ditemukan. Kamu ingin menciptakan pertanian. Tapi tak bisa: karbon dioksida di udara terlalu sedikit, dan iklim terlalu berubah-ubah. Pertanian baru muncul delapan ribu tahun lagi.
+wound_07|[ominous] Dan sekarang ujian sesungguhnya datang. Musim dingin.
+years_00|[tense] Badai datang. Berminggu-minggu gelap, angin, dan kelaparan.
+years_01|[warm] Kamu selamat, karena perkemahan bertahan bersama. Tak ada yang selamat dari zaman es sendirian.
+years_02|Tahun ketiga. [warm] Sang pemburu memberimu tombakmu sendiri.
+years_03|Jadi, berapa lama kamu bisa bertahan?
+years_04|Banyak yang mengira pemburu-pengumpul semuanya mati di usia tiga puluh. Tidak. Rata-rata itu turun karena banyaknya anak yang meninggal muda.
+years_05|Kalau berhasil dewasa, kamu punya peluang nyata mencapai enam puluh... bahkan tujuh puluh.
+years_06|[measured] Jadi inilah skor akhirmu. Bangun di atas es: beberapa jam. Sendirian di stepa: semalam, mungkin dua. [warm, building] Menemukan manusia dan mendapat tempatmu: bertahun-tahun. Mungkin seumur hidup.
+years_07|[mysterious] Tapi kalau kamu tetap tinggal... sesuatu yang aneh terjadi.
+twist_00|Kamu tinggal. Kamu punya anak. Mereka punya anak. Dua puluh ribu tahun itu sekitar delapan ratus generasi.
+twist_01|Pada 2004, ilmuwan Rohde, Olson, dan Chang menghitung sesuatu yang menakjubkan.
+twist_02|Mundurlah cukup jauh, antara lima dan lima belas ribu tahun, dan setiap orang yang hidup saat itu adalah leluhur dari tak seorang pun hari ini... atau leluhur semua orang.
+twist_03|[awed, building] Kamu mundur dua puluh ribu tahun. Jika garis keturunanmu bertahan... kamu menjadi leluhur dari delapan koma dua miliar orang yang hidup hari ini.
+twist_04|[whispers] Termasuk... kamu.
+end_00|[softly, intrigued] Lain kali... jamnya tidak maju. [pause] Jamnya berhenti.
+end_01|[warm] Berapa lama kamu akan bertahan? Beberapa jam, semalam, atau seumur hidup? Tulis di bawah.

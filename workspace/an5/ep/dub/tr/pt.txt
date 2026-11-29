@@ -1,0 +1,75 @@
+l1|[softly] Esta noite, você adormece no sofá, como em qualquer outra noite.
+welcome|[softly, intimate] Bem-vindo ao Simulatium. Cada simulação é baseada em ciência real. [pause] Esta começa... [whispers] agora.
+l2|[hushed] Mas quando você abre os olhos...
+l3|[awed, quietly] Você está de pijama, na neve, vinte mil anos antes de nascer.
+l4|[slow, reverent] Sem estradas, sem casas, ninguém que fale a sua língua. Só o vento... e eles.
+l5|[low, serious] A maioria não veria o nascer do sol de amanhã.
+l6|[warm, determined] Mas você vai tentar. E o relógio no seu pulso acabou de começar.
+promise_00|[softly] No final, você vai saber exatamente quanto tempo duraria.
+promise_01|[intrigued, quietly] E vai descobrir algo sobre você... que é verdade agora mesmo.
+where_00|[calm, wonder] Este é o momento mais frio do planeta em cem mil anos.
+where_01|Gelo com três quilômetros de espessura cobre o Canadá e o norte da Europa. Tanta água está presa nele que o mar baixou cento e vinte e cinco metros.
+where_02|Daria para ir a pé de Londres a Paris. Da Sibéria ao Alasca.
+where_03|No gelo, você duraria horas. Nos trópicos, talvez uma noite. [low] Mas você acordou aqui: a estepe dos mamutes.
+where_04|[light, inviting] De onde você está assistindo? Conta nos comentários, e a gente diz se você passaria da primeira noite.
+where_05|[low, ominous] Porque, em algum lugar lá fora... alguma coisa já notou você.
+minutes_00|[tense] Minuto três. Seu corpo já tomou uma decisão sem você.
+minutes_01|Para proteger o coração e o cérebro, ele está tirando o sangue das suas mãos e dos seus pés.
+minutes_02|Então o vento chega.
+minutes_03|[urgent] A menos vinte, um vento de trinta por hora dá sensação de menos trinta e três. O congelamento começa em menos de meia hora.
+minutes_04|Regra número um: saia do vento.
+minutes_05|[relieved, softly] E pela primeira vez desde que acordou... você sente os dedos.
+minutes_06|[ominous] Mas a luz já está indo embora.
+night_00|[tense] Hora três. O sol se foi, e a temperatura cai mais dez graus.
+night_01|Você precisa de fogo.
+night_02|O povo daqui sabia fazer quase do nada: um graveto girando contra madeira seca, ou sílex batido numa pedra chamada pirita.
+night_03|[wry] Nos filmes, leva segundos. Pra você, leva uma hora girando... duas bolhas... um fio de fumaça... [flat] e depois nada.
+night_04|Então você faz o que os especialistas fazem. Enche o pijama de capim seco. Ele prende o ar, como um edredom.
+night_05|Depois cava num monte de neve. A neve é quase só ar. Lá dentro, fica perto de zero, mesmo com trinta abaixo de zero lá fora.
+night_06|[hushed] É a noite mais longa da sua vida.
+night_07|[warm, relieved] Mas ao amanhecer... você ainda está aqui.
+night_08|[intrigued] E no horizonte... uma fina linha de fumaça. Fumaça significa fogo. E fogo significa gente.
+days_00|[weary] Dia três. Você caminha há dois dias em direção à fumaça, e seu corpo está no limite.
+days_01|Neste frio, você queima três mil e quinhentas calorias por dia. E não comeu nada.
+days_02|Você está com sede, mas não come a neve. Derretê-la por dentro custaria um calor que você não tem.
+days_03|[frustrated] E ao seu redor... comida. Renas. Cavalos selvagens. Bisões. Mamutes mais pesados que um caminhão. Mas sem uma lança, nada disso é seu.
+days_04|Então você encontra. Um bisão. Meio comido. Ainda quente.
+days_05|A maioria iria direto na carne. Mas só carne magra não vai te manter vivo aqui. O que seu corpo precisa é gordura.
+days_06|Então você quebra os ossos... e come o tutano. Combustível puro.
+days_07|[slow, whispering] E aí você percebe. O que matou esse bisão... ainda está aqui.
+lion_00|[barely a whisper] Um leão-das-cavernas. Maior que qualquer leão de hoje.
+lion_01|[tense, measured] Todo o seu instinto manda correr. Não corra. Para um leão, correr é o que a presa faz.
+lion_02|Então você faz a coisa mais difícil do mundo. Fica de pé. Se faz grande. E dá um passo para trás. Devagar.
+lion_03|[exhales, relieved] O leão observa... e volta para a presa. Ele já comeu ontem à noite.
+lion_04|[warm, direct] Se você ainda está vivo até aqui, está indo melhor que a maioria. Fica comigo... e se inscreve. Porque o que vem agora é ainda mais estranho.
+tribe_00|[tense] Semana três. Você chega à fumaça.
+tribe_01|Vinte e cinco pessoas. Tendas de couro. Crianças. Uma fogueira.
+tribe_02|Talvez sejam os únicos humanos num raio de cem quilômetros. Neste mundo, há menos gente no planeta inteiro do que numa cidade grande de hoje.
+tribe_03|[tense, quiet] Entrar no acampamento é a coisa mais perigosa que você já fez. Você não sabe uma palavra da língua deles. Ninguém vivo hoje sabe.
+tribe_04|Então você mostra as mãos abertas. Senta a distância. Sorri. E oferece a única coisa que tem: os ossos com tutano que guardou.
+tribe_05|[warm] Dividir comida significa a mesma coisa em todas as culturas. Eles deixam você ficar.
+tribe_06|[wry] Em uma semana, você descobre a verdade. Você é a pessoa menos útil do acampamento.
+tribe_07|Você não sabe costurar; eles têm agulhas de osso. Não sabe fazer uma lança. Não sabe rastrear. [amused] A Kira tem seis anos... e sobrevive melhor que você.
+wound_00|[serious] Então, numa caçada, o caçador que apontou a lança para você é rasgado por um chifre.
+wound_01|Dias depois, a ferida está vermelha e quente. Os mais velhos balançam a cabeça. Aqui, uma ferida assim mata.
+wound_02|[intrigued] Mas você sabe algo que ninguém na Terra sabe ainda: germes.
+wound_03|Não dá para ferver água numa tigela de madeira. Mas dá para aquecer pedras no fogo e jogá-las na água numa bolsa de couro, até ferver.
+wound_04|Você limpa a ferida. Mantém coberta. Lava as mãos. E espera.
+wound_05|[warm, relieved] Ele vive. E desde aquele dia, você não é mais um estranho.
+wound_06|Agora mesmo, no sul da China, estão fazendo as panelas mais antigas já encontradas. Você adoraria inventar a agricultura. Não dá: há pouco dióxido de carbono no ar, e o clima muda demais. A agricultura está a oito mil anos de distância.
+wound_07|[ominous] E agora vem o verdadeiro teste. O inverno.
+years_00|[tense] As tempestades chegam. Semanas de escuridão, vento e fome.
+years_01|[warm] Você sobrevive, porque o acampamento sobrevive junto. Ninguém sobrevive sozinho à era do gelo.
+years_02|Ano três. [warm] O caçador te entrega uma lança só sua.
+years_03|Então, quanto tempo você duraria de verdade?
+years_04|Muita gente acha que caçadores-coletores morriam aos trinta. Não morriam. Essa média cai por causa das muitas crianças que morriam cedo.
+years_05|Chegando à idade adulta, você tinha boas chances de ver os sessenta... até os setenta.
+years_06|[measured] Então aqui está sua pontuação final. Acordar no gelo: algumas horas. Sozinho na estepe: uma noite, talvez duas. [warm, building] Encontrar pessoas e conquistar seu lugar: anos. Talvez uma vida inteira.
+years_07|[mysterious] Mas se você ficar... algo estranho acontece.
+twist_00|Você fica. Tem filhos. Eles têm filhos. Vinte mil anos são cerca de oitocentas gerações.
+twist_01|Em 2004, os cientistas Rohde, Olson e Chang calcularam algo impressionante.
+twist_02|Volte o suficiente, entre cinco e quinze mil anos, e cada pessoa viva é ancestral de ninguém vivo hoje... ou ancestral de todo mundo.
+twist_03|[awed, building] Você voltou vinte mil anos. Se a sua linhagem sobreviver... você se torna ancestral de todos os oito vírgula dois bilhões de pessoas vivas hoje.
+twist_04|[whispers] Inclusive... você.
+end_00|[softly, intrigued] Da próxima vez... o relógio não avança. [pause] Ele para.
+end_01|[warm] Quanto tempo você teria durado? Horas, uma noite ou uma vida inteira? Conta aqui embaixo.
