@@ -173,3 +173,11 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 7. **Never play a clip backwards.** The compositor used to ping-pong a clip that was shorter than its shot (Tesh: "the last second plays in reverse"). Now: slow up to 1.8×, otherwise stretch forward; any shot still short gets a **Veo extension** from its last good frame (`build/ext/join.py`). Run the "still short" check before every render.
 8. **Mix memory:** one `build3.py` audio mix needs ~5 GB; never run it beside a video render or a second mix (an OOM kill is silent in a loop).
 - **Chat upload limit is 400 MiB (30 Nov 2026).** A 415 MiB Ep 3 master was refused. Size 4K masters to ≤385 MiB: ≈2.15 Mb/s video + 192 kb/s audio for 22 min.
+
+
+## Thumbnail rules (Ep 3, Tesh 1 Dec)
+1. Movie-poster / Hollywood one-sheet look, not bold white "YouTube" text: Cinzel (Trajan-style) title in metallic gold, wide tracking; film grade, grain, thin letterbox.
+2. Top: the real SIMULATIUM wordmark with a small "PRESENTS". Bottom: tagline in bold tracked caps above the title, a gold rule with a dot, a credit line below ("4.5 BILLION YEARS · ONE SURVIVOR"). Bold caps for the small lines, so they read on a phone.
+3. Multi-era episodes: round gold-ringed medallions (~250 px on a 2560 canvas) on an arc, in time order, with clear space under "PRESENTS". At most one medallion may contain the hero. Crop each medallion tight on a recognisable subject.
+4. Backgrounds are episode keyframes (no new credits). Scripts: an5/ep3/thumb/poster2.py, eras.py, medal.py (fonts from npm @fontsource/cinzel and cormorant-garamond, copied to thumb/fonts).
+5. Ep 3 choice: lead A8b (arc over the meteor-storm forest), Test & Compare A3b (arc over the asteroid strike).
