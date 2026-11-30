@@ -2,7 +2,7 @@
 (full-frame derez into sim space -> survival stamp -> tier board -> rez into the next world); HUD checklist, corner year bug,
 watch-face numbers, source chips; audio = Isla + score + ambience + sim SFX, -14 LUFS.
 Usage: python3 build3.py OUT.mp4 --to SECTION   (renders from the start through SECTION)"""
-import sys, os, json, subprocess, math, numpy as np
+import sys, os, json, subprocess, math, re, numpy as np
 sys.path.insert(0, '/home/claude/an5/ep'); sys.path.insert(0, '/home/claude/an5/ep3')
 os.chdir('/home/claude/an5/ep3')
 import simfx, shots
@@ -410,10 +410,11 @@ for p in plan:
 for part in [EV]:
     for t_, pth, g in part:
         if t_ < END: add(pth, t_, g + SFXG.get(pth, 0.0), ',lowpass=f=5000')
-SFXB = None
+SFXB = SUBB = None
 if os.path.exists('build/sfx_bus.wav') and '--no-sfx' not in args:   # sound-design bus (sd3.py): its own, lighter ducking
-    SFXB = n; add('build/sfx_bus.wav', 0.0, 3.0)
-mix_v = ''.join(f'[a{i}]' for i in range(NV)); OI = [i for i in range(NV, n) if i != SFXB]; mix_o = ''.join(f'[a{i}]' for i in OI)
+    SFXB = n; add('build/sfx_bus.wav', 0.0, 1.0)
+    if os.path.exists('build/sub_bus.wav'): SUBB = n; add('build/sub_bus.wav', 0.0, 3.0)
+mix_v = ''.join(f'[a{i}]' for i in range(NV)); OI = [i for i in range(NV, n) if i not in (SFXB, SUBB)]; mix_o = ''.join(f'[a{i}]' for i in OI)
 if SFXB is None:
     fc = ';'.join(filt) + f';{mix_v}amix=inputs={NV}:normalize=0,asplit=2[vo][vo2];{mix_o}amix=inputs={len(OI)}:normalize=0[bed];' \
          f'[vo]apad[vop];[bed][vop]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];[bd][vo2]amix=inputs=2:normalize=0,apad,atrim=0:{END:.3f},' \
@@ -421,11 +422,20 @@ if SFXB is None:
 else:
     fc = ';'.join(filt) + f';{mix_v}amix=inputs={NV}:normalize=0,asplit=3[vo][vo2][vo3];{mix_o}amix=inputs={len(OI)}:normalize=0[bed];' \
          f'[vo]apad[vop];[bed][vop]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];' \
-         f'[vo3]apad[vop3];[a{SFXB}][vop3]sidechaincompress=threshold=0.06:ratio=2:attack=15:release=350[sx];' \
-         f'[bd][sx][vo2]amix=inputs=3:normalize=0,apad,atrim=0:{END:.3f},' \
-         f'loudnorm=I=-14:TP=-1.5:LRA=13,alimiter=limit=0.95:level=disabled[out]'
+         f'[a{SFXB}]asplit=2[sxa][sxb];[sxa]lowpass=f=110:p=2[sxl];[sxb]highpass=f=110:p=2[sxh];' \
+         f'[vo3]apad[vop3];[sxh][vop3]sidechaincompress=threshold=0.06:ratio=2:attack=15:release=350[sx];' \
+         f'[bd][sx][sxl][a{SUBB}][vo2]amix=inputs=5:normalize=0,apad,atrim=0:{END:.3f}[out]'   # low end never ducks: it doesn't mask speech
+    TWOPASS = True
 AW = f'build/_a_{LANG}.wav' if LANG else 'build/_a.wav'
-subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-c:a', 'pcm_s16le', AW], check=True)
+if SFXB is not None:   # v3: keep the dynamics. Mix to float, measure, one linear gain to -14 LUFS, then a true-peak limiter
+    RAW = AW[:-4] + '_raw.wav'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-c:a', 'pcm_f32le', RAW], check=True)
+    o = subprocess.run(['ffmpeg', '-v', 'info', '-i', RAW, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', o)[-1]); gdb = -13.2 - I          # the limiter takes ~0.8 dB back
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', RAW, '-af', f'volume={gdb:.2f}dB,alimiter=limit=0.85:attack=3:release=60:level=disabled',
+                    '-ar', '48000', '-c:a', 'pcm_s16le', AW], check=True); os.remove(RAW); print('mix gain', round(gdb, 2))
+else:
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-c:a', 'pcm_s16le', AW], check=True)
 if LANG or '--track' in args:   # language track only (m4a), sample-aligned with the master
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', AW, '-c:a', 'aac', '-b:a', '256k', OUT], check=True); os.remove(AW); print('done', OUT); sys.exit(0)
 VIN = args[args.index('--video') + 1] if '--video' in args else 'build/_v.mp4'
