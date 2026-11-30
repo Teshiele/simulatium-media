@@ -359,7 +359,10 @@ if '--audio-only' not in args: json.dump({'0': sfx}, open('build/_sfx.json', 'w'
 # ---------------- audio
 L = json.load(open('vo/lines.json')); inputs = []; filt = []; n = 0
 def add(path, t, gain=0.0, extra=''):
-    global n; inputs.extend(['-i', path]); d_ = int(t * 1000)
+    global n
+    cp = 'clean/' + os.path.splitext(path)[0] + '.wav'          # de-whined copy (hfclean.py) of music/ambience/effects
+    if not path.startswith(('vo/', 'dub/', 'build/')) and os.path.exists(cp) and '--raw' not in args: path = cp
+    inputs.extend(['-i', path]); d_ = int(t * 1000)
     filt.append(f'[{n}:a]aresample=48000,aformat=channel_layouts=stereo{extra},volume={gain}dB,adelay={d_}|{d_}[a{n}]'); n += 1
 LANG = args[args.index('--lang') + 1] if '--lang' in args else None   # dub track: same mix, dub lines placed on the English starts
 PLACED = {}
@@ -407,10 +410,20 @@ for p in plan:
 for part in [EV]:
     for t_, pth, g in part:
         if t_ < END: add(pth, t_, g + SFXG.get(pth, 0.0), ',lowpass=f=5000')
-mix_v = ''.join(f'[a{i}]' for i in range(NV)); mix_o = ''.join(f'[a{i}]' for i in range(NV, n))
-fc = ';'.join(filt) + f';{mix_v}amix=inputs={NV}:normalize=0,asplit=2[vo][vo2];{mix_o}amix=inputs={n - NV}:normalize=0[bed];' \
-     f'[vo]apad[vop];[bed][vop]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];[bd][vo2]amix=inputs=2:normalize=0,apad,atrim=0:{END:.3f},' \
-     f'loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.95:level=disabled[out]'
+SFXB = None
+if os.path.exists('build/sfx_bus.wav') and '--no-sfx' not in args:   # sound-design bus (sd3.py): its own, lighter ducking
+    SFXB = n; add('build/sfx_bus.wav', 0.0, 3.0)
+mix_v = ''.join(f'[a{i}]' for i in range(NV)); OI = [i for i in range(NV, n) if i != SFXB]; mix_o = ''.join(f'[a{i}]' for i in OI)
+if SFXB is None:
+    fc = ';'.join(filt) + f';{mix_v}amix=inputs={NV}:normalize=0,asplit=2[vo][vo2];{mix_o}amix=inputs={len(OI)}:normalize=0[bed];' \
+         f'[vo]apad[vop];[bed][vop]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];[bd][vo2]amix=inputs=2:normalize=0,apad,atrim=0:{END:.3f},' \
+         f'loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.95:level=disabled[out]'
+else:
+    fc = ';'.join(filt) + f';{mix_v}amix=inputs={NV}:normalize=0,asplit=3[vo][vo2][vo3];{mix_o}amix=inputs={len(OI)}:normalize=0[bed];' \
+         f'[vo]apad[vop];[bed][vop]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];' \
+         f'[vo3]apad[vop3];[a{SFXB}][vop3]sidechaincompress=threshold=0.06:ratio=2:attack=15:release=350[sx];' \
+         f'[bd][sx][vo2]amix=inputs=3:normalize=0,apad,atrim=0:{END:.3f},' \
+         f'loudnorm=I=-14:TP=-1.5:LRA=13,alimiter=limit=0.95:level=disabled[out]'
 AW = f'build/_a_{LANG}.wav' if LANG else 'build/_a.wav'
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-c:a', 'pcm_s16le', AW], check=True)
 if LANG or '--track' in args:   # language track only (m4a), sample-aligned with the master
