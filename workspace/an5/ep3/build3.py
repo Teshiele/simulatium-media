@@ -50,8 +50,8 @@ _LT = {l['key']: l for l in json.load(open('vo/lines.json'))}
 for k, cue, txt in CUECHIPS:   # word-cued: position of the cue in the line text, scaled to the spoken duration
     tx = _LT[k]['text'].split('] ', 1)[-1]; CHIPS.append((k, max(0.0, tx.lower().index(cue.lower()) / len(tx) * _LT[k]['dur'] - 0.2), txt))
 SOURCES = [c[2] for c in CHIPS[1:]]
-TRIM = {'OU2': (0.0, 1.4), 'CB3': (0.0, 3.4), 'CO2': (0.0, 4.6), 'CO5': (0.0, 3.9), 'AR10': (0.0, 4.3), 'CO3': (3.2, 7.9),
-        'SN7': (1.8, 7.9), 'DE6': (0.0, 4.6), 'CB6': (0.0, 4.2), 'DE9': (0.0, 5.6), 'JU1': (1.4, 5.9), 'CR1': (0.0, 3.4), 'LU2': (3.0, 5.9), 'TO4': (0.0, 5.2), 'TO6': (2.4, 5.9), 'JU4b': (0.0, 4.6)}   # QA: avoid melted face, push into head, sole to camera, finger
+TRIM = {'CB3': (0.0, 3.4), 'CO2': (0.0, 4.6), 'CO5': (0.0, 3.9), 'AR10': (0.0, 4.3), 'CO3': (3.2, 7.9),
+        'SN7': (1.8, 7.9), 'DE9': (0.0, 5.6), 'JU1': (1.4, 5.9), 'TO4': (0.0, 5.2), 'TO6': (2.4, 5.9), 'JU4b': (0.0, 4.6)}   # QA: avoid melted face, push into head, sole to camera, finger
 ZOOM = {'HA2': 1.35, 'AS6': 1.12}   # letterboxed keyframe
 WATCH = {'CO6': ('down', 9), 'AR10': ('up', 118), 'SN9': ('up', 293), 'SI8': ('fixed', '21d'), 'DE10': ('fixed', '28d')}   # watch display numbers on these shots
 # ---------------- schedule
@@ -88,7 +88,7 @@ for p in plan: p['fa'] = int(round(p['a'] * FPS)); p['fb'] = int(round(p['b'] * 
 def dur(p): return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p], capture_output=True, text=True).stdout)
 def frames(sid, n, spmax=1.5):
     """n frames of shot sid: slowed up to 1.5x to fill, then ping-pong for scenery; centre-cropped to 2.39:1."""
-    path = CLIPS + sid + '.mp4'; tin, tout = TRIM.get(sid, (0.0, dur(path) - 0.08)); L = tout - tin; sp = min(1.5 / spmax, max(1.0, n / FPS / L))
+    path = CLIPS + sid + ".mp4"; tin, tout = TRIM.get(sid, (0.0, dur(path) - 0.08)); L = tout - tin; sp = min(1.8 / spmax, max(1.0, n / FPS / L))   # Tesh 30 Nov: no reverse; slow up to 1.8x, longer gaps get Veo extensions
     z = ZOOM.get(sid, 1.0); zc = f'crop=iw/{z}:ih/{z},' if z != 1.0 else ''
     vf = f'{zc}setpts={sp:.4f}*PTS,fps={FPS},scale={W}:-2:flags=lanczos,crop={W}:{H}:0:(ih-{H})/2,{G}'
     rd = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{tin:.3f}', '-t', f'{L:.3f}', '-i', path, '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
@@ -99,11 +99,7 @@ def frames(sid, n, spmax=1.5):
         F.append(cv2.imencode('.jpg', np.frombuffer(buf, np.uint8).reshape(H, W, 3), [cv2.IMWRITE_JPEG_QUALITY, 96])[1])
     rd.stdout.close(); rd.wait()
     if len(F) >= n: return F[:n]
-    idx = []; k = 0; d = 1
-    while len(idx) < n:
-        idx.append(k); k += d
-        if k >= len(F) or k < 0: d = -d; k += 2 * d
-    return [F[i] for i in idx]
+    return [F[min(len(F) - 1, int(i * len(F) / n))] for i in range(n)]   # never ping-pong (reads as reverse): stretch forward instead
 yy, xx = np.mgrid[:H, :W]
 GRID = (((xx % 48) < 1) | ((yy % 48) < 1)).astype(np.float32)
 def simspace(t):
@@ -444,7 +440,7 @@ if SFXB is not None:
     os.remove(SFX_); os.remove(SVO_)
     o = subprocess.run(['ffmpeg', '-v', 'info', '-i', RAW, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
     I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', o)[-1]); gdb = -13.4 - I          # the limiter takes ~0.6 dB back
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', RAW, '-af', f'volume={gdb:.2f}dB,alimiter=limit=0.8:attack=3:release=60:level=disabled',
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', RAW, '-af', f'volume={gdb:.2f}dB,alimiter=limit={os.environ.get("LIMIT", "0.8")}:attack=3:release=60:level=disabled',
                     '-ar', '48000', '-c:a', 'pcm_s16le', AW], check=True); os.remove(RAW); print('mix gain', round(gdb, 2))
 else:
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-c:a', 'pcm_s16le', AW], check=True)
