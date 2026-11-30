@@ -4,6 +4,7 @@ K = open('/home/claude/bbc/.key').read().strip(); H = {'xi-api-key': K}
 FX = {
  'amb_hadean': ('Deep volcanic rumble, hissing steam vents, crackling cooling lava, distant rolling thunder, no voices', 22),
  'amb_archean': ('Calm shallow sea gently lapping on rocks, soft warm wind, very quiet and alien, no birds, no insects, no voices', 22),
+ 'sim_complete': ('Gentle warm digital power-down: a soft low synth swell, a calm two-note descending chime and an airy shimmer tail that settles into quiet, cinematic, no harsh high frequencies, no beeps', 4),
  'stamp': ('Deep soft digital impact with a short airy shimmer tail, cinematic interface hit', 2),
  'derez': ('Glassy digital disintegration, shimmering particles dissolving upward, soft whoosh', 2),
  'rez_in': ('Digital materialise, rising shimmering particles assemble into a soft bass thump', 2),

@@ -71,6 +71,7 @@ CUES.update({
  'm18': F('today', [('home', .45, ['warm intimate', 'soft piano and strings', 'gentle smile']),
                     ('the fish in your arm', .35, ['wonder', 'building emotional strings']),
                     ('your guess', .20, ['playful', 'light and curious'])]),
+ 'm20': [S('end screen', 20, ['light and warm', 'soft felt piano carrying the signature theme', 'gentle pads and quiet strings', 'calm and satisfied', 'slow tempo', 'fades out gently at the end'])],   # Tesh 30 Nov: light music under the credits
  'm19': F('outro', [('the future', .30, ['mysterious', 'forward-moving pulse', 'intrigue']),
                     ('the last era', .12, ['ominous hint', 'single low note']),
                     ('end screen', .58, ['signature theme reprise', 'warm and confident', 'gentle pulse', 'fades out at the end'])]),

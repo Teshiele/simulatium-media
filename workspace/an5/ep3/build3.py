@@ -81,7 +81,7 @@ for i, s in enumerate(RUN):
         plan.append(dict(id=sid, a=a, b=b, sec=s['sid']))
 # outro: exit rez on 'Simulation complete', then the 20 s end screen with the sources card
 for p in plan:
-    if p['id'] == 'OU3': p['b'] = LN['outro_03']['a'] + LN['outro_03']['d'] + 0.9; ENDA = p['b']
+    if p['id'] == 'OU3': p['b'] = LN['outro_03']['a'] + LN['outro_03']['d'] + 3.0; ENDA = p['b']   # Tesh 30 Nov: hold the wordmark, then dissolve into the credits
 if any(p['id'] == 'OU3' for p in plan): plan.append(dict(id='ENDS', a=ENDA, b=TL['total'], sec='outro'))
 for p in plan: p['fa'] = int(round(p['a'] * FPS)); p['fb'] = int(round(p['b'] * FPS))
 # ---------------- helpers
@@ -264,10 +264,13 @@ for f in range(F0, F1):
         u = t - p['a']; prv = [q for q in plan if q['fb'] == p['fa']][0]
         fr = simfx.rez(shot_frame(prv, prv['fb'] - 1), sim(f), ease(u / 1.0)) if u < 1.0 else sim(f).copy()
         fr = (fr * (1 - 0.85 * ease((u - 0.8) / 0.8))).astype(np.uint8)
-        fr = paste(fr, WORDMARK, 0, 0, ease((u - 0.9) / 0.8) * (1 - ease((t - (p['b'] - 0.9)) / 0.9)))
+        fr = paste(fr, WORDMARK, 0, 0, ease((u - 0.9) / 0.8))
         if hit(p['a'], t): sfx.append((p['a'], 'sfx/derez.mp3', -6))
     elif p['id'] == 'ENDS':    # end screen: dim slow drift over the sofa, sources scroll on the left, right half kept clear
-        u = t - p['a']; bgf = shot_frame(p, f).astype(np.float32) * 0.32 * ease(u / 1.2); fr = bgf.astype(np.uint8)
+        u = t - p['a']; fr = (shot_frame(p, f).astype(np.float32) * 0.32).astype(np.uint8)
+        if u < 2.0:   # dissolve from the wordmark over sim space into the credits
+            wm = paste((sim(f).astype(np.float32) * 0.15).astype(np.uint8), WORDMARK, 0, 0, 1 - ease(u / 1.4))
+            k = ease(u / 2.0); fr = (wm.astype(np.float32) * (1 - k) + fr.astype(np.float32) * k).astype(np.uint8)
         fr = paste(fr, SRC_COL, 70, H - (u * 38) % (SRC_COL.height + H) , ease(u / 1.0) * (1 - ease((t - (p['b'] - 0.8)) / 0.8)))
         fr = (fr * (1 - ease((t - (p['b'] - 0.6)) / 0.6))).astype(np.uint8)
     elif p['id'] == 'LU10':    # 'one empty slot at the top of the board': board so far, S row pulsing, faded in from sim space
@@ -364,6 +367,9 @@ NV = n
 MUS = {'cold': 'm1', 'welcome': 'm2', 'had': 'm3', 'arc': 'm4', 'snow': 'm5', 'cam': 'm6', 'sil': 'm7', 'dev': 'm8', 'carb': 'm9',
        'perm': 'm10', 'dying': 'm11', 'jur': 'm12', 'cret': 'm13', 'ast': 'm14', 'pal': 'm15', 'lucy': 'm16', 'ice': 'm17', 'today': 'm18', 'outro': 'm19'}
 for s in RUN:
+    if s['sid'] == 'outro' and 'ENDA' in globals():   # outro cue hands over to the light credits cue (m20) under the wordmark dissolve
+        add('mus/m19.mp3', s['a'], -15.0, f",afade=t=out:st={ENDA - 1.5 - s['a']:.2f}:d=2.5")
+        add('mus/m20.mp3', ENDA - 1.5, -17.0, f",afade=t=in:d=2.5,afade=t=out:st={END - (ENDA - 1.5) - 3.0:.2f}:d=3.0"); continue
     if s['sid'] in MUS: add(f"mus/{MUS[s['sid']]}.mp3", s['a'], -15.0, f",afade=t=out:st={max(0, s['dur'] - 1.5):.2f}:d=1.5")
 AMB = {'cold': 'amb_hadean', 'had': 'amb_hadean', 'arc': 'amb_archean', 'snow': 'amb_snow', 'cam': 'amb_sea', 'sil': 'amb_coast',
        'dev': 'amb_devonian', 'carb': 'amb_carb', 'perm': 'amb_desert', 'dying': 'amb_dead', 'jur': 'amb_jungle_meso',
@@ -386,13 +392,13 @@ for T, a_s, b_s in bounds:
     if b_s != 'welcome': EV.append((T + 0.4, 'sfx/rez_in.mp3', -6))
 for p in plan:
     if p['id'] == 'AS18b': EV += [(p['a'], 'sfx/derez.mp3', -6), (p['a'] + 1.3, 'sfx/stamp.mp3', -4), (p['b'], 'sfx/rez_in.mp3', -6)]
-    if p['id'] == 'OU3': EV += [(p['a'], 'sfx/derez.mp3', -6)]
+    if p['id'] == 'OU3': EV += [(p['a'], 'sfx/derez.mp3', -6), (LN['outro_03']['a'] + 0.3, 'sfx/sim_complete.mp3', -11), (p['b'] - 0.2, 'sfx/derez.mp3', -12)]
 for part in [EV]:
     for t_, pth, g in part:
         if t_ < END: add(pth, t_, g + SFXG.get(pth, 0.0), ',lowpass=f=5000')
 mix_v = ''.join(f'[a{i}]' for i in range(NV)); mix_o = ''.join(f'[a{i}]' for i in range(NV, n))
 fc = ';'.join(filt) + f';{mix_v}amix=inputs={NV}:normalize=0,asplit=2[vo][vo2];{mix_o}amix=inputs={n - NV}:normalize=0[bed];' \
-     f'[bed][vo]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];[bd][vo2]amix=inputs=2:normalize=0,apad,atrim=0:{END:.3f},' \
+     f'[vo]apad[vop];[bed][vop]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];[bd][vo2]amix=inputs=2:normalize=0,apad,atrim=0:{END:.3f},' \
      f'loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.95:level=disabled[out]'
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-c:a', 'pcm_s16le', 'build/_a.wav'], check=True)
 VIN = args[args.index('--video') + 1] if '--video' in args else 'build/_v.mp4'
