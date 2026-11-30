@@ -153,3 +153,12 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 - H3 animates "frozen" objects and people too: use local keyframe push-ins for frozen scenery.
 - Tracking/walking shots in a frozen world can't be fixed in post: use a keyframe push-in.
 - Short sections: slow the K/G/H shots (up to 3x) before ever slowing acting.
+
+## Ep 3 additions (30 Nov 2026)
+- **Dubs (gen_dub3.py):** windows come from the final timeline (gap to the next line; the last line of a section gets its English length + 0.4 s). Placement in the mix starts each dub line on the English start and pushes it later only if the previous line is still running (`build3.py --lang xx`, `dubcheck.py` reports late lines and section overruns).
+- **Seed changes pacing:** the same text can come out 20% slower on another seed. If a take runs long, try another seed before cutting more words (fr take E: seed 1 = +5 s, seed 0 = fine).
+- **Loanwords break the split:** STT writes names like Tyrannosaurus/Triceratops in Latin script in hi/ar, so the first words don't align and the boundary lands late. The split now extrapolates a line's start/end from the first/last matched character using the TTS spacing.
+- **Check every track for clicks:** max sample-to-sample jump must stay below ~1.0 (pt had one right-channel click; patched by interpolation).
+- **sidechaincompress ends with its shortest input:** apad the VO key, or everything after the last line goes silent (Ep 3 v1 end screen was silent). Give the end screen its own light music cue and dissolve from the exit wordmark into it.
+- **Upload master for a 2.39:1 build:** pad to 3840×2160 so YouTube end screens stay enabled; ABR ≈2.35 Mb/s for 22 min keeps it under the ~440 MiB chat limit; x265 superfast at 4K runs ≈3× realtime on 2 cores (100 s segments, resumable `enc4k.sh`).
+- **Never run two encode loops writing one temp file:** it silently corrupted 9 clips; decode-check every clip before rendering.
