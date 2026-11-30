@@ -364,6 +364,10 @@ def add(path, t, gain=0.0, extra=''):
     if not path.startswith(('vo/', 'dub/', 'build/')) and os.path.exists(cp) and '--raw' not in args: path = cp
     inputs.extend(['-i', path]); d_ = int(t * 1000)
     filt.append(f'[{n}:a]aresample=48000,aformat=channel_layouts=stereo{extra},volume={gain}dB,adelay={d_}|{d_}[a{n}]'); n += 1
+# Tesh 30 Nov: let the biggest hits land in clear air: these lines start a beat later (all languages follow the English starts)
+VOSHIFT = {'cold_06': 1.6, 'snow_07': 0.8, 'perm_05': 1.5, 'ast_07': 1.6, 'ast_12': 1.2}
+for k_, d_ in VOSHIFT.items(): LN[k_]['a'] = LN[k_]['a'] + d_
+json.dump(VOSHIFT, open('build/voshift.json', 'w'))
 LANG = args[args.index('--lang') + 1] if '--lang' in args else None   # dub track: same mix, dub lines placed on the English starts
 PLACED = {}
 if LANG:
@@ -378,13 +382,22 @@ for l in L:
         if LANG: add(f"dub/{LANG}/{l['key']}.wav", PLACED[l['key']][0], 0.0)
         else: add(f"vo/{l['key']}.wav", LN[l['key']]['a'], 0.0)
 NV = n
+# Tesh 30 Nov: music level steady (the asteroid-approach level), no cue louder than another, swells held in check
+_ML = json.load(open('build/mus_lufs.json')) if os.path.exists('build/mus_lufs.json') else {}
+def MUSN(k):
+    if k not in _ML:
+        f_ = f'clean/mus/{k}.wav' if os.path.exists(f'clean/mus/{k}.wav') else f'mus/{k}.mp3'
+        o_ = subprocess.run(['ffmpeg', '-v', 'info', '-i', f_, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        _ML[k] = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', o_)[-1]); json.dump(_ML, open('build/mus_lufs.json', 'w'))
+    return -16.0 - _ML[k]
+MUSC = 'acompressor=threshold=-26dB:ratio=3:attack=300:release=1500:makeup=1'
 MUS = {'cold': 'm1', 'welcome': 'm2', 'had': 'm3', 'arc': 'm4', 'snow': 'm5', 'cam': 'm6', 'sil': 'm7', 'dev': 'm8', 'carb': 'm9',
        'perm': 'm10', 'dying': 'm11', 'jur': 'm12', 'cret': 'm13', 'ast': 'm14', 'pal': 'm15', 'lucy': 'm16', 'ice': 'm17', 'today': 'm18', 'outro': 'm19'}
 for s in RUN:
     if s['sid'] == 'outro' and 'ENDA' in globals():   # outro cue hands over to the light credits cue (m20) under the wordmark dissolve
         add('mus/m19.mp3', s['a'], -15.0, f",afade=t=out:st={ENDA - 1.5 - s['a']:.2f}:d=2.5")
         add('mus/m20.mp3', ENDA - 1.5, -17.0, f",afade=t=in:d=2.5,afade=t=out:st={END - (ENDA - 1.5) - 3.0:.2f}:d=3.0"); continue
-    if s['sid'] in MUS: add(f"mus/{MUS[s['sid']]}.mp3", s['a'], -15.0, f",afade=t=out:st={max(0, s['dur'] - 1.5):.2f}:d=1.5")
+    if s['sid'] in MUS: add(f"mus/{MUS[s['sid']]}.mp3", s['a'], -15.0 + MUSN(MUS[s['sid']]), f",{MUSC},afade=t=out:st={max(0, s['dur'] - 1.5):.2f}:d=1.5")
 AMB = {'cold': 'amb_hadean', 'had': 'amb_hadean', 'arc': 'amb_archean', 'snow': 'amb_snow', 'cam': 'amb_sea', 'sil': 'amb_coast',
        'dev': 'amb_devonian', 'carb': 'amb_carb', 'perm': 'amb_desert', 'dying': 'amb_dead', 'jur': 'amb_jungle_meso',
        'cret': 'amb_jungle_meso', 'ast': 'amb_jungle_meso', 'pal': 'amb_rainforest', 'lucy': 'amb_savanna', 'ice': 'amb_ice_camp', 'today': 'amb_room'}
@@ -419,20 +432,19 @@ if SFXB is None:
     fc = ';'.join(filt) + f';{mix_v}amix=inputs={NV}:normalize=0,asplit=2[vo][vo2];{mix_o}amix=inputs={len(OI)}:normalize=0[bed];' \
          f'[vo]apad[vop];[bed][vop]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];[bd][vo2]amix=inputs=2:normalize=0,apad,atrim=0:{END:.3f},' \
          f'loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.95:level=disabled[out]'
-else:
-    fc = ';'.join(filt) + f';{mix_v}amix=inputs={NV}:normalize=0,asplit=3[vo][vo2][vo3];{mix_o}amix=inputs={len(OI)}:normalize=0[bed];' \
-         f'[vo]apad[vop];[bed][vop]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];' \
-         f'[a{SFXB}]asplit=2[sxa][sxb];[sxa]lowpass=f=110:p=2[sxl];[sxb]highpass=f=110:p=2[sxh];' \
-         f'[vo3]apad[vop3];[sxh][vop3]sidechaincompress=threshold=0.06:ratio=2:attack=15:release=350[sx];' \
-         f'[bd][sx][sxl][a{SUBB}][vo2]amix=inputs=5:normalize=0,apad,atrim=0:{END:.3f}[out]'   # low end never ducks: it doesn't mask speech
-    TWOPASS = True
+else:   # v4: effects and music as one stem, narration as another; the dialogue rider (mix3.py) protects Isla
+    fc = ';'.join(filt) + f';{mix_v}amix=inputs={NV}:normalize=0,apad,atrim=0:{END:.3f}[vx];{mix_o}amix=inputs={len(OI)}:normalize=0[bed];' \
+         f'[bed][a{SFXB}][a{SUBB}]amix=inputs=3:normalize=0,apad,atrim=0:{END:.3f}[fx]'
 AW = f'build/_a_{LANG}.wav' if LANG else 'build/_a.wav'
-if SFXB is not None:   # v3: keep the dynamics. Mix to float, measure, one linear gain to -14 LUFS, then a true-peak limiter
-    RAW = AW[:-4] + '_raw.wav'
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-c:a', 'pcm_f32le', RAW], check=True)
+if SFXB is not None:
+    RAW = AW[:-4] + '_raw.wav'; SFX_ = AW[:-4] + '_fx.wav'; SVO_ = AW[:-4] + '_vo.wav'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[fx]', '-ar', '48000', '-c:a', 'pcm_f32le', SFX_,
+                    '-map', '[vx]', '-ar', '48000', '-c:a', 'pcm_f32le', SVO_], check=True)
+    import mix3; mix3.mix(SFX_, SVO_, RAW, stems='--stems' in args)
+    os.remove(SFX_); os.remove(SVO_)
     o = subprocess.run(['ffmpeg', '-v', 'info', '-i', RAW, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
-    I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', o)[-1]); gdb = -13.2 - I          # the limiter takes ~0.8 dB back
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', RAW, '-af', f'volume={gdb:.2f}dB,alimiter=limit=0.85:attack=3:release=60:level=disabled',
+    I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', o)[-1]); gdb = -13.4 - I          # the limiter takes ~0.6 dB back
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', RAW, '-af', f'volume={gdb:.2f}dB,alimiter=limit=0.8:attack=3:release=60:level=disabled',
                     '-ar', '48000', '-c:a', 'pcm_s16le', AW], check=True); os.remove(RAW); print('mix gain', round(gdb, 2))
 else:
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-c:a', 'pcm_s16le', AW], check=True)

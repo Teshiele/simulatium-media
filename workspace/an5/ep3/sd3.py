@@ -127,7 +127,7 @@ DESIGN = {
  'CO1': [(D('e_lava_bubble'), -10, 0.0, 'w', 'fit'), (S('sp_thunder'), -12, 2.0, 0.4, 'one')],
  'CO2': [(D('e_steam_vent'), -13, 0.0, 'w', 'fit'), (D('f_cloth'), -14, 0.4, 0.0, 'one')],
  'CO3': [(D('f_rock_hands'), -8, 0.3, 0.0, 'one'), (S('sp_steam_hiss'), -10, 0.4, 't', 'one'), (D('f_kneel'), -12, 1.8, 0.0, 'one')],
- 'CO4': [(S('sp_thunder'), -8, 'f', 't', 'one'), (D('e_steam_vent'), -14, 0.0, 'w', 'fit')],
+ 'CO4': [(S('sp_thunder'), -15, 'f', 't', 'one'), (D('e_steam_vent'), -14, 0.0, 'w', 'fit')],
  'CO5': [(D('e_orbit_whoosh'), -12, 0.0, 'w', 'one')],
  'CO6': [(D('f_cloth'), -12, 0.2, 0.0, 'one'), (D('e_steam_vent'), -16, 0.0, 'w', 'fit')],
  'CO7': [(D('e_lapping'), -12, 0.0, 'w', 'fit')],
@@ -199,7 +199,7 @@ DESIGN = {
  'DE3': [(D('c_fish_turn'), -6, 'm', 't', 'one'), (S('sp_mud_flop'), -9, 0.6, 't', 'one'), (D('e_mud_bubble'), -13, 0.0, 'w', 'fit')],
  'DE4': [(D('f_kneel'), -11, 0.3, -0.2, 'one'), (D('c_fish_head'), -7, 'm', 't', 'one'), (D('e_mud_bubble'), -14, 0.0, 'w', 'fit')],
  'DE5': [(S('sp_mud_flop'), -6, 0.3, 't', 'one'), (D('f_step_mud'), -10, 1.5, 't', 'one')],
- 'DE6': [(D('c_fish_slide'), -6, 'm', 't', 'one'), (D('e_lapping'), -12, 0.0, 'w', 'fit')],
+ 'DE6': [(D('c_fish_slide'), -13, 'm', 't', 'one'), (D('e_lapping'), -16, 0.0, 'w', 'fit')],
  'DE7': [(D('c_big_swim'), -6, 0.2, 't', 'one'), (D('e_underwater'), -10, 0.0, 'w', 'fit')],
  'DE8': [(S('sp_jaw_snap'), -4, 'm', 0.0, 'one'), (D('c_big_swim'), -8, 0.0, 't', 'one')],
  'DE9': [(D('f_step_mud'), -9, 0.3, 0.0, 'one'), (D('e_lapping'), -11, 0.0, 'w', 'fit')],
@@ -214,7 +214,7 @@ DESIGN = {
  'CB5': [(S('sp_millipede'), -7, 0.2, 't', 'fit')],
  'CB6': [(D('f_log_lift'), -7, 0.6, 0.0, 'one'), (D('c_centipede'), -12, 2.0, 0.0, 'one')],
  'CB7': [(D('f_sit'), -10, 0.2, 0.0, 'one'), (D('e_jungle_drip'), -13, 0.0, 'w', 'fit')],
- 'CB8': [(S('sp_lightning'), -4, 0.45, 't', 'one'), (S('sp_fire_whoosh'), -10, 1.5, 't', 'one')],
+ 'CB8': [(S('sp_lightning'), -9, 0.45, 't', 'one'), (S('sp_fire_whoosh'), -10, 1.5, 't', 'one')],
  'CB9': [(S('sp_fire_whoosh'), -5, 0.0, 'w', 'one')],
  'CB10': [(D('f_step_ferns'), -9, 0.0, 0.0, 'one')],
  'CB11': [(D('e_crackle_embers'), -9, 0.0, 'w', 'fit')],
@@ -358,7 +358,7 @@ def build():
         if len(F) < 3: return p['a'] + 0.3
         if kind == 'f': k = int(np.argmax(np.diff(F.mean((1, 2)))))
         else: k = int(np.argmax(np.abs(np.diff(F, axis=0)).mean((1, 2))))
-        return a + (k + 1) / 24 - 0.06
+        return a + (k + 1) / 24 - 0.15          # Tesh: hits were a touch late; lead the picture slightly
 
     def track(p):
         """pan curve (one value per 1/24 s) from the horizontal centroid of on-screen motion"""
@@ -439,7 +439,7 @@ def build():
         e = np.convolve(e, np.ones(3) / 3, 'same'); from scipy.signal import find_peaks
         pk, pr = find_peaks(e, distance=int(gap * 24), prominence=e.std() * 0.4)
         pk = sorted(pk[np.argsort(-pr['prominences'])][:nmax])
-        return [p['a'] + 0.1 + (k + 1) / 24 - 0.05 for k in pk] or [p['a'] + 0.4]
+        return [p['a'] + 0.1 + (k + 1) / 24 - 0.12 for k in pk] or [p['a'] + 0.4]
 
     def at(sid, when):
         p = P[sid]; return p['a'] + when if isinstance(when, (int, float)) else event(p, when)
@@ -451,13 +451,13 @@ def build():
         p = P[sid]; rumble(p['a'], p['b'] - p['a'] + 0.4, s, att=1.0)
     # the hits
     t = at('CO10', 0.0); layer(H('h_riser'), P['CO9']['a'] + 0.5, -7, 'w'); layer(H('h_flash_boom'), t + 0.8, -3, 'w'); sdrop(t + 0.8, 4, 0.9); rumble(t + 0.8, 5, 0.6)
-    t = at('CO4', 'f'); layer(H('h_thunder_close'), t, -6, 'w'); sdrop(t + 0.1, 2.5, 0.6)
+    t = at('CO4', 'f'); layer(H('h_thunder_close'), t, -13, 'w'); sdrop(t + 0.1, 2.5, 0.45)   # under cold_02: keep Isla clear
     t = at('SN4', 0.8); layer(H('h_ice_break'), t, -6, 'w'); rumble(t, 4.5, 0.6, att=0.3)
     t = at('SN10', 0.3); layer(H('h_eruption_big'), t, -4, 'w'); sdrop(t, 3, 0.8); rumble(t, 6.5, 0.8, att=0.2, trem=6, depth=0.35)
     t = at('SN11', 0.3); layer(H('h_ice_break'), t, -3, 'w'); layer(H('h_water_surge'), t + 1.0, -7, 'w'); sdrop(t, 2.5, 0.8); rumble(t, 5, 0.7, att=0.15)
     t = at('DE7', 0.3); layer(H('h_whoosh_big'), t, -8, 't' if False else 0.0); rumble(t, 2.5, 0.45, att=0.6)
     t = at('DE8', 'm'); layer(H('h_jaw_crunch'), t - 0.04, -2, 0.0); layer(H('h_water_slam'), t, -6, 'w'); sdrop(t, 1.8, 1.0, 70, 32)
-    t = at('CB8', 0.45); layer(H('h_thunder_close'), t, -2, 'w'); sdrop(t + 0.05, 3, 1.0); rumble(t, 4.5, 0.65, att=0.1)
+    t = at('CB8', 0.45); layer(H('h_thunder_close'), t, -7, 'w'); sdrop(t + 0.05, 3, 1.0)   # under carb_06; rumble(t, 4.5, 0.65, att=0.1)
     t = at('CB9', 0.0); layer(H('h_firestorm'), t, -4, 'w'); layer(H('h_whoosh_big'), t, -7, 'w'); rumble(t, 3.5, 0.6, att=0.2)
     layer(H('h_firestorm'), P['CB10']['a'], -7, 'w')
     for tt in footfalls(P['PE4'], 0.8, 5): layer(H('h_stomp_far'), tt, -9, 0.0); sdrop(tt, 0.9, 0.45, 55, 34)

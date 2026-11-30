@@ -77,8 +77,8 @@ def ts(s):
 
 
 def en_placed():
-    TL = json.load(open('timeline.json'))
-    return sorted([dict(key=l['key'], t=l['a']) for sec in TL['sections'] for l in sec['lines']], key=lambda p: p['t'])
+    TL = json.load(open('timeline.json')); SH = json.load(open('build/voshift.json')) if os.path.exists('build/voshift.json') else {}
+    return sorted([dict(key=l['key'], t=l['a'] + SH.get(l['key'], 0)) for sec in TL['sections'] for l in sec['lines']], key=lambda p: p['t'])
 
 
 def ncs(t):

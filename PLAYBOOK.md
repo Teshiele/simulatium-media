@@ -162,3 +162,11 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 - **sidechaincompress ends with its shortest input:** apad the VO key, or everything after the last line goes silent (Ep 3 v1 end screen was silent). Give the end screen its own light music cue and dissolve from the exit wordmark into it.
 - **Upload master for a 2.39:1 build:** pad to 3840×2160 so YouTube end screens stay enabled; ABR ≈2.35 Mb/s for 22 min keeps it under the ~440 MiB chat limit; x265 superfast at 4K runs ≈3× realtime on 2 cores (100 s segments, resumable `enc4k.sh`).
 - **Never run two encode loops writing one temp file:** it silently corrupted 9 clips; decode-check every clip before rendering.
+
+## Sound rules (Tesh, 30 Nov, from the Ep 3 v3 notes) — apply to every episode
+1. **Isla dominates whenever she speaks.** The effects-and-music stem above 120 Hz is ridden down under every word (`mix3.py`) so her speech band (300 Hz–4 kHz) sits **≥12 dB above everything else**; below 120 Hz (sub, rumble body) is never ducked, because it gives the weight and does not mask speech. Check with `vocheck.py` (stems from `build3.py --stems`): every line ≥10 dB.
+2. **Big moments get clear air.** If a major hit (flash, quake, eruption, stomp) lands within ~1 s of a line starting, start the line 1–1.6 s later (`VOSHIFT`, only where the next line has room); the hit plays at full force, then she speaks over the tail. If there's no room, the rider handles it.
+3. **Hits lead the picture slightly.** Motion-detected events are placed 0.12–0.15 s before the frame change; a sound that arrives with or after the visual reads as late.
+4. **Music at one steady level.** Every cue normalised to the same loudness (−16 LUFS before the −15 dB bed gain) with a slow compressor on swells; no cue louder than another (Ep 3 reference: the asteroid-approach level).
+5. **No high-frequency ringing.** Run `hfclean.py` on all generated music and effects (removes the generator's steady tones on 172/200 Hz grids) and darken hiss-heavy layers.
+6. **Hollywood weight:** layered hits (designed impact + debris + synthesised sub drop + tremolo rumble), footfalls detected from lower-frame motion, a silence beat where the simulation cuts out, one linear loudness gain + a true-peak limiter (no dynamic loudnorm, which flattens the hits).
