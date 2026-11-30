@@ -1,0 +1,244 @@
+{
+"CO2": {
+"refs": [
+10181212,
+10301489
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. Close-up: the hero opens his eyes, lying on the black crust, red glow on his face, steam drifting past. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "His eyes snap open, he blinks, steam drifts past, red light flickers.",
+"line": "cold_01"
+},
+"CO3": {
+"refs": [
+10181212,
+10301489
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. The hero scrambles up onto his knees on the hot black rock, lifting his hands off the ground in pain, steam hissing. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "He jerks his hands off the hot rock and gets up onto his knees, wincing; steam hisses.",
+"line": "cold_02"
+},
+"CO4": {
+"refs": [
+10301489
+],
+"prompt": "Wide: an ocean of steam and churning dark red clouds, lightning, glowing seams across the black crust to the horizon. Cinematic nature documentary frame, photoreal, matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere. No people, no text, no letters, no logos, no watermark.",
+"model": "H",
+"dur": 8,
+"motion": "Slow drift right; churning clouds, lightning bolts, steam columns.",
+"line": "cold_02"
+},
+"CO5": {
+"refs": [
+10181212,
+10301489
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. Over-the-shoulder from behind the hero standing, looking up at the enormous Moon filling a huge slice of the sky. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "Slow push past his shoulder toward the giant Moon; clouds stream across it.",
+"line": "cold_03"
+},
+"CO6": {
+"refs": [
+10181212,
+10301489
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. Medium close: the hero lifts his LEFT wrist and stares at his watch, the display glowing cyan, terrified. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "He raises his left wrist into frame and stares at it, breathing fast; ash drifts past.",
+"line": "cold_04"
+},
+"CO10": {
+"refs": [
+10181212,
+10301489
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. Close-up of the hero on the black crust, the red glow intensifying, he squeezes his eyes shut. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "The light flares brighter, he squeezes his eyes shut, steam whips past.",
+"line": "cold_06"
+},
+"WE5": {
+"refs": [
+10181212,
+10301489
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. The hero standing on black crust, turns to camera with a curious, slightly nervous look, the Moon behind. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 8,
+"motion": "He turns toward camera, raises an eyebrow, then looks back at the Moon.",
+"line": "welcome_03"
+},
+"HA1": {
+"refs": [
+10301489
+],
+"prompt": "High wide: a steaming dark sea below cliffs of black crust, red light. Cinematic nature documentary frame, photoreal, matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere. No people, no text, no letters, no logos, no watermark.",
+"model": "H",
+"dur": 6,
+"motion": "Slow crane down toward the steaming sea.",
+"line": "had_01"
+},
+"HA2": {
+"refs": [],
+"prompt": "Macro close-up of a tiny translucent pink zircon crystal on a dark rock grain, scientific macro photography, black background. Cinematic nature documentary frame, photoreal, matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere. No people, no text, no letters, no logos, no watermark.",
+"model": "H",
+"dur": 7,
+"motion": "Slow rotation around the crystal, glints of light.",
+"line": "had_01"
+},
+"HA3": {
+"refs": [
+10301489
+],
+"prompt": "Close on the dark sea surface, boiling and steaming under heavy clouds. Cinematic nature documentary frame, photoreal, matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere. No people, no text, no letters, no logos, no watermark.",
+"model": "H",
+"dur": 8,
+"motion": "Bubbles and steam rise from the dark water; clouds churn.",
+"line": "had_02"
+},
+"HA4": {
+"refs": [
+10181212,
+10301489
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. The hero sways on the black crust, hands at his throat, clouds churning, red light. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "He sways and gasps, steam whips past; he begins to break apart into glowing cyan pixels (sim derez).",
+"line": "had_03"
+},
+"HA5": {
+"refs": [],
+"prompt": "Earth from orbit 4 billion years ago, cooling: dark volcanic continents with faint red glowing lava seams, wide dark-blue oceans, a thick hazy orange-brown atmosphere, the young Sun at the edge of frame. Cinematic nature documentary frame, photoreal, matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere. No people, no text, no letters, no logos, no watermark.",
+"model": "H",
+"dur": 10,
+"motion": "Slow orbit; the planet surface shifts from glowing to blue-orange.",
+"line": "had_04"
+},
+"AR2": {
+"refs": [
+10181212,
+10301506
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. The hero rezzes in standing on dark rock at the shoreline, looks around at the orange sky, relieved. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "He looks around, relaxed, breathing in; orange haze drifts.",
+"line": "arc_01"
+},
+"AR3": {
+"refs": [
+10301506
+],
+"prompt": "Low angle up at the orange methane haze, the pale weak sun as a soft disc. Cinematic nature documentary frame, photoreal, matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere. No people, no text, no letters, no logos, no watermark.",
+"model": "H",
+"dur": 8,
+"motion": "Slow tilt up; haze layers drift.",
+"line": "arc_02"
+},
+"AR4": {
+"refs": [
+10181212,
+10301506
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. Medium: the hero shades his eyes with his right hand looking at the pale sun. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "He lifts his right hand to shade his eyes and squints.",
+"line": "arc_02"
+},
+"AR5": {
+"refs": [
+10301506
+],
+"prompt": "Underwater-surface split: close on grey stromatolite mounds in clear shallow water, layered texture, bubbles of oxygen on the microbial mats. Cinematic nature documentary frame, photoreal, matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere. No people, no text, no letters, no logos, no watermark.",
+"model": "H",
+"dur": 8,
+"motion": "Slow push-in; tiny bubbles rise from the mats.",
+"line": "arc_03"
+},
+"AR6": {
+"refs": [
+10181212,
+10301506
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. The hero kneels at the waterline and looks closely at a stromatolite, fascinated. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "He leans in close, curious, the water lapping.",
+"line": "arc_03"
+},
+"AR7": {
+"refs": [
+10181212,
+10301506
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. The hero stands and smiles, hands on hips, the calm sea behind him. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "He puts his hands on his hips and smiles, nodding.",
+"line": "arc_04"
+},
+"AR8": {
+"refs": [
+10181212,
+10181219,
+10301506
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. Close-up: the hero takes a deep breath; his smile falters. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "He inhales deeply, then his expression slowly changes to confusion.",
+"line": "arc_05"
+},
+"AR9": {
+"refs": [
+10181212,
+10181219,
+10301506
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. Close-up: the hero eyes losing focus, swaying, orange haze. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "His eyelids droop, he sways gently, calm and unaware.",
+"line": "arc_06"
+},
+"AR10": {
+"refs": [
+10181212,
+10301506
+],
+"prompt": "The exact character from the reference: smooth clean amber-orange bean head with no freckles, a smooth glossy orange cartoon cowlick made of the same skin as his head, thick dark-brown eyebrows, glossy brown eyes, four-fingered orange hands, bare orange feet, light-blue plaid flannel pyjamas, dark digital wristwatch with blank glowing cyan display on his LEFT wrist. Soles of feet never facing camera. No pointing. The hero lifts his LEFT wrist, the watch display glowing; he sways, then dissolves into cyan pixels. Cinematic animated feature film frame: a stylised 3D character in a richly detailed, photoreal prehistoric world matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere, shallow depth of field. No text, no letters, no logos, no watermark.",
+"model": "V",
+"dur": 6,
+"motion": "He looks at his left wrist, sways, and breaks apart into glowing cyan pixels.",
+"line": "arc_07"
+},
+"AR11": {
+"refs": [
+10301506
+],
+"prompt": "Macro on a microbial mat in shallow water releasing tiny oxygen bubbles that rise to the surface. Cinematic nature documentary frame, photoreal, matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere. No people, no text, no letters, no logos, no watermark.",
+"model": "H",
+"dur": 8,
+"motion": "Bubbles stream upward in the sunlight.",
+"line": "arc_08"
+},
+"AR12": {
+"refs": [
+10301531
+],
+"prompt": "Earth from orbit 720 million years ago as ice spreads: white ice sheets advancing from both poles over a blue ocean, the equator still a narrow blue band. Cinematic nature documentary frame, photoreal, matching the world reference exactly, anamorphic widescreen composition, dramatic natural light, volumetric atmosphere. No people, no text, no letters, no logos, no watermark.",
+"model": "H",
+"dur": 6,
+"motion": "Slow orbit; ice spreads across the planet.",
+"line": "arc_09"
+}
+}

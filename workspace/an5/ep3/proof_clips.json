@@ -1,0 +1,182 @@
+{
+"CO1": {
+"model": "H",
+"dur": 8,
+"kf": 10301489,
+"motion": "Very slow push-in, steam rolls across the crust, lava seams pulse, lightning flickers in the clouds."
+},
+"CO2": {
+"model": "V",
+"dur": 6,
+"kf": 10303169,
+"motion": "His eyes snap open, he blinks, steam drifts past, red light flickers."
+},
+"CO3": {
+"model": "V",
+"dur": 8,
+"kf": 10303200,
+"motion": "He jerks his hands off the hot rock and gets up onto his knees, wincing; steam hisses."
+},
+"CO4": {
+"model": "H",
+"dur": 8,
+"kf": 10303199,
+"motion": "Slow drift right; churning clouds, lightning bolts, steam columns."
+},
+"CO5": {
+"model": "V",
+"dur": 6,
+"kf": 10303168,
+"motion": "Slow push past his shoulder toward the giant Moon; clouds stream across it."
+},
+"CO6": {
+"model": "V",
+"dur": 6,
+"kf": 10303180,
+"motion": "He raises his left wrist into frame and stares at it, breathing fast; ash drifts past."
+},
+"CO7": {
+"model": "H",
+"dur": 8,
+"kf": 10301506,
+"motion": "Slow push-in, gentle ripples."
+},
+"CO8": {
+"model": "H",
+"dur": 8,
+"kf": 10301609,
+"motion": "Slow drift; animals graze."
+},
+"CO9": {
+"model": "H",
+"dur": 8,
+"kf": 10301820,
+"motion": "Streaks rain down, the sky glows orange."
+},
+"CO10": {
+"model": "V",
+"dur": 6,
+"kf": 10303185,
+"motion": "The light flares brighter, he squeezes his eyes shut, steam whips past."
+},
+"WE2": {
+"model": "H",
+"dur": 8,
+"kf": 10301552,
+"motion": "Slow glide forward over the reef."
+},
+"WE3": {
+"model": "H",
+"dur": 8,
+"kf": 10301758,
+"motion": "Slow push-in; sauropods walk."
+},
+"WE5": {
+"model": "V",
+"dur": 8,
+"kf": 10303152,
+"motion": "He turns toward camera, raises an eyebrow, then looks back at the Moon."
+},
+"HA1": {
+"model": "H",
+"dur": 8,
+"kf": 10303161,
+"motion": "Slow crane down toward the steaming sea."
+},
+"HA2": {
+"model": "H",
+"dur": 8,
+"kf": 10303198,
+"motion": "Slow rotation around the crystal, glints of light."
+},
+"HA3": {
+"model": "H",
+"dur": 8,
+"kf": 10303196,
+"motion": "Bubbles and steam rise from the dark water; clouds churn."
+},
+"HA4": {
+"model": "V",
+"dur": 6,
+"kf": 10303174,
+"motion": "He sways and gasps, steam whips past; he begins to break apart into glowing cyan pixels (sim derez)."
+},
+"HA5": {
+"model": "H",
+"dur": 10,
+"kf": 10303173,
+"motion": "Slow orbit; the planet surface shifts from glowing to blue-orange."
+},
+"AR1": {
+"model": "H",
+"dur": 8,
+"kf": 10301506,
+"motion": "Slow push-in along the shore; tiny ripples."
+},
+"AR2": {
+"model": "V",
+"dur": 6,
+"kf": 10303184,
+"motion": "He looks around, relaxed, breathing in; orange haze drifts."
+},
+"AR3": {
+"model": "H",
+"dur": 8,
+"kf": 10303181,
+"motion": "Slow tilt up; haze layers drift."
+},
+"AR4": {
+"model": "V",
+"dur": 8,
+"kf": 10303176,
+"motion": "He lifts his right hand to shade his eyes and squints."
+},
+"AR5": {
+"model": "H",
+"dur": 8,
+"kf": 10303186,
+"motion": "Slow push-in; tiny bubbles rise from the mats."
+},
+"AR6": {
+"model": "V",
+"dur": 8,
+"kf": 10303177,
+"motion": "He leans in close, curious, the water lapping."
+},
+"AR7": {
+"model": "V",
+"dur": 6,
+"kf": 10303225,
+"motion": "He puts his hands on his hips and smiles, nodding."
+},
+"AR8": {
+"model": "V",
+"dur": 8,
+"kf": 10303190,
+"motion": "He inhales deeply, then his expression slowly changes to confusion."
+},
+"AR9": {
+"model": "V",
+"dur": 8,
+"kf": 10303188,
+"motion": "His eyelids droop, he sways gently, calm and unaware."
+},
+"AR10": {
+"model": "V",
+"dur": 6,
+"kf": 10303189,
+"motion": "He looks at his left wrist, sways, and breaks apart into glowing cyan pixels."
+},
+"AR11": {
+"model": "H",
+"dur": 8,
+"kf": 10303194,
+"motion": "Bubbles stream upward in the sunlight."
+},
+"AR12": {
+"model": "H",
+"dur": 8,
+"kf": 10303183,
+"motion": "Slow orbit; ice spreads across the planet."
+}
+}

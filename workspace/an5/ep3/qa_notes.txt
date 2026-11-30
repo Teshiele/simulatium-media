@@ -1,0 +1,6 @@
+SN7 trim start 1.8 (ghosted face); DE6 trim (0,4.6) fish morphs; CB6 trim (0,4.2) sole kick; DE9 trim (0,5.6); PE7 rejected (black blob) -> rerolled
+CR1 trim (0,3.4) finger; AS6 zoom 1.12 soles; AS17 rejected leaf-cowlick -> rerolled
+LU2 trim (3.0,5.9) pointing; IC5 leaf cowlick reroll; TO1 pointing at twin reroll
+TO4 (0,5.2), TO6 (2.4,5.9), JU4b (0,4.6) finger gestures
+QA pass 1 (30 Nov): 66 Veo + 17 H3 clips reviewed on contact sheets; H3 all OK.
+- OU2 lightning on Sun from 1.5s → TRIM (0,1.4); CB3 morphs to palm-like trees after 3.5s → TRIM (0,3.4); CA6 shark-tailed silhouette → Veo reroll as Anomalocaris; TO1 pointing 2.5-4.5s → Veo reroll 'hands on knees'; AS5 modern Gulf kept (narration names the Gulf). 9 clips corrupted by concurrent compress loops → re-downloaded serially + decode-checked.

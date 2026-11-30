@@ -1,0 +1,1003 @@
+{
+ "SN1": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301531,
+  "motion": "Slow orbit, sunlight sweeps across.",
+  "line": "snow_01"
+ },
+ "SN2": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309592,
+  "motion": "Wind whips spindrift past; he wraps his arms around himself, shivering.",
+  "line": "snow_01"
+ },
+ "SN3": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301523,
+  "motion": "Slow drift; spindrift streams across the ice.",
+  "line": "snow_02"
+ },
+ "SN4": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309591,
+  "motion": "Slow push down into the blue crack.",
+  "line": "snow_02"
+ },
+ "SN5": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309594,
+  "motion": "He shivers hard, breath fogs, frost glitters.",
+  "line": "snow_03"
+ },
+ "SN6": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309590,
+  "motion": "He freezes mid-shiver and touches his chest, puzzled, then gasps.",
+  "line": "snow_04"
+ },
+ "SN7": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10310092,
+  "motion": "He drops to his knees gasping; wind carries snow.",
+  "line": "snow_05"
+ },
+ "SN8": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309598,
+  "motion": "Slow rise upward and away.",
+  "line": "snow_05"
+ },
+ "SN9": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309607,
+  "motion": "He looks at his left wrist and breaks apart into glowing cyan pixels that blow away.",
+  "line": "snow_06"
+ },
+ "SN10": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309608,
+  "motion": "Slow push-in; glowing plume rises.",
+  "line": "snow_07"
+ },
+ "SN11": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309611,
+  "motion": "The crack widens, water floods, steam rises.",
+  "line": "snow_07"
+ },
+ "SN12": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10310094,
+  "motion": "Light rays sweep down; creatures stir.",
+  "line": "snow_08"
+ },
+ "CA1": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301550,
+  "motion": "Slow drift along the shore; sand blows.",
+  "line": "cam_01"
+ },
+ "CA2": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309616,
+  "motion": "He turns slowly, wind tugging his pyjamas, looking around at nothing.",
+  "line": "cam_01"
+ },
+ "CA3": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310082,
+  "motion": "He wades in and dips his head under the water.",
+  "line": "cam_02"
+ },
+ "CA4": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301552,
+  "motion": "Glide forward over the busy reef.",
+  "line": "cam_03"
+ },
+ "CA5": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309617,
+  "motion": "Trilobites crawl; silt puffs up.",
+  "line": "cam_03"
+ },
+ "CA6": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10310105,
+  "motion": "A creature darts, a shadow passes.",
+  "line": "cam_03"
+ },
+ "CA7": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301605,
+  "motion": "It undulates its side flaps and glides past camera.",
+  "line": "cam_04"
+ },
+ "CA8": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309620,
+  "motion": "The creature swims past his face; he leans back, amazed.",
+  "line": "cam_04"
+ },
+ "CA9": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309625,
+  "motion": "He breathes hard, shoulders rising and falling.",
+  "line": "cam_05"
+ },
+ "CA10": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309626,
+  "motion": "Slow pull-back.",
+  "line": "cam_05"
+ },
+ "CA11": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309634,
+  "motion": "He looks at his watch, exhales, and breaks apart into cyan pixels.",
+  "line": "cam_06"
+ },
+ "CA12": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309628,
+  "motion": "Slow push-in on the green film.",
+  "line": "cam_07"
+ },
+ "SI1": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309644,
+  "motion": "He looks down at the tiny plants around his ankles, puzzled.",
+  "line": "sil_01"
+ },
+ "SI2": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10303143,
+  "motion": "Slow macro slide through the stems.",
+  "line": "sil_02"
+ },
+ "SI3": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309645,
+  "motion": "It crawls between the stems.",
+  "line": "sil_02"
+ },
+ "SI4": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309635,
+  "motion": "He kneels, cups water with his right hand and drinks.",
+  "line": "sil_03"
+ },
+ "SI5": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309632,
+  "motion": "He sniffs the stem, grimaces and drops it.",
+  "line": "sil_04"
+ },
+ "SI6": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301617,
+  "motion": "It swims past, paddles stroking.",
+  "line": "sil_04"
+ },
+ "SI7": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309652,
+  "motion": "Time-lapse light shifts across the sky as he sits still, slumping.",
+  "line": "sil_05"
+ },
+ "SI8": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310647,
+  "motion": "He looks at his watch, smiles faintly and breaks into cyan pixels.",
+  "line": "sil_06"
+ },
+ "DE1": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10303179,
+  "motion": "Slow crane up the trunks.",
+  "line": "dev_01"
+ },
+ "DE2": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309656,
+  "motion": "He tilts his head back, looking up, amazed.",
+  "line": "dev_01"
+ },
+ "DE3": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10304551,
+  "motion": "It pushes up on its fins and turns its head.",
+  "line": "dev_02"
+ },
+ "DE4": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309664,
+  "motion": "He crouches slowly; the fish lifts its head toward him.",
+  "line": "dev_02"
+ },
+ "DE5": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309655,
+  "motion": "The fin presses and slips in the mud.",
+  "line": "dev_03"
+ },
+ "DE6": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309660,
+  "motion": "He smiles; the fish blinks and slides back into the water.",
+  "line": "dev_04"
+ },
+ "DE7": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301573,
+  "motion": "It glides out of the gloom, jaws opening.",
+  "line": "dev_05"
+ },
+ "DE8": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309661,
+  "motion": "The jaws snap shut.",
+  "line": "dev_05"
+ },
+ "DE9": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309667,
+  "motion": "He steps back from the water, wide-eyed.",
+  "line": "dev_05"
+ },
+ "DE10": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309669,
+  "motion": "He looks at his watch and breaks into cyan pixels.",
+  "line": "dev_06"
+ },
+ "DE11": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10304531,
+  "motion": "Slow push-in.",
+  "line": "dev_07"
+ },
+ "CB1": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309676,
+  "motion": "He breathes in deeply, eyes widening with delight.",
+  "line": "carb_01"
+ },
+ "CB2": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10304531,
+  "motion": "Slow crane up through mist.",
+  "line": "carb_02"
+ },
+ "CB3": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301576,
+  "motion": "It flies across frame, wings blurring.",
+  "line": "carb_03"
+ },
+ "CB4": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309673,
+  "motion": "He ducks; the insect zooms over him.",
+  "line": "carb_03"
+ },
+ "CB5": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301566,
+  "motion": "It crawls over the log, legs rippling.",
+  "line": "carb_03"
+ },
+ "CB6": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309689,
+  "motion": "He lifts a log and smiles at what is underneath.",
+  "line": "carb_04"
+ },
+ "CB7": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310648,
+  "motion": "He leans back and relaxes, smiling.",
+  "line": "carb_05"
+ },
+ "CB8": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309675,
+  "motion": "Lightning hits, flames flare up.",
+  "line": "carb_06"
+ },
+ "CB9": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301754,
+  "motion": "A wall of flame rushes forward, embers swirl.",
+  "line": "carb_07"
+ },
+ "CB10": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309678,
+  "motion": "He runs toward camera, fire behind, then breaks into cyan pixels.",
+  "line": "carb_07"
+ },
+ "CB11": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10310103,
+  "motion": "Slow drift over charred water.",
+  "line": "carb_08"
+ },
+ "PE1": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309563,
+  "motion": "Slow drift; heat shimmer.",
+  "line": "perm_01"
+ },
+ "PE2": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309736,
+  "motion": "He wipes his brow with the back of his hand, squinting.",
+  "line": "perm_01"
+ },
+ "PE3": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309735,
+  "motion": "He walks carefully, glancing around.",
+  "line": "perm_02"
+ },
+ "PE4": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301637,
+  "motion": "It walks forward, head low.",
+  "line": "perm_03"
+ },
+ "PE5": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309732,
+  "motion": "Its mouth gapes wide.",
+  "line": "perm_03"
+ },
+ "PE6": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309737,
+  "motion": "He kneels and drinks from his right hand.",
+  "line": "perm_04"
+ },
+ "PE7": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310106,
+  "motion": "A shadow falls across him, he looks up and breaks into cyan pixels.",
+  "line": "perm_04"
+ },
+ "PE8": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309739,
+  "motion": "Lava fountains, ash plumes rise.",
+  "line": "perm_05"
+ },
+ "GD1": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309679,
+  "motion": "Lava flows, gas plumes billow.",
+  "line": "dying_01"
+ },
+ "GD2": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309690,
+  "motion": "Slow glide over the lifeless sea floor.",
+  "line": "dying_02"
+ },
+ "GD3": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301575,
+  "motion": "Heat shimmer ripples; dust blows.",
+  "line": "dying_03"
+ },
+ "GD4": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309699,
+  "motion": "He raises his arm against the sun, squinting.",
+  "line": "dying_03"
+ },
+ "GD5": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309692,
+  "motion": "Slow rotation.",
+  "line": "dying_04"
+ },
+ "GD6": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309701,
+  "motion": "He trudges, sweating heavily.",
+  "line": "dying_04"
+ },
+ "GD7": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309698,
+  "motion": "Slow push-in; steam rises from still water.",
+  "line": "dying_05"
+ },
+ "GD8": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309706,
+  "motion": "He kneels, sways and breaks into cyan pixels.",
+  "line": "dying_06"
+ },
+ "GD9": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309709,
+  "motion": "Rain falls; green shoots sprout.",
+  "line": "dying_07"
+ },
+ "GD10": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10310645,
+  "motion": "The asteroid tumbles slowly; Earth in the distance.",
+  "line": "dying_08"
+ },
+ "JU1": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309718,
+  "motion": "Ripples pulse in the puddle; he looks up.",
+  "line": "jur_01"
+ },
+ "JU2": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301638,
+  "motion": "They walk slowly, necks swaying.",
+  "line": "jur_02"
+ },
+ "JU3": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309717,
+  "motion": "A huge leg steps down beside him; he looks up, awed.",
+  "line": "jur_02"
+ },
+ "JU4": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301758,
+  "motion": "Slow push-in.",
+  "line": "jur_03"
+ },
+ "JU5": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309721,
+  "motion": "Slow rotation.",
+  "line": "jur_03"
+ },
+ "JU6": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301595,
+  "motion": "It walks and lowers its head, sniffing.",
+  "line": "jur_04"
+ },
+ "JU7": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10310086,
+  "motion": "He crouches lower, eyes wide, holding his breath.",
+  "line": "jur_04"
+ },
+ "JU8": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310100,
+  "motion": "The foot lands, a twig snaps, he breaks into cyan pixels.",
+  "line": "jur_05"
+ },
+ "CR1": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309723,
+  "motion": "He leans toward a flower and smiles.",
+  "line": "cret_01"
+ },
+ "CR2": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301609,
+  "motion": "They graze; one lifts its head.",
+  "line": "cret_02"
+ },
+ "CR3": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301602,
+  "motion": "It steps forward and turns its head.",
+  "line": "cret_02"
+ },
+ "CR4": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309745,
+  "motion": "Nostrils flare, eye turns toward camera.",
+  "line": "cret_03"
+ },
+ "CR5": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309749,
+  "motion": "He peeks out, then ducks back.",
+  "line": "cret_04"
+ },
+ "CR6": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309748,
+  "motion": "He checks his watch, the light on his face.",
+  "line": "cret_05"
+ },
+ "CR7": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301733,
+  "motion": "Mist moves slowly.",
+  "line": "cret_06"
+ },
+ "AS1": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301733,
+  "motion": "Slow push-in; mist drifts.",
+  "line": "ast_01"
+ },
+ "AS2": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309750,
+  "motion": "He stretches and looks around.",
+  "line": "ast_01"
+ },
+ "AS3": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309802,
+  "motion": "He lifts his right hand to shade his eyes and squints.",
+  "line": "ast_02"
+ },
+ "AS4": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10310097,
+  "motion": "The asteroid streaks toward the planet.",
+  "line": "ast_02"
+ },
+ "AS5": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10310104,
+  "motion": "Slow push-in toward the Gulf.",
+  "line": "ast_03"
+ },
+ "AS6": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309752,
+  "motion": "He shrugs and sits.",
+  "line": "ast_04"
+ },
+ "AS7": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309751,
+  "motion": "A white flash floods the sky, then fades.",
+  "line": "ast_05"
+ },
+ "AS8": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309764,
+  "motion": "The plume rises and expands.",
+  "line": "ast_05"
+ },
+ "AS9": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309769,
+  "motion": "He stands up slowly, puzzled.",
+  "line": "ast_06"
+ },
+ "AS10": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309767,
+  "motion": "Camera shake; trees sway, water splashes.",
+  "line": "ast_07"
+ },
+ "AS11": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309782,
+  "motion": "He tilts his head up; streaks reflect in his eyes.",
+  "line": "ast_08"
+ },
+ "AS12": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301820,
+  "motion": "Streaks of light rain across the sky.",
+  "line": "ast_09"
+ },
+ "AS13": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10310087,
+  "motion": "He watches in awe, eyes glistening.",
+  "line": "ast_09"
+ },
+ "AS14": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309768,
+  "motion": "The sky reddens.",
+  "line": "ast_10"
+ },
+ "AS15": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309770,
+  "motion": "Leaves curl, smoke rises, flames start.",
+  "line": "ast_11"
+ },
+ "AS16": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309773,
+  "motion": "Flames spread through the trees.",
+  "line": "ast_12"
+ },
+ "AS17": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309797,
+  "motion": "He runs toward the river.",
+  "line": "ast_13"
+ },
+ "AS19": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309796,
+  "motion": "Ash falls slowly; darkness.",
+  "line": "ast_15"
+ },
+ "AS20": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301635,
+  "motion": "The bird lands and fluffs its feathers.",
+  "line": "ast_16"
+ },
+ "AS21": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309795,
+  "motion": "It peeks out and sniffs.",
+  "line": "ast_17"
+ },
+ "PA1": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301630,
+  "motion": "Slow push-in.",
+  "line": "pal_01"
+ },
+ "PA2": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309799,
+  "motion": "He fans himself with his hand.",
+  "line": "pal_01"
+ },
+ "PA3": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309803,
+  "motion": "Steam rises.",
+  "line": "pal_02"
+ },
+ "PA4": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309800,
+  "motion": "A long ripple moves across the water.",
+  "line": "pal_03"
+ },
+ "PA5": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301636,
+  "motion": "The giant snake slides through the water.",
+  "line": "pal_04"
+ },
+ "PA6": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309801,
+  "motion": "The head rises, tongue flicks.",
+  "line": "pal_05"
+ },
+ "PA7": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310650,
+  "motion": "He eats, relaxed.",
+  "line": "pal_06"
+ },
+ "PA8": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310653,
+  "motion": "The water bulges behind him; he breaks into cyan pixels.",
+  "line": "pal_06"
+ },
+ "LU1": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10301626,
+  "motion": "Slow push-in.",
+  "line": "lucy_01"
+ },
+ "LU2": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310132,
+  "motion": "He freezes and stares, wonder dawning.",
+  "line": "lucy_02"
+ },
+ "LU3": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309812,
+  "motion": "She tilts her head, blinks, curious.",
+  "line": "lucy_03"
+ },
+ "LU4": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309813,
+  "motion": "He kneels slowly, hands open; she steps closer.",
+  "line": "lucy_03"
+ },
+ "LU5": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10304436,
+  "motion": "They forage; one picks up a root.",
+  "line": "lucy_04"
+ },
+ "LU6": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309819,
+  "motion": "The cat moves slowly through the grass.",
+  "line": "lucy_05"
+ },
+ "LU7": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309821,
+  "motion": "It slips into the water.",
+  "line": "lucy_05"
+ },
+ "LU8": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309820,
+  "motion": "They watch together, alert.",
+  "line": "lucy_06"
+ },
+ "LU9": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309823,
+  "motion": "Eyes shine, he breaks into cyan pixels.",
+  "line": "lucy_07"
+ },
+ "IC2": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310119,
+  "motion": "The tribe turn and look; he raises his hand in greeting (open palm).",
+  "line": "ice_02"
+ },
+ "IC3": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309822,
+  "motion": "She holds out the fur; he takes it with his right hand.",
+  "line": "ice_03"
+ },
+ "IC5": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309859,
+  "motion": "They laugh together by the fire.",
+  "line": "ice_04"
+ },
+ "IC6": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10309841,
+  "motion": "He looks from face to face, smiling, eyes shining.",
+  "line": "ice_05"
+ },
+ "TO1": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309862,
+  "motion": "He blinks and looks around his living room.",
+  "line": "today_01"
+ },
+ "TO2": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309864,
+  "motion": "He checks his watch and exhales.",
+  "line": "today_02"
+ },
+ "TO4": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309865,
+  "motion": "He spreads his fingers slowly, studying his hand.",
+  "line": "today_04"
+ },
+ "TO5": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310108,
+  "motion": "He leans back and smiles.",
+  "line": "today_05"
+ },
+ "TO6": {
+  "model": "V",
+  "dur": 6,
+  "kf": 10310130,
+  "motion": "He turns to camera and raises an eyebrow.",
+  "line": "today_06"
+ },
+ "OU1": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10310133,
+  "motion": "Slow orbit.",
+  "line": "outro_01"
+ },
+ "OU2": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309874,
+  "motion": "The Sun swells slowly.",
+  "line": "outro_02"
+ },
+ "GD2b": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10310096,
+  "motion": "Slow glide.",
+  "line": "dying_02"
+ },
+ "CA9b": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309642,
+  "motion": "Wind blows sand across rock.",
+  "line": "cam_05"
+ },
+ "PA6b": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309808,
+  "motion": "Coils slide under the water.",
+  "line": "pal_05"
+ },
+ "AS19b": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309794,
+  "motion": "Slow orbit; dark clouds swirl.",
+  "line": "ast_15"
+ },
+ "JU4b": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309719,
+  "motion": "He walks, brushing fern fronds with his right hand.",
+  "line": "jur_03"
+ },
+ "PE5b": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309738,
+  "motion": "He peeks around the trunk, holding still.",
+  "line": "perm_03"
+ },
+ "LU4b": {
+  "model": "V",
+  "dur": 8,
+  "kf": 10309810,
+  "motion": "She reaches out and touches his hand; he smiles.",
+  "line": "lucy_03"
+ },
+ "DE8b": {
+  "model": "H",
+  "dur": 8,
+  "kf": 10309659,
+  "motion": "It glides past the shallows.",
+  "line": "dev_05"
+ }
+}
