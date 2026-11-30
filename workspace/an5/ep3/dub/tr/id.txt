@@ -1,0 +1,129 @@
+cold_01|[hushed, awed] Empat koma empat miliar tahun lalu... kamu membuka mata di Bumi.
+cold_02|[uneasy] Tanah di bawahmu batuan yang sedang mendingin, masih terlalu panas untuk disentuh. Udaranya bukan udara. Seratus kali lebih tebal dari sekarang, dan tak ada setitik pun oksigen.
+cold_03|[awed] Dan Bulan itu? Begitu dekat sampai memenuhi sebagian besar langit.
+cold_04|[urgent, serious] Simulasi memberimu sembilan detik.
+cold_05|[intrigued] Malam ini, kamu akan mendarat di setiap era sejarah Bumi... dari samudra pertama sampai hari asteroid menghantam... dan kita lihat berapa lama kamu bertahan di tiap era.
+cold_06|[ominous] Satu era hampir bisa dihuni. Satu lagi lebih buruk dari ini.
+welcome_01|[warm, confident] Selamat datang di Simulatium. Setiap simulasi dimulai dengan satu aturan yang diubah. Malam ini: kamu bisa pergi ke momen mana pun dalam sejarah Bumi... tapi kamu datang tanpa apa-apa. Tanpa baju pelindung. Tanpa alat. Hanya kamu.
+welcome_sci|[sincere] Dan tak ada yang dikarang. Setiap angka malam ini berasal dari riset yang sudah terbit. Setiap kali kami memakainya, sumbernya muncul di pojok sana.
+welcome_02|Setiap era mendapat peringkat. Dan posisi teratas, yang itu, tetap kosong sampai kita menemukan dunia tempat kamu benar-benar bisa hidup.
+welcome_03|[playful] Tebak sekarang. Di era mana kamu paling lama bertahan? Tulis di kolom komentar sebelum kita mulai.
+had_01|[curious] Mari kembali dan lihat lebih dekat. Laut di bawah sana? Ilmuwan menemukan kristal kecil bernama zirkon, yang menunjukkan Bumi mungkin sudah punya air cair sedini ini.
+had_02|Air bersuhu sekitar dua ratus tiga puluh derajat. Tetap cair hanya karena udara yang menekannya sangat berat.
+had_03|[dry] Inilah saat Bumi paling mirip Venus. Dan kamu bertahan selama satu tarikan napas.
+had_04|[playful] Jadi kita lompat satu miliar tahun. Semuanya sudah dingin. Ada laut, langit, bahkan kehidupan. Apa yang bisa salah?
+arc_01|[calm] Tiga miliar tahun lalu. Suhunya nyaman. Antara beku dan hari musim panas yang terik.
+arc_02|[awed] Langitnya jingga. Kabut metana menyelimuti semuanya, seperti di Titan, bulan Saturnus. Dan Matahari tampak lebih redup, karena memang begitu. Cahayanya hanya tiga perempat dari sekarang.
+arc_03|[wonder] Batu-batu di air itu hidup. Atau dibangun oleh makhluk hidup. Lapisan demi lapisan mikroba: kehidupan tertua yang masih bisa kita lihat.
+arc_04|[light] Tak ada predator. Air di mana-mana. Kelihatannya gampang.
+arc_05|[serious] Lalu kamu menarik napas pertama. Udara di sini punya kurang dari sepersejuta oksigen yang kamu hirup sekarang. Paru-parumu terisi, dan darahmu mulai terkuras.
+arc_06|[quiet, unsettling] Tidak sakit. Itu bagian yang menakutkan. Tanpa oksigen, orang bisa pingsan dalam sekitar dua belas detik, tanpa tanda apa pun.
+arc_07|[softly] Sekitar dua menit kemudian, jantungmu menyerah.
+arc_08|[intrigued] Tapi mikroba itu akan mengubah segalanya. Sebagian sudah belajar trik baru. Mereka membuat oksigen. Dan dalam satu miliar tahun, mereka akan memenuhi langit dengannya.
+arc_09|[ominous] Kedengarannya kabar baik... sampai planet ini membeku.
+snow_01|[hushed] Tujuh ratus juta tahun lalu. Bumi membeku. Bukan hanya kutubnya. Semuanya.
+snow_02|Es mencapai laut di khatulistiwa. Di atas samudra, tebalnya satu kilometer. Suhu rata-rata: sekitar minus lima puluh.
+snow_03|[serious] Kamu kira dinginlah yang membunuhmu. Tanpa mantel, minus lima puluh akan menjatuhkanmu dalam hitungan jam.
+snow_04|[dramatic pause] Tapi ia tak sempat.
+snow_05|Mikroba pembuat oksigen itu belum selesai bekerja. Sudah ada oksigen, tapi hanya sebagian kecil dari yang kamu butuhkan. Seperti berdiri di puncak gunung jauh lebih tinggi dari Everest... di atas es datar.
+snow_06|[dramatic] Bukan dingin yang membunuhmu. Tapi udaranya. Hitungan menit.
+snow_07|Dan begini akhirnya. Gunung berapi terus mengembuskan karbon dioksida di bawah es. Selama jutaan tahun ia menumpuk, sampai planet menghangat... dan es pun retak.
+snow_08|[intrigued] Apa yang merangkak keluar dari pencairan itu akan mengubah Bumi selamanya.
+cam_01|[lonely, quiet] Lima ratus dua puluh juta tahun lalu. Daratan benar-benar gundul. Tak ada rumput. Tak ada pohon. Bahkan tanah pun tidak. Hanya batu, angin, dan kamu.
+cam_02|[excited] Tapi masuklah ke laut... dan kehidupan meledak.
+cam_03|[amazed] Inilah Ledakan Kambrium. Dalam sekejap waktu geologi, muncul hewan bercangkang, berkaki, berahang... dan bermata. Untuk pertama kalinya, makhluk bisa saling melihat. Artinya, mereka bisa saling memburu.
+cam_04|[playful] Itu Anomalocaris. Lengan berduri untuk mencengkeram, mulut bundar untuk meremukkan. Predator puncak dunia hewan pertama. Untungnya, kamu terlalu besar untuk jadi makan siangnya.
+cam_05|[serious] Masalah sebenarnya adalah udara. Ilmuwan masih berdebat berapa banyak oksigennya. Kalau tinggi, rasanya seperti hidup di gunung: pusing, terengah, tapi hidup. Kalau rendah, kamu pingsan.
+cam_06|Dan di darat tak ada makanan. Kamu bisa bertahan berjam-jam. Kalau beruntung, beberapa hari.
+cam_07|[intrigued] Ingat batu gundul itu. Seratus juta tahun lagi, sesuatu yang hijau akan memanjatnya.
+sil_01|[playful] Empat ratus dua puluh lima juta tahun lalu. Lihat ke bawah. Itu hutannya.
+sil_02|[wonder] Tumbuhan sejati pertama. Tanpa daun, tanpa bunga. Hanya batang hijau setinggi mata kaki. Dan di sela-selanya, beberapa hewan pertama yang berjalan di darat: kelabang mungil dan kerabat laba-laba.
+sil_03|Udaranya sudah lebih baik. Kamu bisa bernapas. Ada air tawar di sungai.
+sil_04|[wry] Tapi tak ada yang bisa kamu makan. Batang lumut tak bisa dimakan. Di sungai ada kalajengking laut, ada yang hampir sepanjang tubuhmu. Jangan masuk ke air.
+sil_05|[sadly] Jadi kamu kelaparan. Perlahan. Manusia bisa bertahan beberapa minggu tanpa makan, asal ada air.
+sil_06|[encouraging] Beberapa minggu. Pertama kalinya kamu bertahan lebih dari sehari. Ada kemajuan.
+dev_01|[awed] Tiga ratus tujuh puluh lima juta tahun lalu. Pohon. Pohon sungguhan, lebih tinggi dari rumah. Hutan pertama di Bumi.
+dev_02|[excited, curious] Dan di kolam ini... perhatikan ikan ini. Ia punya leher. Punya paru-paru selain insang. Dan di dalam siripnya ada tulang: bahu, siku, pergelangan.
+dev_03|Ia mendorong tubuhnya ke air dangkal. Belum bisa berjalan. Tapi ia mencoba.
+dev_04|[mysterious] Ingat ikan ini. Sebelum malam ini selesai, kamu akan tahu kenapa ia lebih penting bagimu daripada hewan lain di daftar ini.
+dev_05|[tense] Karena airnya tidak aman. Ini Dunkleosteus. Kepala berlapis tulang, rahang seperti pisau yang menajam sendiri. Mungkin kamu dengar panjangnya sepuluh meter. Riset baru bilang sekitar empat. Sepanjang mobil. Itu pun sudah cukup.
+dev_06|Di darat, hampir belum ada yang bisa dimakan. Jadi kamu menjauhi air, dan kelaparan di samping pepohonan.
+dev_07|[warm, playful] Sebelum lanjut: kalau kamu suka, subscribe ya. Era berikutnya adalah era dengan udara berlebih.
+carb_01|[intrigued] Tiga ratus lima juta tahun lalu. Udaranya terasa... seperti bermuatan listrik.
+carb_02|Ilmuwan memperkirakan oksigen jauh lebih banyak dari sekarang. Mungkin sepertiga dari tiap tarikan napas, dibanding seperlima sekarang.
+carb_03|[amazed] Dan serangga menyukainya. Itu Meganeura. Rentang sayapnya sekitar tujuh puluh sentimeter. Dan kaki seribu itu, Arthropleura, bisa lebih panjang dari manusia.
+carb_04|[hopeful] Untuk pertama kalinya, kamu baik-baik saja. Napasmu lega. Air ada di mana-mana. Kalau beruntung, kamu temukan larva dan telur.
+carb_05|[confident] Berbulan-bulan. Dengan mudah.
+carb_06|[uneasy] Tapi ada masalahnya. Lebih banyak oksigen, semuanya lebih mudah terbakar. Di sini, satu sambaran petir tak cuma bikin api kecil.
+carb_07|[dramatic] Tapi badai api.
+carb_08|[reflective] Dari rawa-rawa yang terbakar itulah asal sebagian besar batu bara yang kita tambang hari ini. Seolah era ini masih terbakar.
+perm_01|[calm] Dua ratus lima puluh lima juta tahun lalu. Seluruh daratan menyatu dalam satu benua raksasa, Pangea. Bagian tengahnya panas dan kering.
+perm_02|[tense] Kamu bisa bernapas. Ada air, kalau kamu temukan sungainya. Ada tumbuhan. Dan untuk pertama kalinya di perjalanan ini... ada hewan yang cukup besar untuk memangsamu.
+perm_03|[intrigued] Itu Inostrancevia. Panjang tiga meter, taring pedang lebih panjang dari tanganmu. Dan anehnya: ia bukan dinosaurus. Ia ada di sisi kita di pohon keluarga. Sepupu jauh mamalia.
+perm_04|[tense] Ia berburu di tepi sungai. Begitu juga kamu, karena di situlah airnya.
+perm_05|[ominous] Dua minggu. Lalu dunia berakhir.
+dying_01|[grave] Sesuatu yang mengerikan terjadi. Gunung berapi raksasa di wilayah yang kini Siberia meletus selama ribuan tahun dan memenuhi langit dengan gas rumah kaca.
+dying_02|[sadly] Sekitar sembilan puluh persen spesies laut lenyap. Di darat, sebagian besar hewan hilang. Inilah Kepunahan Besar: kepunahan terburuk dalam sejarah Bumi.
+dying_03|[bleak] Dan sesudahnya, dunia tetap... panas.
+dying_04|[serious] Ilmuwan mengukur suhu masa ini dari gigi hewan purba mirip belut. Di dekat khatulistiwa, permukaan laut sekitar empat puluh derajat. Seperti mandi air panas. Di darat, mungkin lima puluh atau enam puluh.
+dying_05|[sadly] Tak ada ikan di laut tropis ini. Tak ada hutan. Hampir tak ada hewan di darat. Selama jutaan tahun.
+dying_06|[quiet] Di sini kamu tidak dimangsa. Tak ada yang tersisa untuk memangsamu. Panaslah yang melakukannya.
+dying_07|[hopeful] Kehidupan butuh sekitar lima juta tahun untuk benar-benar pulih. Dan saat itu... di antara yang selamat ada sekelompok kecil reptil yang akan menguasai planet ini.
+dying_08|[ominous, whispering] Satu hal lagi. Ingat angka ini: enam puluh enam juta tahun lalu. Sesuatu akan datang. Dan kamu akan ada di sana saat ia tiba.
+jur_01|[awed] Seratus lima puluh juta tahun lalu. Tanah bergetar sebelum kamu melihat mereka.
+jur_02|[amazed] Sauropoda. Hewan terbesar yang pernah berjalan di darat. Yang terbesar seberat sepuluh gajah.
+jur_03|[intrigued] Kita bahkan tahu sesuatu tentang udara yang mereka hirup. Tahun 2025, ilmuwan membaca kadar karbon dioksida dari enamel gigi dinosaurus. Sekitar tiga kali lipat dari sekarang. Hangat dan hijau di hampir semua tempat.
+jur_04|[tense] Makanan ada kalau kamu hati-hati: telur, biji, hewan kecil. Tapi Allosaurus berburu di sini. Sembilan meter. Baginya, kamu camilan yang tak bisa lari kencang.
+jur_05|[playful, uneasy] Kamu baik-baik saja. Untuk sementara.
+cret_01|[wonder] Enam puluh tujuh juta tahun lalu. Lihat sekeliling. Bunga. Bunga sungguhan, di mana-mana. Mereka hal baru.
+cret_02|[excited] Kawanan Triceratops. Dinosaurus berbulu di pepohonan. Dan di seberang sungai... predator paling terkenal yang pernah hidup.
+cret_03|[tense] Tyrannosaurus rex. Gigitan yang bisa meremukkan tulang. Penciuman yang bisa mencium baumu dari jauh.
+cret_04|Kamu bisa hidup di sini berminggu-minggu kalau bersembunyi. Dinosaurus menguasai dunia ini lebih dari seratus lima puluh juta tahun.
+cret_05|[ominous] Tapi kamu di sini bukan karena dinosaurus. Kamu di sini karena tanggalnya.
+cret_06|[quiet] Kita lompat sejuta tahun... ke satu pagi tertentu.
+ast_01|[calm, peaceful] Enam puluh enam juta tahun lalu. Pagi yang tenang di wilayah yang kini Montana.
+ast_02|[serious] Lihat titik terang itu? Itu batu selebar sekitar sepuluh kilometer. Lebih lebar dari tinggi Everest. Melaju sekitar dua puluh kilometer per detik.
+ast_03|Ia akan menghantam Teluk Meksiko, lebih dari tiga ribu kilometer dari tempatmu berdiri.
+ast_04|[light, uneasy] Jadi kamu aman. Kan?
+ast_05|[grave] Dalam hitungan detik, tumbukan itu menggali kawah selebar sekitar seratus delapan puluh kilometer. Semburan batuan yang menguap melesat... keluar dari atmosfer, ke luar angkasa.
+ast_06|[whispering] Kamu tak merasakan apa-apa. Belum.
+ast_07|[tense] Lalu gelombang kejut datang lewat tanah. Gempa yang lebih besar dari yang pernah tercatat manusia.
+ast_08|[hushed] Lalu kamu menengadah.
+ast_09|[awed, emotional] Indah sekali. Hal terindah yang pernah akan kamu lihat. Miliaran butir kaca kecil, terlempar ke angkasa, jatuh kembali ke seluruh dunia sekaligus.
+ast_10|[ominous] Dan setiap butir memanaskan udara saat jatuh.
+ast_11|[urgent] Menurut perhitungan ilmuwan, selama satu jam atau lebih, langit memancarkan panas puluhan kali sinar matahari. Seperti oven yang menyala di atas seluruh planet.
+ast_12|[dramatic] Hutan terbakar. Semua yang tak bisa masuk ke bawah tanah atau ke dalam air, ikut terbakar.
+ast_13|[urgent] Kamu lari ke air. Lalu simulasi melakukan sesuatu yang belum pernah ia lakukan...
+ast_14|[quiet, serious] Ia menarikmu keluar lebih awal. Karena yang datang berikutnya adalah kegelapan.
+ast_15|[sadly] Jelaga dan debu menutupi Matahari bertahun-tahun. Tumbuhan berhenti tumbuh. Tiga perempat spesies lenyap. Semua dinosaurus... kecuali satu kelompok.
+ast_16|[warm, playful] Burung. Ada dinosaurus di luar jendelamu sekarang.
+ast_17|[intrigued] Dan di dalam liang... sesuatu yang kecil dan berbulu juga selamat.
+pal_01|[calm] Lima puluh sembilan juta tahun lalu. Wilayah yang kini Kolombia. Dinosaurus sudah tiada, dan hutan tumbuh kembali.
+pal_02|[amazed] Hutan hujan terpanas yang bisa kamu bayangkan. Tiga puluh sampai tiga puluh empat derajat, sepanjang tahun. Lebih panas dari hutan hujan mana pun hari ini.
+pal_03|[intrigued] Dari mana kita tahu? Dari apa yang ada di sungai ini.
+pal_04|[tense, awed] Titanoboa. Tiga belas meter. Lebih dari satu ton. Ular terbesar yang pernah hidup.
+pal_05|[curious] Ular berdarah dingin. Makin panas dunia, makin besar mereka bisa tumbuh. Jadi ular ini adalah termometer. Ukurannya menunjukkan seberapa panas hutan ini.
+pal_06|[wry] Kamu bisa hidup di sini berbulan-bulan. Ada buah, air, dan teduh. Asal jangan duduk terlalu lama di tepi sungai.
+lucy_01|[quiet] Tiga koma dua juta tahun lalu. Etiopia.
+lucy_02|[emotional, hushed] Dan untuk pertama kalinya di seluruh perjalanan ini... seseorang balas menatapmu.
+lucy_03|[tender] Ilmuwan menjuluki kerangka paling terkenal dari jenisnya Lucy. Di Etiopia, ia dipanggil Dinkinesh. Artinya "kamu menakjubkan". Tingginya sekitar satu meter. Beratnya seperti anak tujuh tahun. Ia berjalan tegak, seperti kamu.
+lucy_04|[warm] Ia bukan manusia. Belum sepenuhnya. Tapi ia bagian dari kita... bagian sangat awal dari keluarga kita. Jenisnya hidup di sini sekitar sejuta tahun.
+lucy_05|[serious] Semua yang kamu butuhkan ada di sini. Bahayanya adalah apa yang juga ia takuti. Kucing besar. Hiena raksasa. Buaya di tepi danau.
+lucy_06|[warm] Tapi ia punya trik yang bisa kamu tiru. Ia tak pernah berjalan sendirian. Kelompoknya mengawasi rerumputan, bersama.
+lucy_07|[hopeful] Tetaplah bersama mereka, dan kamu bisa bertahan setahun. Mungkin lebih.
+lucy_08|[intrigued] Setahun. Dan masih ada satu tempat kosong di puncak peringkat.
+ice_01|[calm] Dua puluh ribu tahun lalu. Dingin lagi. Gletser menutupi sebagian besar wilayah utara.
+ice_02|[warm] Tapi kali ini berbeda. Karena kali ini kamu tidak sendirian.
+ice_03|[proud] Mereka manusia. Spesiesmu. Otak yang sama denganmu. Mereka membuat api kapan pun perlu. Menjahit pakaian dari bulu. Berburu bersama dan berbagi hasilnya.
+ice_04|[warm] Sendirian di luar sini, kamu bertahan beberapa hari. Bersama mereka... bertahun-tahun. Mungkin seumur hidupmu.
+ice_05|[sincere, emotional] Bukan tubuhmu yang membuatmu bertahan hidup. Tapi orang-orang di sekitarmu.
+ice_06|[warm, triumphant] Puncak peringkat. Bukan era terhangat. Bukan yang termudah. Hanya era pertama di mana kamu tidak sendirian.
+today_01|[warm] Dan hari ini? Semua ikon hijau. Udara layak hirup. Air dari keran. Makanan di setiap sudut. Tak ada taring pedang.
+today_02|[thoughtful] Kalau umurmu sekitar tiga puluh lima, simulasi memberimu sekitar satu koma tiga miliar detik lagi. Kira-kira empat puluh tahun.
+today_03|[curious] Ingat ikan di era Devon itu? Yang mendorong dirinya dengan sirip di air dangkal?
+today_04|[amazed, warm] Tulang di siripnya, satu tulang, lalu dua, lalu pergelangan, adalah pola yang sama dengan lenganmu sekarang. Setiap kali kamu melambai, kamu memakai rancangan yang merangkak keluar dari kolam tiga ratus tujuh puluh lima juta tahun lalu.
+today_05|[sincere] Bumi butuh empat setengah miliar tahun untuk membangun dunia tempat kamu bisa bertahan. Kamu tamu pertama yang boleh tinggal.
+today_06|[playful] Jadi era mana tebakanmu tadi? Benar? Tulis di bawah.
+outro_01|[intrigued] Lain kali, kita ke arah sebaliknya. Setiap era masa depan Bumi.
+outro_02|[mysterious] Dan kuberi tahu sekarang: salah satunya adalah era terakhir yang masih berpenghuni.
+outro_03|[confident] Simulasi selesai.

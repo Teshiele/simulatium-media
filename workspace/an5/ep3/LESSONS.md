@@ -9,3 +9,4 @@
 - 30 Nov ~05:30–05:50 UTC: every MiniMax H3 2K job failed (about 60, credits refunded; a fresh test also failed). Fallback: Veo 3.1 1080p for scenery (28 credits / 8 s, cheaper than H3 2K's 32). Check get_result on a sample of H3 jobs early instead of assuming they are queued.
 - shots.S (not clip_plan.json) is the shot list: check it before calling a clip unused (AR5 was deleted by mistake, refetched).
 - sidechaincompress ends with its shortest input: apad the VO key or everything after the last line goes silent (Ep 3 v1 end screen was silent). Always give the end screen its own light music cue and dissolve from the exit wordmark into it.
+- pt track had a single right-channel click at 748.02 s (source unknown, only in that mix); patched by interpolation. Check every dub track for max sample jump > 1.0 before delivery.

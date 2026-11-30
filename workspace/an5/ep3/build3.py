@@ -361,8 +361,19 @@ L = json.load(open('vo/lines.json')); inputs = []; filt = []; n = 0
 def add(path, t, gain=0.0, extra=''):
     global n; inputs.extend(['-i', path]); d_ = int(t * 1000)
     filt.append(f'[{n}:a]aresample=48000,aformat=channel_layouts=stereo{extra},volume={gain}dB,adelay={d_}|{d_}[a{n}]'); n += 1
+LANG = args[args.index('--lang') + 1] if '--lang' in args else None   # dub track: same mix, dub lines placed on the English starts
+PLACED = {}
+if LANG:
+    DL = {d['key']: d for d in json.load(open(f'dub/{LANG}/lines.json'))}
+    for s_ in TL['sections']:
+        prev_end = -1.0
+        for l_ in s_['lines']:
+            a_ = max(LN[l_['key']]['a'], prev_end + 0.2); PLACED[l_['key']] = (round(a_, 3), DL[l_['key']]['dur']); prev_end = a_ + DL[l_['key']]['dur']
+    json.dump(PLACED, open(f'dub/{LANG}/placed.json', 'w'))
 for l in L:
-    if l['key'] in LN and LN[l['key']]['a'] < END: add(f"vo/{l['key']}.wav", LN[l['key']]['a'], 0.0)
+    if l['key'] in LN and LN[l['key']]['a'] < END:
+        if LANG: add(f"dub/{LANG}/{l['key']}.wav", PLACED[l['key']][0], 0.0)
+        else: add(f"vo/{l['key']}.wav", LN[l['key']]['a'], 0.0)
 NV = n
 MUS = {'cold': 'm1', 'welcome': 'm2', 'had': 'm3', 'arc': 'm4', 'snow': 'm5', 'cam': 'm6', 'sil': 'm7', 'dev': 'm8', 'carb': 'm9',
        'perm': 'm10', 'dying': 'm11', 'jur': 'm12', 'cret': 'm13', 'ast': 'm14', 'pal': 'm15', 'lucy': 'm16', 'ice': 'm17', 'today': 'm18', 'outro': 'm19'}
@@ -400,7 +411,10 @@ mix_v = ''.join(f'[a{i}]' for i in range(NV)); mix_o = ''.join(f'[a{i}]' for i i
 fc = ';'.join(filt) + f';{mix_v}amix=inputs={NV}:normalize=0,asplit=2[vo][vo2];{mix_o}amix=inputs={n - NV}:normalize=0[bed];' \
      f'[vo]apad[vop];[bed][vop]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];[bd][vo2]amix=inputs=2:normalize=0,apad,atrim=0:{END:.3f},' \
      f'loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.95:level=disabled[out]'
-subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-c:a', 'pcm_s16le', 'build/_a.wav'], check=True)
+AW = f'build/_a_{LANG}.wav' if LANG else 'build/_a.wav'
+subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-c:a', 'pcm_s16le', AW], check=True)
+if LANG or '--track' in args:   # language track only (m4a), sample-aligned with the master
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', AW, '-c:a', 'aac', '-b:a', '256k', OUT], check=True); os.remove(AW); print('done', OUT); sys.exit(0)
 VIN = args[args.index('--video') + 1] if '--video' in args else 'build/_v.mp4'
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', VIN, '-i', 'build/_a.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-shortest', OUT + '.tmp.mp4'], check=True)
 os.replace(OUT + '.tmp.mp4', OUT); print('done', OUT)

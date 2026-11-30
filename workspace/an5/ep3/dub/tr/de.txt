@@ -1,0 +1,129 @@
+cold_01|[hushed, awed] Vor vier Komma vier Milliarden Jahren... öffnest du die Augen auf der Erde.
+cold_02|[uneasy] Der Boden unter dir ist abkühlendes Gestein, noch zu heiß zum Anfassen. Die Luft ist keine Luft. Sie ist hundertmal dichter als heute, und kein einziger Hauch Sauerstoff ist darin.
+cold_03|[awed] Und dieser Mond? Er ist so nah, dass er ein riesiges Stück vom Himmel füllt.
+cold_04|[urgent, serious] Die Simulation gibt dir neun Sekunden.
+cold_05|[intrigued] Heute landest du in jedem Zeitalter der Erdgeschichte... vom allerersten Ozean bis zum Tag des Asteroiden... und wir finden heraus, wie lange du jeweils überleben würdest.
+cold_06|[ominous] Eins davon ist fast überlebbar. Eins ist schlimmer als dieses.
+welcome_01|[warm, confident] Willkommen bei Simulatium. Jede Simulation beginnt mit einer neuen Regel. Heute: Du kannst in jeden Moment der Erdgeschichte reisen... aber du kommst mit nichts an. Kein Anzug. Kein Werkzeug. Nur du.
+welcome_sci|[sincere] Und nichts davon ist erfunden. Jede Zahl heute stammt aus veröffentlichter Forschung. Immer wenn wir eine nutzen, siehst du die Quelle, genau dort in der Ecke.
+welcome_02|Jedes Zeitalter bekommt einen Rang. Und der Spitzenplatz, der da, bleibt leer, bis wir eine Welt finden, in der du wirklich leben könntest.
+welcome_03|[playful] Gib jetzt deinen Tipp ab. In welchem Zeitalter hältst du am längsten durch? Schreib es in die Kommentare, bevor es losgeht.
+had_01|[curious] Schauen wir genauer hin. Das Meer da unten? Winzige Kristalle, Zirkone genannt, deuten darauf hin, dass die Erde schon so früh flüssiges Wasser hatte.
+had_02|Wasser mit rund zweihundertdreißig Grad. Es bleibt nur flüssig, weil die Luft darüber so schwer drückt.
+had_03|[dry] Näher war die Erde der Venus nie. Und du hast so lange durchgehalten wie ein angehaltener Atemzug.
+had_04|[playful] Also springen wir eine Milliarde Jahre weiter. Alles ist abgekühlt. Es gibt Meer, Himmel, sogar Leben. Was soll schon schiefgehen?
+arc_01|[calm] Vor drei Milliarden Jahren. Die Temperatur passt. Irgendwo zwischen Frost und einem heißen Sommertag.
+arc_02|[awed] Der Himmel ist orange. Methandunst liegt über allem, wie auf Titan, dem Saturnmond. Und die Sonne wirkt schwächer, weil sie es ist. Sie strahlt nur etwa drei Viertel so hell wie heute.
+arc_03|[wonder] Die Felsen im Wasser leben. Oder Lebewesen haben sie gebaut. Mikrobenmatten, Schicht für Schicht: das älteste Leben, das wir noch sehen können.
+arc_04|[light] Keine Raubtiere. Überall Wasser. Klingt einfach.
+arc_05|[serious] Dann atmest du zum ersten Mal. Diese Luft hat weniger als ein Millionstel des Sauerstoffs von heute. Deine Lunge füllt sich, und dein Blut beginnt sich zu leeren.
+arc_06|[quiet, unsettling] Es tut nicht weh. Das ist das Unheimliche. Ohne Sauerstoff wird man in etwa zwölf Sekunden ohnmächtig, ganz ohne Vorwarnung.
+arc_07|[softly] Etwa zwei Minuten später gibt dein Herz auf.
+arc_08|[intrigued] Aber diese Mikroben werden alles verändern. Manche haben einen neuen Trick gelernt. Sie machen Sauerstoff. Und in einer Milliarde Jahren füllen sie den Himmel damit.
+arc_09|[ominous] Klingt gut... bis der Planet zufriert.
+snow_01|[hushed] Vor siebenhundert Millionen Jahren. Die Erde ist zugefroren. Nicht nur die Pole. Alles.
+snow_02|Das Eis reicht am Äquator bis ans Meer. Auf den Ozeanen ist es einen Kilometer dick. Durchschnittstemperatur: etwa minus fünfzig.
+snow_03|[serious] Du denkst, die Kälte bringt dich um. Ohne Mantel würden dich minus fünfzig in Stunden umhauen.
+snow_04|[dramatic pause] Aber dazu kommt es nicht.
+snow_05|Die Sauerstoff-Mikroben sind noch nicht fertig. Es gibt Sauerstoff, aber nur einen Bruchteil dessen, was du brauchst. Als stündest du auf einem Berg, viel höher als der Everest... auf flachem Eis.
+snow_06|[dramatic] Nicht die Kälte tötet dich. Die Luft. Minuten.
+snow_07|Und so endet es. Unter dem Eis stoßen Vulkane weiter Kohlendioxid aus. Millionen Jahre lang sammelt es sich, bis der Planet sich erwärmt... und das Eis aufbricht.
+snow_08|[intrigued] Was aus diesem Tauwetter kriecht, verändert die Erde für immer.
+cam_01|[lonely, quiet] Vor fünfhundertzwanzig Millionen Jahren. Das Land ist völlig kahl. Kein Gras. Keine Bäume. Nicht mal Erde. Nur Fels, Wind und du.
+cam_02|[excited] Aber geh ins Meer... dort explodiert das Leben.
+cam_03|[amazed] Das ist die Kambrische Explosion. In einem geologischen Wimpernschlag tauchen Tiere mit Panzern, Beinen, Kiefern... und Augen auf. Zum ersten Mal können sich Lebewesen sehen. Und damit jagen.
+cam_04|[playful] Das ist Anomalocaris. Stachelige Arme zum Greifen, ein runder Mund zum Zermalmen. Der Top-Jäger der ersten Tierwelt. Zum Glück bist du zu groß fürs Mittagessen.
+cam_05|[serious] Das eigentliche Problem ist die Luft. Forscher streiten noch, wie viel Sauerstoff es gab. Am oberen Ende ist es wie im Hochgebirge: Kopfweh, Keuchen, aber du lebst. Am unteren Ende wirst du ohnmächtig.
+cam_06|Und an Land gibt es nichts zu essen. Du schaffst Stunden. Mit Glück ein paar Tage.
+cam_07|[intrigued] Merk dir diesen kahlen Fels. In hundert Millionen Jahren klettert etwas Grünes darauf.
+sil_01|[playful] Vor vierhundertfünfundzwanzig Millionen Jahren. Schau nach unten. Das ist der Wald.
+sil_02|[wonder] Die ersten echten Pflanzen. Keine Blätter, keine Blüten. Nur grüne Stängel, knöchelhoch. Und dazwischen einige der ersten Tiere an Land: winzige Tausendfüßer und Verwandte der Spinnen.
+sil_03|Die Luft ist besser. Du kannst atmen. Im Fluss gibt es Süßwasser.
+sil_04|[wry] Aber nichts hier ist essbar. Moosstängel kannst du nicht essen. Im Fluss leben Seeskorpione, manche fast so groß wie du. Da gehst du besser nicht rein.
+sil_05|[sadly] Also verhungerst du. Langsam. Mit Wasser hält ein Mensch ein paar Wochen ohne Essen durch.
+sil_06|[encouraging] Wochen. Zum ersten Mal hältst du länger als einen Tag. Es geht voran.
+dev_01|[awed] Vor dreihundertfünfundsiebzig Millionen Jahren. Bäume. Echte, höher als Häuser. Die ersten Wälder der Erde.
+dev_02|[excited, curious] Und in diesem Tümpel... sieh dir diesen Fisch genau an. Er hat einen Hals. Lungen und Kiemen. Und in seinen Flossen stecken Knochen: eine Schulter, ein Ellbogen, ein Handgelenk.
+dev_03|Er stemmt sich ins flache Wasser. Laufen kann er noch nicht. Aber er versucht es.
+dev_04|[mysterious] Merk dir diesen Fisch. Bevor wir fertig sind, erfährst du, warum er dir wichtiger ist als jedes andere Tier auf dieser Liste.
+dev_05|[tense] Denn das Wasser ist nicht sicher. Das ist Dunkleosteus. Knochenpanzer am Kopf, Kiefer wie selbstschärfende Klingen. Vielleicht hast du gehört, er war zehn Meter lang. Neue Studien sagen eher vier. So lang wie ein Auto. Reicht trotzdem.
+dev_06|An Land gibt es immer noch kaum etwas zu essen. Also meidest du das Wasser und verhungerst zwischen den Bäumen.
+dev_07|[warm, playful] Kurz bevor es weitergeht: Wenn's dir gefällt, abonnier den Kanal. Im nächsten Zeitalter gibt es zu viel Luft.
+carb_01|[intrigued] Vor dreihundertfünf Millionen Jahren. Die Luft fühlt sich... elektrisch an.
+carb_02|Forscher schätzen, dass viel mehr Sauerstoff in der Luft war als heute. Vielleicht ein Drittel jedes Atemzugs, statt einem Fünftel heute.
+carb_03|[amazed] Und Insekten lieben das. Das ist Meganeura. Rund siebzig Zentimeter Flügelspannweite. Und dieser Tausendfüßer, Arthropleura, konnte länger sein als ein Mensch.
+carb_04|[hopeful] Zum ersten Mal läuft es gut. Du atmest tief. Überall Wasser. Mit etwas Glück findest du Larven und Eier.
+carb_05|[confident] Monate. Locker Monate.
+carb_06|[uneasy] Aber es gibt einen Haken. Mehr Sauerstoff heißt: Alles brennt besser. Ein Blitz macht hier kein kleines Feuer.
+carb_07|[dramatic] Er macht einen Feuersturm.
+carb_08|[reflective] Aus diesen verbrannten Sümpfen stammt der Großteil der Kohle, die wir heute fördern. Irgendwie brennt dieses Zeitalter noch immer.
+perm_01|[calm] Vor zweihundertfünfundfünfzig Millionen Jahren. Alles Land ist ein einziger Riesenkontinent, Pangäa. Seine Mitte ist heiß und trocken.
+perm_02|[tense] Du kannst atmen. Es gibt Wasser, wenn du die Flüsse findest. Es gibt Pflanzen. Und zum ersten Mal auf dieser Reise... gibt es Tiere, die groß genug sind, dich zu fressen.
+perm_03|[intrigued] Das ist Inostrancevia. Drei Meter lang, Säbelzähne länger als deine Hand. Und das Seltsame: Es ist kein Dinosaurier. Es gehört zu unserer Seite des Stammbaums. Ein sehr entfernter Vetter der Säugetiere.
+perm_04|[tense] Es jagt an den Flüssen. Und du auch, denn dort ist das Wasser.
+perm_05|[ominous] Zwei Wochen. Dann geht die Welt unter.
+dying_01|[grave] Etwas Schreckliches ist passiert. Riesige Vulkane im heutigen Sibirien brachen tausende Jahre lang aus und bliesen Treibhausgase in den Himmel.
+dying_02|[sadly] Rund neunzig Prozent der Meeresarten sind verschwunden. An Land die meisten Tiere. Das ist das Große Sterben: das schlimmste Massenaussterben der Erdgeschichte.
+dying_03|[bleak] Und danach bleibt die Welt einfach... heiß.
+dying_04|[serious] Forscher haben die Temperaturen dieser Zeit aus den Zähnen urzeitlicher, aalartiger Tiere bestimmt. Am Äquator hatte das Meer rund vierzig Grad. Wie ein heißes Bad. An Land vielleicht fünfzig oder sechzig.
+dying_05|[sadly] In diesen tropischen Meeren gibt es keine Fische. Keine Wälder. Kaum Tiere an Land. Millionen Jahre lang.
+dying_06|[quiet] Hier frisst dich niemand. Es ist niemand mehr da. Die Hitze erledigt das allein.
+dying_07|[hopeful] Es dauert etwa fünf Millionen Jahre, bis sich das Leben erholt. Und dann... gehört eine kleine Gruppe Reptilien zu den Überlebenden, die bald den Planeten beherrscht.
+dying_08|[ominous, whispering] Noch etwas. Merk dir diese Zahl: sechsundsechzig Millionen Jahre. Etwas kommt. Und du wirst dabei sein, wenn es ankommt.
+jur_01|[awed] Vor hundertfünfzig Millionen Jahren. Der Boden bebt, bevor du sie überhaupt siehst.
+jur_02|[amazed] Sauropoden. Die größten Tiere, die je an Land gingen. Die größten wogen so viel wie zehn Elefanten.
+jur_03|[intrigued] Wir wissen sogar etwas über ihre Luft. 2025 haben Forscher den Kohlendioxidgehalt aus dem Zahnschmelz von Dinosauriern gelesen. Etwa dreimal so viel wie heute. Fast überall ist es warm und grün.
+jur_04|[tense] Essen gibt es, wenn du vorsichtig bist: Eier, Samen, kleine Tiere. Aber hier jagt Allosaurus. Neun Meter lang. Für ihn bist du ein Snack, der nicht schnell rennen kann.
+jur_05|[playful, uneasy] Es läuft gut. Eine Weile.
+cret_01|[wonder] Vor siebenundsechzig Millionen Jahren. Schau dich um. Blumen. Echte Blumen, überall. Sie sind neu.
+cret_02|[excited] Herden von Triceratops. Gefiederte Dinosaurier in den Bäumen. Und auf der anderen Flussseite... der berühmteste Jäger aller Zeiten.
+cret_03|[tense] Tyrannosaurus rex. Ein Biss, der Knochen zermalmt. Eine Nase, die dich von weit her riecht.
+cret_04|Versteckt könntest du hier wochenlang leben. Dinosaurier beherrschten diese Welt über hundertfünfzig Millionen Jahre.
+cret_05|[ominous] Aber du bist nicht wegen der Dinosaurier hier. Du bist wegen des Datums hier.
+cret_06|[quiet] Springen wir eine Million Jahre weiter... zu einem bestimmten Morgen.
+ast_01|[calm, peaceful] Vor sechsundsechzig Millionen Jahren. Ein ruhiger Morgen im heutigen Montana.
+ast_02|[serious] Siehst du den hellen Punkt? Ein Felsbrocken, etwa zehn Kilometer groß. Breiter als der Everest hoch ist. Er rast mit rund zwanzig Kilometern pro Sekunde.
+ast_03|Er schlägt im Golf von Mexiko ein, mehr als dreitausend Kilometer von dir entfernt.
+ast_04|[light, uneasy] Also bist du sicher. Oder?
+ast_05|[grave] In Sekunden reißt der Einschlag einen Krater von rund hundertachtzig Kilometern. Eine Fontäne aus verdampftem Gestein schießt hoch... aus der Atmosphäre hinaus, ins All.
+ast_06|[whispering] Du spürst nichts. Noch nicht.
+ast_07|[tense] Dann kommt die Druckwelle durch den Boden. Ein Erdbeben, stärker als jedes, das Menschen je gemessen haben.
+ast_08|[hushed] Und dann schaust du nach oben.
+ast_09|[awed, emotional] Es ist wunderschön. Das Schönste, was du je sehen wirst. Milliarden winziger Glasperlen, ins All geschleudert, fallen überall auf der Welt gleichzeitig zurück.
+ast_10|[ominous] Und jede einzelne heizt beim Fallen die Luft auf.
+ast_11|[urgent] Forscher haben berechnet: Eine Stunde oder länger glühte der Himmel mit der Hitze von dutzenden Sonnen. Wie ein Ofen, eingeschaltet über dem ganzen Planeten.
+ast_12|[dramatic] Wälder fangen Feuer. Alles, was nicht unter die Erde oder ins Wasser kommt, verbrennt.
+ast_13|[urgent] Du rennst zum Wasser. Und dann tut die Simulation etwas, was sie noch nie getan hat...
+ast_14|[quiet, serious] Sie holt dich früher raus. Denn was jetzt kommt, ist die Dunkelheit.
+ast_15|[sadly] Ruß und Staub verdunkeln die Sonne jahrelang. Pflanzen wachsen nicht mehr. Drei Viertel aller Arten verschwinden. Alle Dinosaurier... bis auf eine Gruppe.
+ast_16|[warm, playful] Vögel. Vor deinem Fenster sitzt gerade ein Dinosaurier.
+ast_17|[intrigued] Und unten in den Bauen... hat auch etwas Kleines, Pelziges überlebt.
+pal_01|[calm] Vor neunundfünfzig Millionen Jahren. Im heutigen Kolumbien. Die Dinosaurier sind fort, und der Dschungel ist zurück.
+pal_02|[amazed] Der heißeste Regenwald, den du dir vorstellen kannst. Dreißig bis vierunddreißig Grad, das ganze Jahr. Heißer als jeder Regenwald heute.
+pal_03|[intrigued] Woher wir das wissen? Durch das, was in diesem Fluss lebt.
+pal_04|[tense, awed] Titanoboa. Dreizehn Meter lang. Über eine Tonne. Die größte Schlange, die je gelebt hat.
+pal_05|[curious] Schlangen sind wechselwarm. Je heißer die Welt, desto größer können sie werden. Diese Schlange ist also ein Thermometer. Ihre Größe verrät, wie heiß dieser Dschungel war.
+pal_06|[wry] Hier könntest du monatelang leben. Es gibt Obst, Wasser und Schatten. Setz dich nur nie zu lange ans Flussufer.
+lucy_01|[quiet] Vor drei Komma zwei Millionen Jahren. Äthiopien.
+lucy_02|[emotional, hushed] Und zum ersten Mal auf der ganzen Reise... schaut dich jemand an.
+lucy_03|[tender] Forscher nannten das berühmteste Skelett ihrer Art Lucy. In Äthiopien heißt sie Dinkinesh. Das bedeutet „Du bist wunderbar“. Etwa einen Meter groß. So schwer wie ein siebenjähriges Kind. Sie geht aufrecht, wie du.
+lucy_04|[warm] Sie ist kein Mensch. Nicht ganz. Aber sie ist eine von uns... ein sehr früher Teil unserer Familie. Ihre Art lebte hier rund eine Million Jahre.
+lucy_05|[serious] Alles, was du brauchst, ist hier. Die Gefahr ist das, wovor auch sie Angst hat. Großkatzen. Riesenhyänen. Krokodile am Seeufer.
+lucy_06|[warm] Aber sie hat einen Trick für dich. Sie geht nie allein. Ihre Gruppe beobachtet gemeinsam das Gras.
+lucy_07|[hopeful] Bleib bei ihnen, und du schaffst ein Jahr. Vielleicht mehr.
+lucy_08|[intrigued] Ein Jahr. Und oben auf der Liste ist immer noch ein Platz frei.
+ice_01|[calm] Vor zwanzigtausend Jahren. Es ist wieder kalt. Gletscher bedecken große Teile des Nordens.
+ice_02|[warm] Aber diesmal ist es anders. Denn diesmal bist du nicht allein.
+ice_03|[proud] Das sind Menschen. Deine Art. Das gleiche Gehirn wie du. Sie machen Feuer, wann sie wollen. Sie nähen Kleidung aus Fell. Sie jagen gemeinsam und teilen die Beute.
+ice_04|[warm] Allein hier draußen hieltest du ein paar Tage. Mit ihnen... Jahre. Vielleicht dein ganzes Leben.
+ice_05|[sincere, emotional] Es war nie dein Körper, der dich überleben ließ. Es waren die Menschen um dich herum.
+ice_06|[warm, triumphant] Der Spitzenplatz. Nicht das wärmste Zeitalter. Nicht das leichteste. Einfach das erste, in dem du nicht allein warst.
+today_01|[warm] Und heute? Alles grün. Atembare Luft. Wasser aus dem Hahn. Essen an jeder Ecke. Keine Säbelzähne.
+today_02|[thoughtful] Wenn du etwa fünfunddreißig bist, gibt dir die Simulation noch rund eins Komma drei Milliarden Sekunden. Etwa vierzig Jahre.
+today_03|[curious] Erinnerst du dich an den Fisch aus dem Devon? Der sich auf seinen Flossen ins Flache schob?
+today_04|[amazed, warm] Die Knochen in seinen Flossen, ein Knochen, dann zwei, dann ein Handgelenk, folgen dem gleichen Muster wie dein Arm jetzt. Jedes Mal, wenn du winkst, nutzt du einen Bauplan, der vor dreihundertfünfundsiebzig Millionen Jahren aus einem Tümpel kroch.
+today_05|[sincere] Die Erde hat viereinhalb Milliarden Jahre gebraucht, um eine Welt zu bauen, in der du überleben kannst. Du bist der erste Besucher, der bleiben darf.
+today_06|[playful] Und welches Zeitalter hast du am Anfang getippt? Lagst du richtig? Schreib's uns unten.
+outro_01|[intrigued] Nächstes Mal gehen wir in die andere Richtung. Jedes Zeitalter der Zukunft der Erde.
+outro_02|[mysterious] Und schon jetzt: Eins davon ist das letzte, in dem noch jemand lebt.
+outro_03|[confident] Simulation beendet.

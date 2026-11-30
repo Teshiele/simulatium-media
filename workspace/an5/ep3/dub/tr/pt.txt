@@ -1,0 +1,129 @@
+cold_01|[hushed, awed] Há quatro bilhões e quatrocentos milhões de anos... você abre os olhos na Terra.
+cold_02|[uneasy] O chão é rocha esfriando, ainda quente demais para tocar. O ar não é ar. É cem vezes mais denso que hoje, e não tem nem um sopro de oxigênio.
+cold_03|[awed] E essa Lua? Está tão perto que ocupa um pedaço enorme do céu.
+cold_04|[urgent, serious] A simulação te dá nove segundos.
+cold_05|[intrigued] Hoje, você vai pousar em cada era da história da Terra... do primeiro oceano até o dia do asteroide... e vamos ver quanto tempo você duraria em cada uma.
+cold_06|[ominous] Uma delas é quase habitável. Outra é pior que esta.
+welcome_01|[warm, confident] Bem-vindo ao Simulatium. Toda simulação começa com uma mudança nas regras. A de hoje: você pode viajar para qualquer momento da história da Terra... mas chega sem nada. Sem roupa especial. Sem ferramentas. Só você.
+welcome_sci|[sincere] E nada é inventado. Cada número de hoje vem de pesquisas publicadas. Sempre que usarmos um, você verá a fonte ali, no canto.
+welcome_02|Cada era ganha uma posição. E o primeiro lugar, aquele ali, fica vazio até acharmos um mundo onde você realmente consiga viver.
+welcome_03|[playful] Faça seu palpite. Em que era você duraria mais? Deixe nos comentários antes de começarmos.
+had_01|[curious] Vamos voltar para olhar direito. Aquele mar lá embaixo? Cristais minúsculos, chamados zircões, sugerem que a Terra talvez já tivesse água líquida tão cedo.
+had_02|Água a uns duzentos e trinta graus. Só continua líquida porque o ar que a pressiona é muito pesado.
+had_03|[dry] É o mais perto que a Terra já chegou de ser Vênus. E você durou o tempo de prender a respiração.
+had_04|[playful] Então vamos pular um bilhão de anos. Tudo esfriou. Tem oceano, céu, até vida. O que pode dar errado?
+arc_01|[calm] Três bilhões de anos atrás. A temperatura está boa. Entre o congelante e um dia quente de verão.
+arc_02|[awed] O céu é laranja. Uma névoa de metano cobre tudo, como em Titã, a lua de Saturno. E o Sol parece mais fraco, porque é. Brilha só três quartos do que brilha hoje.
+arc_03|[wonder] Essas pedras na água estão vivas. Ou foram construídas por algo vivo. Camadas e camadas de micróbios: a vida mais antiga que ainda podemos ver.
+arc_04|[light] Sem predadores. Água por todo lado. Parece fácil.
+arc_05|[serious] Aí você respira pela primeira vez. Este ar tem menos de um milionésimo do oxigênio que você respira hoje. Seus pulmões se enchem, e seu sangue começa a esvaziar.
+arc_06|[quiet, unsettling] Não dói. Essa é a parte assustadora. Sem oxigênio, uma pessoa pode desmaiar em uns doze segundos, sem nenhum aviso.
+arc_07|[softly] Uns dois minutos depois, seu coração desiste.
+arc_08|[intrigued] Mas esses micróbios vão mudar tudo. Alguns aprenderam um truque novo. Estão fazendo oxigênio. E no próximo bilhão de anos, vão encher o céu com ele.
+arc_09|[ominous] Parece boa notícia... até o planeta congelar.
+snow_01|[hushed] Setecentos milhões de anos atrás. A Terra congelou. Não só os polos. Tudo.
+snow_02|O gelo chega ao mar no equador. Sobre os oceanos, tem um quilômetro de espessura. Temperatura média: uns cinquenta graus negativos.
+snow_03|[serious] Você esperaria morrer de frio. Sem casaco, cinquenta negativos te derrubariam em horas.
+snow_04|[dramatic pause] Mas ele não tem chance.
+snow_05|Aqueles micróbios ainda não terminaram o trabalho. Já tem oxigênio, mas só uma pequena parte do que você precisa. É como estar numa montanha muito mais alta que o Everest... em gelo plano.
+snow_06|[dramatic] Não é o frio que te mata. É o ar. Minutos.
+snow_07|E é assim que termina. Os vulcões continuam soltando gás carbônico sob o gelo. Por milhões de anos ele se acumula, até o planeta esquentar... e o gelo rachar.
+snow_08|[intrigued] O que sair desse degelo vai mudar a Terra para sempre.
+cam_01|[lonely, quiet] Quinhentos e vinte milhões de anos atrás. A terra está totalmente nua. Sem grama. Sem árvores. Nem solo. Só rocha, vento e você.
+cam_02|[excited] Mas entre no mar... e ele está explodindo de vida.
+cam_03|[amazed] É a Explosão Cambriana. Num piscar de olhos geológico, surgem animais com conchas, patas, mandíbulas... e olhos. Pela primeira vez, os seres conseguem se ver. E isso quer dizer que conseguem se caçar.
+cam_04|[playful] Aquele é o Anomalocaris. Braços com espinhos para agarrar, uma boca redonda para esmagar. O maior predador do primeiro mundo animal. Sorte sua: você é grande demais para virar almoço.
+cam_05|[serious] O problema real é o ar. Os cientistas ainda discutem quanto oxigênio havia. Se era muito, é como viver numa montanha: dor de cabeça, falta de ar, mas vivo. Se era pouco, você desmaia.
+cam_06|E não há nada para comer em terra. Você sobreviveria horas. Com sorte, alguns dias.
+cam_07|[intrigued] Guarde essa rocha nua. Em cem milhões de anos, algo verde vai subir nela.
+sil_01|[playful] Quatrocentos e vinte e cinco milhões de anos atrás. Olhe para baixo. Isso é a floresta.
+sil_02|[wonder] As primeiras plantas de verdade. Sem folhas, sem flores. Só caules verdes, da altura do seu tornozelo. E entre eles, alguns dos primeiros animais a andar em terra: centopeias minúsculas e parentes das aranhas.
+sil_03|O ar melhorou. Dá para respirar. Tem água doce no rio.
+sil_04|[wry] Mas nada aqui serve de comida. Você não come caule de musgo. No rio há escorpiões-marinhos, alguns quase do seu tamanho. Melhor não entrar.
+sil_05|[sadly] Então você morre de fome. Devagar. Uma pessoa aguenta algumas semanas sem comida, se tiver água.
+sil_06|[encouraging] Semanas. É a primeira vez que você dura mais de um dia. Estamos avançando.
+dev_01|[awed] Trezentos e setenta e cinco milhões de anos atrás. Árvores. De verdade, mais altas que casas. As primeiras florestas da Terra.
+dev_02|[excited, curious] E nesta poça... olhe bem este peixe. Ele tem pescoço. Tem pulmões além de guelras. E dentro das nadadeiras há ossos: um ombro, um cotovelo, um pulso.
+dev_03|Ele se empurra para a parte rasa. Ainda não anda. Mas está tentando.
+dev_04|[mysterious] Lembre deste peixe. Antes de terminarmos, você vai descobrir por que ele importa mais para você do que qualquer outro animal da lista.
+dev_05|[tense] Porque a água não é segura. Este é o Dunkleosteus. Armadura de osso na cabeça e mandíbulas como lâminas que se afiam sozinhas. Talvez você tenha ouvido que ele tinha dez metros. Novas pesquisas dizem uns quatro. Do tamanho de um carro. Já é bastante.
+dev_06|Em terra, ainda quase não há o que comer. Então você fica longe da água, e morre de fome ao lado das árvores.
+dev_07|[warm, playful] Antes de seguir: se está gostando, se inscreva. A próxima era é a que tem ar demais.
+carb_01|[intrigued] Trezentos e cinco milhões de anos atrás. O ar parece... elétrico.
+carb_02|Os cientistas estimam que havia muito mais oxigênio que hoje. Talvez um terço de cada respiração, contra um quinto agora.
+carb_03|[amazed] E os insetos adoram. Aquele é o Meganeura. Uns setenta centímetros de asa a asa. E aquele piolho-de-cobra, o Arthropleura, podia ser maior que uma pessoa.
+carb_04|[hopeful] Pela primeira vez, você está indo bem. Respira fundo. Tem água por todo lado. Com sorte, acha larvas e ovos.
+carb_05|[confident] Meses. Fácil, meses.
+carb_06|[uneasy] Mas tem um porém. Mais oxigênio, tudo queima melhor. Aqui, um raio não faz um fogo pequeno.
+carb_07|[dramatic] Faz uma tempestade de fogo.
+carb_08|[reflective] Desses pântanos queimados vem quase todo o carvão que mineramos hoje. De certo modo, esta era ainda queima.
+perm_01|[calm] Duzentos e cinquenta e cinco milhões de anos atrás. Toda a terra é um único continente gigante, a Pangeia. O meio dele é quente e seco.
+perm_02|[tense] Dá para respirar. Tem água, se achar os rios. Tem plantas. E pela primeira vez nesta viagem... tem coisas grandes o bastante para te comer.
+perm_03|[intrigued] Aquele é o Inostrancevia. Três metros, com dentes-de-sabre maiores que sua mão. E um fato curioso: ele não é um dinossauro. Está do nosso lado da árvore da família. Um primo distante dos mamíferos.
+perm_04|[tense] Ele caça perto dos rios. E você também, porque é lá que está a água.
+perm_05|[ominous] Duas semanas. E aí o mundo acaba.
+dying_01|[grave] Algo terrível aconteceu. Vulcões gigantes onde hoje é a Sibéria entraram em erupção por milhares de anos e encheram o céu de gases de efeito estufa.
+dying_02|[sadly] Cerca de noventa por cento das espécies do mar sumiram. Em terra, a maioria dos animais. É a Grande Mortandade: a pior extinção da história da Terra.
+dying_03|[bleak] E depois, o mundo simplesmente... continua quente.
+dying_04|[serious] Os cientistas mediram as temperaturas da época nos dentes de antigos animais parecidos com enguias. Perto do equador, o mar estava a uns quarenta graus. Como um banho quente. Em terra, talvez cinquenta ou sessenta.
+dying_05|[sadly] Não há peixes nesses mares tropicais. Nem florestas. Quase nenhum animal em terra. Por milhões de anos.
+dying_06|[quiet] Aqui ninguém te come. Não sobrou nada para isso. O calor faz o serviço sozinho.
+dying_07|[hopeful] A vida leva uns cinco milhões de anos para se recuperar. E quando se recupera... entre os sobreviventes há um pequeno grupo de répteis que vai dominar o planeta.
+dying_08|[ominous, whispering] Mais uma coisa. Guarde este número: sessenta e seis milhões de anos. Algo está vindo. E você vai estar lá quando chegar.
+jur_01|[awed] Cento e cinquenta milhões de anos atrás. O chão treme antes mesmo de você vê-los.
+jur_02|[amazed] Saurópodes. Os maiores animais que já andaram em terra. Os maiores pesavam como dez elefantes.
+jur_03|[intrigued] Sabemos até algo do ar que eles respiravam. Em 2025, cientistas leram o gás carbônico no esmalte de dentes de dinossauro. Umas três vezes o de hoje. É quente e verde em quase todo lugar.
+jur_04|[tense] Dá para comer com cuidado: ovos, sementes, bichos pequenos. Mas o Alossauro caça aqui. Nove metros. E para ele, você é um petisco que não corre muito.
+jur_05|[playful, uneasy] Você vai bem. Por um tempo.
+cret_01|[wonder] Sessenta e sete milhões de anos atrás. Olhe em volta. Flores. Flores de verdade, por todo lado. Elas são novas.
+cret_02|[excited] Manadas de Tricerátops. Dinossauros com penas nas árvores. E do outro lado do rio... o predador mais famoso que já existiu.
+cret_03|[tense] Tiranossauro rex. Uma mordida capaz de esmagar osso. Um faro capaz de sentir seu cheiro de muito longe.
+cret_04|Você viveria aqui semanas se ficasse escondido. Os dinossauros dominaram este mundo por mais de cento e cinquenta milhões de anos.
+cret_05|[ominous] Mas você não está aqui pelos dinossauros. Está aqui pela data.
+cret_06|[quiet] Vamos pular um milhão de anos... até uma certa manhã.
+ast_01|[calm, peaceful] Sessenta e seis milhões de anos atrás. Uma manhã tranquila onde hoje é Montana.
+ast_02|[serious] Vê aquele ponto de luz? É uma rocha de uns dez quilômetros. Mais larga que a altura do Everest. Viaja a uns vinte quilômetros por segundo.
+ast_03|Ela vai cair no Golfo do México, a mais de três mil quilômetros de onde você está.
+ast_04|[light, uneasy] Então você está seguro. Certo?
+ast_05|[grave] Em segundos, o impacto abre uma cratera de uns cento e oitenta quilômetros. Uma coluna de rocha vaporizada dispara... para fora da atmosfera, rumo ao espaço.
+ast_06|[whispering] Você não sente nada. Ainda.
+ast_07|[tense] Aí a onda de choque chega pelo chão. Um terremoto maior que qualquer um já registrado.
+ast_08|[hushed] E então você olha para cima.
+ast_09|[awed, emotional] É lindo. A coisa mais linda que você vai ver na vida. Bilhões de bolinhas de vidro, lançadas ao espaço, caindo de volta no mundo inteiro ao mesmo tempo.
+ast_10|[ominous] E cada uma esquenta o ar ao cair.
+ast_11|[urgent] Pelos cálculos, por uma hora ou mais, o céu brilhou com dezenas de vezes o calor do sol. Como um forno ligado sobre o planeta inteiro.
+ast_12|[dramatic] As florestas pegam fogo. Tudo que não consegue ir para baixo da terra ou da água, queima.
+ast_13|[urgent] Você corre para a água. E então a simulação faz algo que nunca fez antes...
+ast_14|[quiet, serious] Ela te tira mais cedo. Porque o que vem a seguir é a escuridão.
+ast_15|[sadly] Fuligem e poeira bloqueiam o Sol por anos. As plantas param de crescer. Três quartos das espécies somem. Todos os dinossauros... menos um grupo.
+ast_16|[warm, playful] As aves. Tem um dinossauro lá fora da sua janela agora mesmo.
+ast_17|[intrigued] E nas tocas... algo pequeno e peludo também sobreviveu.
+pal_01|[calm] Cinquenta e nove milhões de anos atrás. Onde hoje é a Colômbia. Os dinossauros se foram, e a floresta voltou.
+pal_02|[amazed] É a floresta mais quente que dá para imaginar. De trinta a trinta e quatro graus, o ano todo. Mais quente que qualquer floresta de hoje.
+pal_03|[intrigued] Como sabemos? Pelo que tem neste rio.
+pal_04|[tense, awed] Titanoboa. Treze metros. Mais de uma tonelada. A maior cobra que já existiu.
+pal_05|[curious] Cobras têm sangue frio. Quanto mais quente o mundo, maiores elas podem ficar. Então esta cobra é um termômetro. O tamanho dela mostra o calor desta floresta.
+pal_06|[wry] Você viveria aqui meses. Tem fruta, água e sombra. Só nunca fique muito tempo na beira do rio.
+lucy_01|[quiet] Três vírgula dois milhões de anos atrás. Etiópia.
+lucy_02|[emotional, hushed] E pela primeira vez em toda a viagem... alguém olha de volta para você.
+lucy_03|[tender] Os cientistas chamaram de Lucy o esqueleto mais famoso da espécie dela. Na Etiópia, ela se chama Dinkinesh. Quer dizer «você é maravilhosa». Um metro de altura. Pesa como uma criança de sete anos. Anda em pé, como você.
+lucy_04|[warm] Ela não é humana. Não totalmente. Mas é uma de nós... uma parte bem antiga da nossa família. A espécie dela viveu aqui por um milhão de anos.
+lucy_05|[serious] Tudo de que você precisa está aqui. O perigo é o que também a assusta. Grandes felinos. Hienas gigantes. Crocodilos na beira do lago.
+lucy_06|[warm] Mas ela tem um truque que você pode copiar. Ela não anda sozinha. O grupo vigia o capim, junto.
+lucy_07|[hopeful] Fique com eles, e você pode durar um ano. Talvez mais.
+lucy_08|[intrigued] Um ano. E ainda sobra uma vaga vazia no topo do ranking.
+ice_01|[calm] Vinte mil anos atrás. O frio voltou. Geleiras cobrem boa parte do norte.
+ice_02|[warm] Mas desta vez é diferente. Porque desta vez você não está sozinho.
+ice_03|[proud] São humanos. Sua espécie. O mesmo cérebro que o seu. Fazem fogo quando precisam. Costuram roupas de pele. Caçam juntos e dividem o que pegam.
+ice_04|[warm] Sozinho aqui, você duraria alguns dias. Com eles... anos. Talvez a vida toda.
+ice_05|[sincere, emotional] Nunca foi seu corpo que te fez sobreviver. Foram as pessoas ao seu redor.
+ice_06|[warm, triumphant] O topo do ranking. Não é a era mais quente. Nem a mais fácil. Só a primeira em que você não estava sozinho.
+today_01|[warm] E hoje? Tudo verde. Ar respirável. Água na torneira. Comida em cada esquina. Nada de dentes-de-sabre.
+today_02|[thoughtful] Se você tem uns trinta e cinco anos, a simulação te dá cerca de um bilhão e trezentos milhões de segundos. Uns quarenta anos.
+today_03|[curious] Lembra daquele peixe do Devoniano? Se empurrando com as nadadeiras na parte rasa?
+today_04|[amazed, warm] Os ossos das nadadeiras, um osso, depois dois, depois um pulso, são o mesmo padrão do seu braço agora. Cada vez que você acena, usa um projeto que saiu de uma lagoa há trezentos e setenta e cinco milhões de anos.
+today_05|[sincere] A Terra levou quatro bilhões e meio de anos construindo um mundo onde você sobrevive. Você é o primeiro visitante que pôde ficar.
+today_06|[playful] E qual era você escolheu no começo? Acertou? Conta aqui embaixo.
+outro_01|[intrigued] Da próxima vez, vamos no sentido contrário. Cada era do futuro da Terra.
+outro_02|[mysterious] E já te adianto: uma delas é a última era com alguém nela.
+outro_03|[confident] Simulação concluída.
