@@ -425,7 +425,7 @@ for part in [EV]:
         if t_ < END: add(pth, t_, g + SFXG.get(pth, 0.0), ',lowpass=f=5000')
 SFXB = SUBB = None
 if os.path.exists('build/sfx_bus.wav') and '--no-sfx' not in args:   # sound-design bus (sd3.py): its own, lighter ducking
-    SFXB = n; add('build/sfx_bus.wav', 0.0, 1.0)
+    SFXB = n; add('build/sfx_bus.wav', 0.0, 3.0)
     if os.path.exists('build/sub_bus.wav'): SUBB = n; add('build/sub_bus.wav', 0.0, 3.0)
 mix_v = ''.join(f'[a{i}]' for i in range(NV)); OI = [i for i in range(NV, n) if i not in (SFXB, SUBB)]; mix_o = ''.join(f'[a{i}]' for i in OI)
 if SFXB is None:

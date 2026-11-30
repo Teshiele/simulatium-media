@@ -219,7 +219,7 @@ DESIGN = {
  'CB10': [(D('f_step_ferns'), -9, 0.0, 0.0, 'one')],
  'CB11': [(D('e_crackle_embers'), -9, 0.0, 'w', 'fit')],
  # Permian
- 'PE1': [(D('e_heat_wind'), -10, 0.0, 'w', 'fit')],
+ 'PE1': [(D('e_heat_wind'), -15, 0.0, 'w', 'fit')],
  'PE2': [(D('f_cloth'), -12, 0.3, 0.0, 'one'), (D('e_heat_wind'), -13, 0.0, 'w', 'fit')],
  'PE3': [(D('f_step_dry'), -9, 0.3, 't', 'fit'), (D('e_heat_wind'), -14, 0.0, 'w', 'fit')],
  'PE4': [(D('c_beast_steps'), -6, 0.2, 't', 'fit'), (D('c_beast_breath'), -11, 1.5, 't', 'one')],
@@ -232,7 +232,7 @@ DESIGN = {
  'GD1': [(D('e_lava_bubble'), -8, 0.0, 'w', 'fit'), (S('sp_eruption'), -10, 0.5, 'w', 'one')],
  'GD2': [(D('e_underwater'), -11, 0.0, 'w', 'fit')],
  'GD2b': [(D('e_underwater'), -12, 0.0, 'w', 'fit')],
- 'GD3': [(D('e_heat_wind'), -9, 0.0, 'w', 'fit')],
+ 'GD3': [(D('e_heat_wind'), -15, 0.0, 'w', 'fit')],
  'GD4': [(D('f_cloth'), -11, 0.2, 0.0, 'one'), (D('e_heat_wind'), -12, 0.0, 'w', 'fit')],
  'GD5': [(D('e_crystal_hum'), -16, 0.0, 0.0, 'fit')],
  'GD6': [(D('f_step_dry'), -9, 0.2, 't', 'fit'), (D('e_heat_wind'), -12, 0.0, 'w', 'fit')],
@@ -284,7 +284,7 @@ DESIGN = {
  'PA1': [(D('e_jungle_drip'), -10, 0.0, 'w', 'fit'), (D('e_river_flow'), -13, 0.0, 'w', 'fit')],
  'PA2': [(D('f_cloth'), -11, 0.3, 0.0, 'one')],
  'PA3': [(D('e_jungle_drip'), -11, 0.0, 'w', 'fit'), (D('e_river_flow'), -12, 0.0, 'w', 'fit')],
- 'PA4': [(S('sp_snake_water'), -7, 0.0, 't', 'fit')],
+ 'PA4': [(S('sp_snake_water'), -10, 0.0, 't', 'fit')],
  'PA5': [(D('c_coils'), -6, 0.3, 't', 'fit')],
  'PA6': [(D('c_snake_flick'), -5, 0.2, 't', 'one')],
  'PA6b': [(D('c_coils'), -7, 0.0, 't', 'fit')],
@@ -397,7 +397,7 @@ def build():
             i0 = int(t0 * SR); i1 = min(N, i0 + len(x)); bus[i0:i1] += x[:i1 - i0]
             log.append((sid, os.path.basename(f), round(t0, 2), gdb, pan))
     # ---------------- v3 (Tesh 30 Nov: Hollywood impact): layered hits, footfalls, synthesised sub-bass on its own bus
-    sub = np.zeros((N, 2), np.float32)
+    sub = np.zeros((N, 2), np.float32); HITS = []
     rng = np.random.default_rng(7)
 
     def lowband(n, lo=22, hi=95):
@@ -430,6 +430,7 @@ def build():
         if pan != 'w':
             m = x.mean(1); th = (float(pan) + 1) * np.pi / 4; x = np.stack([m * np.cos(th), m * np.sin(th)], 1) * 1.414
         put(bus, t0, x); log.append(('hit', os.path.basename(f), round(t0, 2), g, pan))
+        if g >= -7: HITS.append((t0 - 0.05, t0 + 1.4))
 
     def footfalls(p, gap=0.7, nmax=8):
         """footfall times: peaks of motion in the lower part of the frame (where the feet land)"""
@@ -457,7 +458,7 @@ def build():
     t = at('SN11', 0.3); layer(H('h_ice_break'), t, -3, 'w'); layer(H('h_water_surge'), t + 1.0, -7, 'w'); sdrop(t, 2.5, 0.8); rumble(t, 5, 0.7, att=0.15)
     t = at('DE7', 0.3); layer(H('h_whoosh_big'), t, -8, 't' if False else 0.0); rumble(t, 2.5, 0.45, att=0.6)
     t = at('DE8', 'm'); layer(H('h_jaw_crunch'), t - 0.04, -2, 0.0); layer(H('h_water_slam'), t, -6, 'w'); sdrop(t, 1.8, 1.0, 70, 32)
-    t = at('CB8', 0.45); layer(H('h_thunder_close'), t, -7, 'w'); sdrop(t + 0.05, 3, 1.0)   # under carb_06; rumble(t, 4.5, 0.65, att=0.1)
+    t = at('CB8', 0.45); layer(H('h_thunder_close'), t, -6, 'w'); sdrop(t + 0.05, 3, 1.0); rumble(t, 4.5, 0.65, att=0.1)
     t = at('CB9', 0.0); layer(H('h_firestorm'), t, -4, 'w'); layer(H('h_whoosh_big'), t, -7, 'w'); rumble(t, 3.5, 0.6, att=0.2)
     layer(H('h_firestorm'), P['CB10']['a'], -7, 'w')
     for tt in footfalls(P['PE4'], 0.8, 5): layer(H('h_stomp_far'), tt, -9, 0.0); sdrop(tt, 0.9, 0.45, 55, 34)
@@ -485,7 +486,7 @@ def build():
     sdrop(t, 6, 1.0, 70, 26); rumble(t + 0.2, 8, 0.85, att=0.4, trem=3, depth=0.3)
     t = at('AS8', 0.3); layer(H('h_eruption_big'), t, -8, 'w'); rumble(t, 7.5, 0.75, att=1.0)
     p = P['AS9']; rumble(p['a'], p['b'] - p['a'] + 0.5, 0.45, att=p['b'] - p['a'])     # the ground starts to hum
-    t = at('AS10', 0.0); layer(H('h_quake'), t, -1, 'w'); layer(H('h_shockwave'), t, -3, 'w'); layer(H('h_debris'), t + 1.6, -7, 'w')
+    t = at('AS10', 0.0); layer(H('h_quake'), t, -3, 'w'); layer(H('h_shockwave'), t, -3, 'w'); layer(H('h_debris'), t + 1.6, -7, 'w')
     layer(H('h_tree_crash'), t + 3.2, -7, -0.4); sdrop(t, 3.5, 1.0, 64, 26); rumble(t, 10, 1.0, att=0.15, trem=7, depth=0.55)
     for sid in ('AS11', 'AS12', 'AS13', 'AS14'):
         p = P[sid]; layer(H('h_meteor_hits'), p['a'], -6 if sid == 'AS12' else -9, 'w'); rumble(p['a'], p['b'] - p['a'] + 0.4, 0.45, att=0.5)
@@ -506,7 +507,7 @@ def build():
         if pk > 3.5: buf *= 3.5 / pk                  # float bus: headroom is handled in the mix
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', '-c:a', 'pcm_f32le', f'build/{name}.wav'],
                        input=buf.tobytes(), check=True)
-    print('layers', len(log)); json.dump(log, open('build/sfx_bus.json', 'w'))
+    print('layers', len(log), 'protected hits', len(HITS)); json.dump(log, open('build/sfx_bus.json', 'w')); json.dump(HITS, open('build/hits.json', 'w'))
 
 
 if __name__ == '__main__':

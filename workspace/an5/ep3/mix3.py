@@ -8,7 +8,7 @@ Output: the summed mix (float) for loudness normalisation; optional stems for ch
 import subprocess, numpy as np
 from scipy.signal import butter, sosfiltfilt, sosfilt
 from scipy.ndimage import maximum_filter1d, uniform_filter1d
-SR = 48000; MARGIN = 12.0; BASE = 4.0; MAXCUT = 26.0; HOP = 240            # 5 ms control rate
+SR = 48000; MARGIN = 6.0; BASE = 0.0; MAXCUT = 18.0; HOP = 240; HITCUT = None   # v5: Tesh 30 Nov 'lost the impact, Isla over-dominant'            # 5 ms control rate
 
 
 def rd(f, ch):
@@ -33,6 +33,10 @@ def mix(fx_path, vo_path, out_path, stems=False):
     need = np.where(act, np.clip(MARGIN - (pv - px), 0, MAXCUT) + BASE, 0.0)
     k = int(0.12 * SR / HOP)                                                    # look-ahead: start the dip just before the word
     need = maximum_filter1d(need, k * 2 + 1, origin=-k)
+    import json, os                                                             # big hits keep their punch: cut at most HITCUT dB
+    if HITCUT is not None and os.path.exists('build/hits.json'):
+        for t0, t1 in json.load(open('build/hits.json')):
+            a, b = int(t0 * SR / HOP), int(t1 * SR / HOP); need[a:b] = np.minimum(need[a:b], HITCUT)
     g = np.zeros_like(need); rel = np.exp(-HOP / (0.45 * SR)); att = np.exp(-HOP / (0.04 * SR))
     for i in range(len(need)):                                                  # fast attack, slow release (in dB)
         prev = g[i - 1] if i else 0.0
