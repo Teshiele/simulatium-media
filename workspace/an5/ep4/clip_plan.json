@@ -1,0 +1,660 @@
+{
+"CO1": {
+"model": "H",
+"dur": 6,
+"kf": 10382669,
+"line": "cold_01",
+"prompt": "Very slow push-in; vapour plumes drift up off the sea, heat shimmer ripples. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"CO2": {
+"model": "V",
+"dur": 6,
+"kf": 10383152,
+"line": "cold_01",
+"prompt": "His eyes snap open, he squints against the glare, blinking. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"CO3": {
+"model": "V",
+"dur": 6,
+"kf": 10383158,
+"line": "cold_02",
+"prompt": "He sits up and lifts his right hand to shade his eyes, squinting at the sky. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"CO4": {
+"model": "H",
+"dur": 6,
+"kf": 10383154,
+"line": "cold_02",
+"prompt": "Slow drift sideways; steam boils up off the water surface. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"CO5": {
+"model": "V",
+"dur": 6,
+"kf": 10383162,
+"line": "cold_03",
+"prompt": "He breathes in deeply, pauses, touches his chest with his right hand, frowning. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"CO6": {
+"model": "V",
+"dur": 6,
+"kf": 10384019,
+"line": "cold_04",
+"prompt": "He lifts his left wrist into frame and stares at it, breathing faster. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"CO10": {
+"model": "V",
+"dur": 6,
+"kf": 10383157,
+"line": "cold_06",
+"prompt": "He sways gently, his eyelids droop, the glare blooms brighter. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"WE2": {
+"model": "H",
+"dur": 6,
+"kf": 10383161,
+"line": "welcome_02",
+"prompt": "Slow aerial glide up the valley. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"WE3": {
+"model": "H",
+"dur": 6,
+"kf": 10383160,
+"line": "welcome_02",
+"prompt": "Slow aerial drift; the waterfall thunders. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"WE4": {
+"model": "H",
+"dur": 6,
+"kf": 10383271,
+"line": "welcome_sci",
+"prompt": "Slow push-in; ice crashes into the water. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"WE6": {
+"model": "V",
+"dur": 8,
+"kf": 10383191,
+"line": "welcome_04",
+"prompt": "He turns toward camera and raises an eyebrow, then glances at his watch. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"IC1": {
+"model": "H",
+"dur": 8,
+"kf": 10382648,
+"line": "ice_01",
+"prompt": "Slow push-in; snow squalls sweep across, an iceberg drifts. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"IC2": {
+"model": "V",
+"dur": 6,
+"kf": 10383166,
+"line": "ice_01",
+"prompt": "He looks around in wonder, wind ruffling his pyjamas, snowflakes drifting. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"IC3": {
+"model": "H",
+"dur": 7,
+"kf": 10384049,
+"line": "ice_02",
+"prompt": "Slow tilt up into the stars; the aurora ripples. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"IC4": {
+"model": "H",
+"dur": 6,
+"kf": 10383188,
+"line": "ice_03",
+"prompt": "A slab of ice breaks off and crashes into the water, spray rising. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"IC5": {
+"model": "H",
+"dur": 7,
+"kf": 10383196,
+"line": "ice_03",
+"prompt": "Slow orbit; the white ice cover edges outward. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"IC6": {
+"model": "V",
+"dur": 6,
+"kf": 10383267,
+"line": "ice_04",
+"prompt": "He shivers hard, breath fogs, snow settles on his head. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"IC8": {
+"model": "V",
+"dur": 6,
+"kf": 10383290,
+"line": "ice_05",
+"prompt": "He raises his left wrist and wipes frost from the watch with his right hand. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"AF1": {
+"model": "H",
+"dur": 7,
+"kf": 10382860,
+"line": "afar_01",
+"prompt": "Slow push-in; the waterfall thunders, mist rises, heat haze. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"AF2": {
+"model": "V",
+"dur": 6,
+"kf": 10383190,
+"line": "afar_02",
+"prompt": "He shades his eyes and turns to take in the rift, sweating. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"AF3": {
+"model": "H",
+"dur": 7,
+"kf": 10384022,
+"line": "afar_02",
+"prompt": "Slow aerial tracking shot along the crack; steam vents puff. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"AF4": {
+"model": "H",
+"dur": 7,
+"kf": 10383289,
+"line": "afar_03",
+"prompt": "The water thunders down, spray rolls up, a rainbow in the mist. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"AF5": {
+"model": "H",
+"dur": 6,
+"kf": 10383303,
+"line": "afar_03",
+"prompt": "Slow orbit over East Africa. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"AF6": {
+"model": "H",
+"dur": 6,
+"kf": 10383192,
+"line": "afar_04",
+"prompt": "Slow push-in; the lava lake bubbles, smoke drifts. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"AF7": {
+"model": "V",
+"dur": 6,
+"kf": 10383187,
+"line": "afar_04",
+"prompt": "He wipes sweat from his brow, panting in the heat. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"AF8": {
+"model": "V",
+"dur": 6,
+"kf": 10384024,
+"line": "afar_05",
+"prompt": "He scoops water in his right hand, looks at it, and lets it run out through his fingers, disappointed. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"ME1": {
+"model": "H",
+"dur": 7,
+"kf": 10382654,
+"line": "med_01",
+"prompt": "Slow aerial glide up the valley toward the peaks. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"ME2": {
+"model": "H",
+"dur": 6,
+"kf": 10383226,
+"line": "med_02",
+"prompt": "Slow orbit across the new mountain belt. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"ME3": {
+"model": "H",
+"dur": 6,
+"kf": 10383189,
+"line": "med_02",
+"prompt": "The avalanche cascades down the slope, snow billowing. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"ME4": {
+"model": "H",
+"dur": 5,
+"kf": 10383283,
+"line": "med_03",
+"prompt": "Slow orbit. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"ME5": {
+"model": "V",
+"dur": 6,
+"kf": 10383299,
+"line": "med_04",
+"prompt": "He breathes in the mountain air and smiles, looking around. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"ME6": {
+"model": "V",
+"dur": 6,
+"kf": 10383296,
+"line": "med_05",
+"prompt": "He lunges and grabs at a fish with both hands, water splashing, then laughs. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"ME7": {
+"model": "V",
+"dur": 6,
+"kf": 10383297,
+"line": "med_05",
+"prompt": "He shifts in his sleep; stars wheel slowly over the peaks. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"ME8": {
+"model": "H",
+"dur": 6,
+"kf": 10383295,
+"line": "med_06",
+"prompt": "Time-lapse clouds stream over the peaks, light shifts gold. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"SU1": {
+"model": "V",
+"dur": 6,
+"kf": 10383268,
+"line": "sub_01",
+"prompt": "He turns toward camera, smiles, then glances up at the sky as it brightens. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"PA1": {
+"model": "H",
+"dur": 8,
+"kf": 10382651,
+"line": "pan_01",
+"prompt": "Slow push-in; heat shimmer warps the horizon, lightning in the storm wall. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"PA2": {
+"model": "H",
+"dur": 8,
+"kf": 10384020,
+"line": "pan_02",
+"prompt": "Slow orbit over the supercontinent. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"PA3": {
+"model": "V",
+"dur": 6,
+"kf": 10384026,
+"line": "pan_03",
+"prompt": "He looks up at the Moon, then around at the vast plain, squinting. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"PA4": {
+"model": "H",
+"dur": 6,
+"kf": 10383240,
+"line": "pan_03",
+"prompt": "Fast time-lapse; shadows sweep and shrink. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"PA5": {
+"model": "H",
+"dur": 6,
+"kf": 10383241,
+"line": "pan_04",
+"prompt": "Lava bubbles and spurts, smoke billows upward. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"PA6": {
+"model": "H",
+"dur": 8,
+"kf": 10383421,
+"line": "pan_04",
+"prompt": "The storm wall churns, lightning flashes, dust lifts. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"PA7": {
+"model": "H",
+"dur": 5,
+"kf": 10383396,
+"line": "pan_05",
+"prompt": "The horizon wobbles and bends in the heat. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"PA8": {
+"model": "V",
+"dur": 6,
+"kf": 10383423,
+"line": "pan_06",
+"prompt": "Sweat runs down his face, he pants, blinking slowly. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"PA9": {
+"model": "V",
+"dur": 6,
+"kf": 10383252,
+"line": "pan_07",
+"prompt": "He walks slowly, then stops and sways in the heat haze. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"PA10": {
+"model": "H",
+"dur": 7,
+"kf": 10383242,
+"line": "pan_08",
+"prompt": "Slow aerial drift along the coast; waves crash, rain sweeps in. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"PA11": {
+"model": "H",
+"dur": 6,
+"kf": 10383270,
+"line": "pan_09",
+"prompt": "Waves crash and recede; rain drifts. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EC1": {
+"model": "H",
+"dur": 7,
+"kf": 10382653,
+"line": "ecl_01",
+"prompt": "Slow push-in; dust drifts, leaves stir. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EC2": {
+"model": "V",
+"dur": 6,
+"kf": 10383291,
+"line": "ecl_02",
+"prompt": "The light dims; he looks around, puzzled, then glances up, shading his eyes with his right hand. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"EC3": {
+"model": "H",
+"dur": 7,
+"kf": 10384037,
+"line": "ecl_02",
+"prompt": "The Moon slides into place leaving a glowing ring. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EC4": {
+"model": "H",
+"dur": 7,
+"kf": 10383340,
+"line": "ecl_03",
+"prompt": "Slow pull-back as the Moon drifts away from Earth. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EC5": {
+"model": "H",
+"dur": 6,
+"kf": 10383293,
+"line": "ecl_04",
+"prompt": "The dappled rings of light shimmer as leaves move. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EC6": {
+"model": "V",
+"dur": 6,
+"kf": 10383294,
+"line": "ecl_04",
+"prompt": "He looks up in awe under his shading hand, the bronze light flickering. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"EC7": {
+"model": "H",
+"dur": 6,
+"kf": 10383309,
+"line": "ecl_05",
+"prompt": "Dry leaves detach and fall, dust blows. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EC8": {
+"model": "H",
+"dur": 6,
+"kf": 10383308,
+"line": "ecl_06",
+"prompt": "Slow drift; dust devils swirl between the trees. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EC9": {
+"model": "V",
+"dur": 6,
+"kf": 10383337,
+"line": "ecl_07",
+"prompt": "He digs with his hands, lifts dust, lets it fall, and sighs. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"EC10": {
+"model": "H",
+"dur": 5,
+"kf": 10383341,
+"line": "ecl_07",
+"prompt": "The ring breaks into a blinding flare, light floods back. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"OX1": {
+"model": "H",
+"dur": 7,
+"kf": 10383316,
+"line": "oxy_01",
+"prompt": "Slow push-in; steam rises from the sea. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"OX2": {
+"model": "H",
+"dur": 6,
+"kf": 10383310,
+"line": "oxy_02",
+"prompt": "The green streaks thin out and drift apart. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"OX3": {
+"model": "H",
+"dur": 7,
+"kf": 10383314,
+"line": "oxy_02",
+"prompt": "Fast time-lapse; leaves brown and fall, branches go bare. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"OX4": {
+"model": "H",
+"dur": 8,
+"kf": 10383318,
+"line": "oxy_03",
+"prompt": "Slow orbit; the green fades to brown. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"OX5": {
+"model": "H",
+"dur": 7,
+"kf": 10384036,
+"line": "oxy_04",
+"prompt": "Very slow push-in through the dead trunks; dust drifts. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"OX6": {
+"model": "V",
+"dur": 6,
+"kf": 10383362,
+"line": "oxy_05",
+"prompt": "He gasps, sways, and sinks slowly to his knees, eyes drooping. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"OX7": {
+"model": "V",
+"dur": 6,
+"kf": 10384081,
+"line": "oxy_05",
+"prompt": "The watch display flickers; his hand trembles. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"OX8": {
+"model": "H",
+"dur": 5,
+"kf": 10383298,
+"line": "oxy_06",
+"prompt": "Steam columns surge upward. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"SE1": {
+"model": "H",
+"dur": 7,
+"kf": 10382671,
+"line": "sea_01",
+"prompt": "Slow push-in; steam columns rise, lightning flickers. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"SE2": {
+"model": "V",
+"dur": 6,
+"kf": 10383312,
+"line": "sea_01",
+"prompt": "A blast of hot steam whips past; he turns his face away, shielding it. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"SE3": {
+"model": "H",
+"dur": 7,
+"kf": 10383343,
+"line": "sea_02",
+"prompt": "The columns surge upward, lightning cracks. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"SE4": {
+"model": "H",
+"dur": 7,
+"kf": 10383374,
+"line": "sea_02",
+"prompt": "Slow orbit; the clouds swirl. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"SE5": {
+"model": "H",
+"dur": 6,
+"kf": 10383380,
+"line": "sea_03",
+"prompt": "Time-lapse: the water shrinks and steams off, cracks spread. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"SE6": {
+"model": "V",
+"dur": 6,
+"kf": 10383383,
+"line": "sea_04",
+"prompt": "He recoils as the vapour rolls in, squeezing his eyes shut. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"LA1": {
+"model": "H",
+"dur": 7,
+"kf": 10383345,
+"line": "last_01",
+"prompt": "Slow orbit toward the pole. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"LA2": {
+"model": "H",
+"dur": 6,
+"kf": 10382673,
+"line": "last_01",
+"prompt": "Slow push-in into the cave; steam swirls in the light shaft. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"LA3": {
+"model": "V",
+"dur": 6,
+"kf": 10383401,
+"line": "last_02",
+"prompt": "He looks around the dark cave, then down at the floor, curious. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"LA4": {
+"model": "H",
+"dur": 7,
+"kf": 10383382,
+"line": "last_03",
+"prompt": "Slow push-in toward the glinting pool. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"LA5": {
+"model": "H",
+"dur": 7,
+"kf": 10382835,
+"line": "last_04",
+"prompt": "Slow macro drift; tiny bubbles rise, the film glistens. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"LA7": {
+"model": "H",
+"dur": 6,
+"kf": 10383349,
+"line": "last_05",
+"prompt": "The cells pulse and divide slowly. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"LA8": {
+"model": "H",
+"dur": 5,
+"kf": 10384083,
+"line": "last_06",
+"prompt": "The double helix rotates slowly. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"LA9": {
+"model": "H",
+"dur": 4,
+"kf": 10383371,
+"line": "last_06",
+"prompt": "Leaves rustle in a gentle breeze. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"LA10": {
+"model": "H",
+"dur": 4,
+"kf": 10384023,
+"line": "last_06",
+"prompt": "The whale rises out of the water and crashes back. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"LA11": {
+"model": "V",
+"dur": 8,
+"kf": 10383353,
+"line": "last_07",
+"prompt": "He leans gently toward the pool, his face softening with emotion. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"LA12": {
+"model": "V",
+"dur": 6,
+"kf": 10383350,
+"line": "last_07",
+"prompt": "He blinks slowly, a tender, emotional expression. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"LA13": {
+"model": "H",
+"dur": 5,
+"kf": 10383381,
+"line": "last_08",
+"prompt": "The glints fade one by one into darkness. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EN1": {
+"model": "H",
+"dur": 6,
+"kf": 10383388,
+"line": "end_01",
+"prompt": "Slow orbit around the dead planet. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EN2": {
+"model": "H",
+"dur": 7,
+"kf": 10382655,
+"line": "end_02",
+"prompt": "Slow push past the Earth toward Andromeda. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EN3": {
+"model": "H",
+"dur": 7,
+"kf": 10383408,
+"line": "end_02",
+"prompt": "Slow drift as the galaxies approach. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EN4": {
+"model": "H",
+"dur": 6,
+"kf": 10383402,
+"line": "end_02",
+"prompt": "The galaxies glide past each other. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EN5": {
+"model": "H",
+"dur": 8,
+"kf": 10383033,
+"line": "end_03",
+"prompt": "Slow push-in; the red surface churns and bulges outward. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EN6": {
+"model": "H",
+"dur": 7,
+"kf": 10383425,
+"line": "end_03",
+"prompt": "The red Sun slowly swells on the horizon, the ground glows. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"EN7": {
+"model": "H",
+"dur": 6,
+"kf": 10383430,
+"line": "end_04",
+"prompt": "The planet sinks into the red glow and disappears. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"TO1": {
+"model": "V",
+"dur": 8,
+"kf": 10383532,
+"line": "today_01",
+"prompt": "He blinks, looks around the room, then turns to look out of the window. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"TO2": {
+"model": "H",
+"dur": 6,
+"kf": 10384027,
+"line": "today_01",
+"prompt": "Leaves sway, birds fly past. Smooth cinematic camera, natural motion, photoreal. No text."
+},
+"TO4": {
+"model": "V",
+"dur": 6,
+"kf": 10383391,
+"line": "today_05",
+"prompt": "He leans back and smiles. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"TO5": {
+"model": "V",
+"dur": 6,
+"kf": 10383417,
+"line": "today_06",
+"prompt": "He turns to camera and raises an eyebrow. Keep the character exactly as in the start frame: same design, watch stays on his LEFT wrist. He never extends a single finger and never points; the soles of his feet never face the camera. Smooth cinematic camera, natural physics. No text."
+},
+"OU1": {
+"model": "H",
+"dur": 6,
+"kf": 10383395,
+"line": "outro_01",
+"prompt": "Slow push-in; the storms whirl along the day-night line. Smooth cinematic camera, natural motion, photoreal. No text."
+}
+}

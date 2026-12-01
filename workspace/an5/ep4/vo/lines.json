@@ -1,0 +1,602 @@
+[
+{
+"key": "cold_01",
+"text": "[hushed, awed] One billion years from now... you open your eyes on Earth.",
+"take": "A",
+"dur": 4.39,
+"ta": 0.02,
+"tb": 4.41
+},
+{
+"key": "cold_02",
+"text": "[uneasy] The Sun is bigger. Brighter. The sky has gone a strange white-gold, and the sea on the horizon is steaming.",
+"take": "A",
+"dur": 9.07,
+"ta": 5.03,
+"tb": 14.1
+},
+{
+"key": "cold_03",
+"text": "[intrigued] You take a breath... and something feels very familiar.",
+"take": "A",
+"dur": 3.94,
+"ta": 14.96,
+"tb": 18.9
+},
+{
+"key": "cold_04",
+"text": "[knowing] If you watched our last episode, you've breathed this air before. Three billion years in the past.",
+"take": "A",
+"dur": 6.79,
+"ta": 19.73,
+"tb": 26.52
+},
+{
+"key": "cold_05",
+"text": "[excited] Tonight, we're going forward. Into every era of Earth's future... right up to its last day. And we'll find out how long you'd last in each one.",
+"take": "A",
+"dur": 10.39,
+"ta": 27.17,
+"tb": 37.56
+},
+{
+"key": "cold_06",
+"text": "[ominous] One of them is the last era with anyone in it.",
+"take": "A",
+"dur": 3.49,
+"ta": 38.38,
+"tb": 41.87
+},
+{
+"key": "welcome_01",
+"text": "[warm, confident] Welcome to Simulatium. Every simulation runs on real science. Tonight's change: you can travel to any moment in Earth's future... but you arrive with nothing. No suit. No tools. Just you.",
+"take": "A",
+"dur": 14.57,
+"ta": 42.73,
+"tb": 57.3
+},
+{
+"key": "welcome_02",
+"text": "[sincere] And one rule. The simulation doesn't guess what people will build, or where they'll be. It only runs what physics and geology can forecast. So wherever you land... you're on your own.",
+"take": "A",
+"dur": 12.55,
+"ta": 57.98,
+"tb": 70.53
+},
+{
+"key": "welcome_sci",
+"text": "[sincere] Every number comes from published research. Whenever we use one, you'll see where it came from, down in the corner.",
+"take": "A",
+"dur": 6.57,
+"ta": 71.37,
+"tb": 77.94
+},
+{
+"key": "welcome_03",
+"text": "[intrigued] Those little icons are life on Earth. Watch them. When the last one goes out, the simulation ends.",
+"take": "A",
+"dur": 7.66,
+"ta": 78.56,
+"tb": 86.22
+},
+{
+"key": "welcome_04",
+"text": "[playful] Today already has the top spot. So here's your guess: which future era is the worst place on the whole list? Lock it in the comments now.",
+"take": "A",
+"dur": 9.13,
+"ta": 87.05,
+"tb": 96.18
+},
+{
+"key": "ice_01",
+"text": "[calm] One hundred thousand years from now. You'd almost recognise this place. Same continents. Same Moon.",
+"take": "A",
+"dur": 7.99,
+"ta": 96.94,
+"tb": 104.93
+},
+{
+"key": "ice_02",
+"text": "[wonder] But look at the stars tonight... the Plough has bent out of shape. The stars have drifted.",
+"take": "A",
+"dur": 5.74,
+"ta": 105.66,
+"tb": 111.4
+},
+{
+"key": "ice_03",
+"text": "[curious] And it's getting cold. Earth swings in and out of ice ages, on a clock set by its orbit. Scientists think we only just missed the start of a new one, before the Industrial Revolution.",
+"take": "A",
+"dur": 12.99,
+"ta": 112.16,
+"tb": 125.15
+},
+{
+"key": "ice_04",
+"text": "[intrigued] On its own, Earth might have tipped back into an ice age about fifty thousand years from now. But the carbon dioxide we've already added pushes that back. To about here.",
+"take": "A",
+"dur": 10.83,
+"ta": 125.98,
+"tb": 136.81
+},
+{
+"key": "ice_05",
+"text": "[serious] Our last two episodes taught us one thing about ice ages. With a tribe, you can last years. Alone... a few days.",
+"take": "A",
+"dur": 9.6,
+"ta": 137.68,
+"tb": 147.28
+},
+{
+"key": "afar_01",
+"text": "[calm] Ten million years from now. East Africa.",
+"take": "B",
+"dur": 3.58,
+"ta": 0,
+"tb": 3.58
+},
+{
+"key": "afar_02",
+"text": "[excited] You're standing on the edge of a crack that's tearing the continent in two. It's already started: in 2005, a split about sixty kilometres long opened up in the Ethiopian desert in a matter of days.",
+"take": "B",
+"dur": 13.27,
+"ta": 3.93,
+"tb": 17.2
+},
+{
+"key": "afar_03",
+"text": "[awed] Now the sea has broken in. You're watching a new ocean being born. The Horn of Africa is drifting away, on its way to becoming an island.",
+"take": "B",
+"dur": 9.64,
+"ta": 17.98,
+"tb": 27.62
+},
+{
+"key": "afar_04",
+"text": "[wry] It's spectacular. It's also one of the hottest places on Earth. And there's water everywhere... except none of it is fresh.",
+"take": "B",
+"dur": 8.99,
+"ta": 28.35,
+"tb": 37.34
+},
+{
+"key": "afar_05",
+"text": "[dry] Standing on the shore of a brand-new ocean, you die of thirst. In heat like this, about two days.",
+"take": "B",
+"dur": 7.19,
+"ta": 38.26,
+"tb": 45.45
+},
+{
+"key": "med_01",
+"text": "[warm] Fifty million years from now. Southern Europe. Or what used to be.",
+"take": "B",
+"dur": 4.8,
+"ta": 46.23,
+"tb": 51.03
+},
+{
+"key": "med_02",
+"text": "[amazed] Africa has kept pushing north, a few centimetres a year. And the Mediterranean Sea is gone. Squeezed shut. In its place: a mountain range the size of the Himalayas.",
+"take": "B",
+"dur": 12.45,
+"ta": 51.33,
+"tb": 63.78
+},
+{
+"key": "med_03",
+"text": "[curious] Same thing on the other side of the world: Australia has run into Asia.",
+"take": "B",
+"dur": 4.56,
+"ta": 64.48,
+"tb": 69.04
+},
+{
+"key": "med_04",
+"text": "[warm, relieved] And down here in the valleys? This is the kindest world on our list so far. Rivers. Plants. Mild summers.",
+"take": "B",
+"dur": 8.57,
+"ta": 69.88,
+"tb": 78.45
+},
+{
+"key": "med_05",
+"text": "[hopeful] No one to help. No tools. But with fresh water and food you can find, months.",
+"take": "B",
+"dur": 6.63,
+"ta": 79.02,
+"tb": 85.65
+},
+{
+"key": "med_06",
+"text": "[wistful] Enjoy it. It's the last time Earth will be this gentle.",
+"take": "B",
+"dur": 4.15,
+"ta": 86.42,
+"tb": 90.57
+},
+{
+"key": "sub_01",
+"text": "[warm, playful] And if you're enjoying the trip, subscribe. Because the next stop is where it gets hot.",
+"take": "B",
+"dur": 4.78,
+"ta": 91.08,
+"tb": 95.86
+},
+{
+"key": "pan_01",
+"text": "[grave] Two hundred and fifty million years from now. Every continent on Earth has crashed back together.",
+"take": "B",
+"dur": 6.07,
+"ta": 96.72,
+"tb": 102.79
+},
+{
+"key": "pan_02",
+"text": "[intrigued] Scientists call it Pangaea Ultima. One giant landmass sitting across the equator.",
+"take": "B",
+"dur": 6.54,
+"ta": 103.3,
+"tb": 109.84
+},
+{
+"key": "pan_03",
+"text": "[curious] The Moon has drifted further away too. It slows Earth's spin. A day here lasts about twenty-five hours.",
+"take": "B",
+"dur": 7.97,
+"ta": 110.47,
+"tb": 118.44
+},
+{
+"key": "pan_04",
+"text": "[serious] Climate scientists at Bristol ran the first supercomputer models of this world. The Sun is stronger. Volcanoes are pumping out carbon dioxide. And the middle of a continent this size is a long way from any sea breeze.",
+"take": "B",
+"dur": 14.67,
+"ta": 119.11,
+"tb": 133.78
+},
+{
+"key": "pan_05",
+"text": "[tense] Most of the land is hotter than forty degrees. And it keeps climbing.",
+"take": "B",
+"dur": 4.48,
+"ta": 134.59,
+"tb": 139.07
+},
+{
+"key": "pan_06",
+"text": "[serious] Your body cools itself by sweating. But when the air is hot enough and wet enough, sweat can't evaporate. And then nothing can cool you. Not shade. Not water.",
+"take": "B",
+"dur": 11.2,
+"ta": 139.79,
+"tb": 150.99
+},
+{
+"key": "pan_07",
+"text": "[quiet, ominous] Out here, you have hours.",
+"take": "B",
+"dur": 2.47,
+"ta": 151.75,
+"tb": 154.22
+},
+{
+"key": "pan_08",
+"text": "[sober] The study found only eight to twenty-five per cent of this supercontinent stays liveable for mammals. Mostly the cool edges, by the sea.",
+"take": "B",
+"dur": 8.67,
+"ta": 155.09,
+"tb": 163.76
+},
+{
+"key": "pan_09",
+"text": "[determined] After fifty-five million years in charge, mammals are pushed to the margins. But life isn't finished. Not yet.",
+"take": "B",
+"dur": 7.78,
+"ta": 164.54,
+"tb": 172.32
+},
+{
+"key": "ecl_01",
+"text": "[calm] Six hundred million years from now. The Sun is about six per cent brighter than the one you know.",
+"take": "C",
+"dur": 6.33,
+"ta": 0,
+"tb": 6.33
+},
+{
+"key": "ecl_02",
+"text": "[hushed] And something is happening to the sky.",
+"take": "C",
+"dur": 2.36,
+"ta": 6.55,
+"tb": 8.91
+},
+{
+"key": "ecl_03",
+"text": "[curious] Every year, the Moon drifts away from Earth by about three point eight centimetres. About as fast as your fingernails grow.",
+"take": "C",
+"dur": 7.77,
+"ta": 9.78,
+"tb": 17.55
+},
+{
+"key": "ecl_04",
+"text": "[awed] By now, it's moved far enough that it can't always cover the Sun. Total eclipses are getting rare. Instead... this. A ring of fire.",
+"take": "C",
+"dur": 11.98,
+"ta": 18.32,
+"tb": 30.3
+},
+{
+"key": "ecl_05",
+"text": "[uneasy] And these trees are in trouble. As the Sun heats up, rain and rock slowly pull carbon dioxide out of the air. And plants need it to grow.",
+"take": "C",
+"dur": 10.17,
+"ta": 31.12,
+"tb": 41.29
+},
+{
+"key": "ecl_06",
+"text": "[thoughtful] Older studies said forests would start failing about now. A newer one gives them up to another billion years. Either way, this forest is thin.",
+"take": "C",
+"dur": 10.22,
+"ta": 42.19,
+"tb": 52.41
+},
+{
+"key": "ecl_07",
+"text": "[wry] You can breathe. You can find a little water. But there's almost nothing to eat. Weeks.",
+"take": "C",
+"dur": 7.22,
+"ta": 53.32,
+"tb": 60.54
+},
+{
+"key": "oxy_01",
+"text": "[knowing] One billion years from now. We've been here before. This is where we started tonight.",
+"take": "C",
+"dur": 7.05,
+"ta": 61.02,
+"tb": 68.07
+},
+{
+"key": "oxy_02",
+"text": "[serious] Here's what happened. The plants and the green algae in the sea have been starving for carbon dioxide for hundreds of millions of years. And they're the ones making the oxygen.",
+"take": "C",
+"dur": 11.84,
+"ta": 68.69,
+"tb": 80.53
+},
+{
+"key": "oxy_03",
+"text": "[grave] A study in Nature Geoscience ran Earth's future hundreds of thousands of times. On average, the oxygen-rich air lasts about another billion years. Then it crashes. Fast. Back to how it was three billion years ago.",
+"take": "C",
+"dur": 17.48,
+"ta": 81.19,
+"tb": 98.67
+},
+{
+"key": "oxy_04",
+"text": "[sadly] That's the end of forests. The end of animals. Everything bigger than a microbe.",
+"take": "C",
+"dur": 6.2,
+"ta": 99.73,
+"tb": 105.93
+},
+{
+"key": "oxy_05",
+"text": "[quiet] And for you? The same as the Archean in our last episode. You pass out in seconds. About two minutes later, your heart stops.",
+"take": "C",
+"dur": 10.48,
+"ta": 106.98,
+"tb": 117.46
+},
+{
+"key": "oxy_06",
+"text": "[ominous] And the oceans are next.",
+"take": "C",
+"dur": 1.72,
+"ta": 118.46,
+"tb": 120.18
+},
+{
+"key": "sea_01",
+"text": "[grave] Sometime between one and two billion years from now, the Sun is hot enough to start lifting the oceans into the sky.",
+"take": "C",
+"dur": 7.21,
+"ta": 120.81,
+"tb": 128.02
+},
+{
+"key": "sea_02",
+"text": "[intense] Water vapour traps heat. More heat, more vapour. More vapour, more heat. And high in the atmosphere, sunlight splits the water apart and it leaks into space.",
+"take": "C",
+"dur": 13.22,
+"ta": 128.75,
+"tb": 141.97
+},
+{
+"key": "sea_03",
+"text": "[sadly] Earth has had oceans for over four billion years. Now it's losing them.",
+"take": "C",
+"dur": 5.21,
+"ta": 143.02,
+"tb": 148.23
+},
+{
+"key": "sea_04",
+"text": "[dry] You don't have to worry about drowning. You don't even have time to get thirsty.",
+"take": "C",
+"dur": 4.41,
+"ta": 149.35,
+"tb": 153.76
+},
+{
+"key": "last_01",
+"text": "[bleak] Two point eight billion years from now. The oceans are long gone. The surface is a scorching desert.",
+"take": "D",
+"dur": 7.65,
+"ta": 0,
+"tb": 7.65
+},
+{
+"key": "last_02",
+"text": "[hushed] But down here, near the pole, deep underground... there's still a little water.",
+"take": "D",
+"dur": 6.93,
+"ta": 8.18,
+"tb": 15.11
+},
+{
+"key": "last_03",
+"text": "[hushed, tender] And in it... someone.",
+"take": "D",
+"dur": 2.36,
+"ta": 15.95,
+"tb": 18.31
+},
+{
+"key": "last_04",
+"text": "[tender] Microbes. The last life on Earth.",
+"take": "D",
+"dur": 3.58,
+"ta": 18.91,
+"tb": 22.49
+},
+{
+"key": "last_05",
+"text": "[emotional] Remember the very first life you saw in our last episode? Mats of microbes in an orange-sky sea, three billion years ago. Life on Earth began this way. And it's going to end this way.",
+"take": "D",
+"dur": 13.64,
+"ta": 23.2,
+"tb": 36.84
+},
+{
+"key": "last_06",
+"text": "[sincere, intimate] And this is the part I can't stop thinking about. Every living thing on Earth today stores its instructions in DNA, using the same code. Bacteria. Oak trees. Whales. You.",
+"take": "D",
+"dur": 14.33,
+"ta": 37.38,
+"tb": 51.71
+},
+{
+"key": "last_07",
+"text": "[emotional, tender] These cells are almost certainly descended from life alive today. So they're reading that same code. Billions of years from now, the last living thing on Earth... is family.",
+"take": "D",
+"dur": 12.86,
+"ta": 52.19,
+"tb": 65.05
+},
+{
+"key": "last_08",
+"text": "[softly] You can't stay. In this heat, seconds.",
+"take": "D",
+"dur": 3.61,
+"ta": 65.87,
+"tb": 69.48
+},
+{
+"key": "last_09",
+"text": "[quiet] That's the last era with anyone in it.",
+"take": "D",
+"dur": 2.66,
+"ta": 69.68,
+"tb": 72.34
+},
+{
+"key": "end_01",
+"text": "[quiet] With no one left, the simulation keeps running. Just for the planet.",
+"take": "D",
+"dur": 5.18,
+"ta": 72.88,
+"tb": 78.06
+},
+{
+"key": "end_02",
+"text": "[intrigued] You might have heard that our galaxy is going to crash into the Andromeda galaxy. In 2025, astronomers ran thousands of simulations with the latest data. In about half, the galaxies merge within ten billion years. In the other half... they miss. It's a coin flip.",
+"take": "D",
+"dur": 19.37,
+"ta": 78.7,
+"tb": 98.07
+},
+{
+"key": "end_03",
+"text": "[serious] But the Sun isn't a coin flip. In about five billion years, it starts to swell. And by seven and a half billion, it's a red giant. Its surface reaches out past where Earth's orbit is today. Thousands of times brighter than now.",
+"take": "D",
+"dur": 16.31,
+"ta": 98.56,
+"tb": 114.87
+},
+{
+"key": "end_04",
+"text": "[softly] And Earth is pulled in.",
+"take": "D",
+"dur": 2.27,
+"ta": 115.08,
+"tb": 117.35
+},
+{
+"key": "today_01",
+"text": "[warm] And back to today. Every icon is green. Every kind of life is still here.",
+"take": "E",
+"dur": 6.01,
+"ta": 0,
+"tb": 6.01
+},
+{
+"key": "today_02",
+"text": "[thoughtful] Let's put Earth's whole story into a single day. From the moment it formed, to the moment the Sun swallows it.",
+"take": "E",
+"dur": 7.51,
+"ta": 6.98,
+"tb": 14.49
+},
+{
+"key": "today_03",
+"text": "[curious] Animals show up at about five to eight in the morning. The oxygen runs out at about eleven.",
+"take": "E",
+"dur": 5.88,
+"ta": 15.32,
+"tb": 21.2
+},
+{
+"key": "today_04",
+"text": "[amazed, warm] Complex life gets about three hours of Earth's day. And right now... it's one minute to nine.",
+"take": "E",
+"dur": 6.69,
+"ta": 22.14,
+"tb": 28.83
+},
+{
+"key": "today_05",
+"text": "[sincere, uplifting] You're not living near the end of the story. You're in the middle of the best part.",
+"take": "E",
+"dur": 4.68,
+"ta": 29.72,
+"tb": 34.4
+},
+{
+"key": "today_06",
+"text": "[playful] So, which era did you guess would be the worst? And if you could visit just one future era, for one day... which would it be? Tell us below.",
+"take": "E",
+"dur": 10.78,
+"ta": 35.28,
+"tb": 46.06
+},
+{
+"key": "outro_01",
+"text": "[intrigued] Next time... what if Earth stopped spinning?",
+"take": "E",
+"dur": 3.14,
+"ta": 46.96,
+"tb": 50.1
+},
+{
+"key": "outro_02",
+"text": "[confident] Simulation complete.",
+"take": "E",
+"dur": 1.58,
+"ta": 50.98,
+"tb": 52.56
+}
+]
