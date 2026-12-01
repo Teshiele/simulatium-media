@@ -187,3 +187,6 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 1. The last line ends on the bridging word that runs into the first line ("…and it all starts with" → "That flash?").
 2. No pause at the seam: trim the narration to the end of the last word (no breath), start the first line at 0.0 s, and end the Short right after the last word.
 3. Close the picture loop with a Veo end frame equal to the first keyframe.
+
+## Era/location labels (Tesh, 1 Dec, after Ep 3)
+Viewers need to know which era/place they're in. Frames stay language-neutral, so label with: (1) a big numeric date card at each section start (e.g. −700 000 000, plus the sim chip), and (2) the era name as a localized caption cue at each section start in every SRT (e.g. "[SNOWBALL EARTH]"), with chapters matching. Plan this at script stage.
