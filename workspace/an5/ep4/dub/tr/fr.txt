@@ -1,0 +1,75 @@
+cold_01|[hushed, awed] Dans un milliard d'années... tu ouvres les yeux sur Terre.
+cold_02|[uneasy] Le Soleil est plus gros. Plus brillant. Le ciel est d'un étrange blanc doré, et la mer fume à l'horizon.
+cold_03|[intrigued] Tu respires... et ça te semble familier.
+cold_04|[knowing] Si tu as vu notre dernier épisode, tu connais cet air. Trois milliards d'années dans le passé.
+cold_05|[excited] Ce soir, on avance. Dans chaque ère du futur de la Terre... jusqu'à son dernier jour. Et on verra combien de temps tu tiens dans chacune.
+cold_06|[ominous] L'une d'elles est la dernière ère habitée.
+welcome_01|[warm, confident] Bienvenue dans Simulatium. Ici, tout est vraie science. Ce soir: tu voyages dans le futur de la Terre... mais sans rien. Ni combinaison. Ni outils. Juste toi.
+welcome_02|[sincere] Une règle. La simulation ne devine pas ce que construiront les humains. Seulement ce que prévoient physique et géologie. Où que tu atterrisses... tu es seul.
+welcome_sci|[sincere] Chaque chiffre vient d'une étude publiée. Sa source s'affiche en bas, dans le coin.
+welcome_03|[intrigued] Ces icônes, c'est la vie sur Terre. Quand la dernière s'éteint, la simulation s'arrête.
+welcome_04|[playful] Aujourd'hui est déjà en tête. Ton pari: quelle ère du futur est la pire? Dis-le en commentaire.
+ice_01|[calm] Dans cent mille ans. Tu reconnaîtrais presque l'endroit. Mêmes continents. Même Lune.
+ice_02|[wonder] Mais regarde le ciel... la Grande Casserole s'est déformée.
+ice_03|[curious] Et il fait froid. La Terre alterne les glaciations au rythme de son orbite. On aurait frôlé le début d'une nouvelle, juste avant la révolution industrielle.
+ice_04|[intrigued] Seule, la Terre serait retombée en glaciation dans cinquante mille ans. Mais notre dioxyde de carbone la repousse. Jusqu'ici, à peu près.
+ice_05|[serious] Nos deux derniers épisodes l'ont montré: en tribu, tu tiens des années. Seul... quelques jours.
+afar_01|[calm] Dans dix millions d'années. L'Afrique de l'Est.
+afar_02|[excited] Tu es au bord d'une faille qui coupe le continent en deux. Ça a commencé: en 2005, une fissure de soixante kilomètres s'est ouverte en Éthiopie en quelques jours.
+afar_03|[awed] La mer est entrée. Un nouvel océan est en train de naître. La Corne de l'Afrique s'éloigne, bientôt une île.
+afar_04|[wry] C'est spectaculaire. Et brûlant. De l'eau partout... mais pas une goutte d'eau douce.
+afar_05|[dry] Au bord d'un océan tout neuf, tu meurs de soif. Avec cette chaleur, en deux jours.
+med_01|[warm] Dans cinquante millions d'années. Le sud de l'Europe. Ou ce qu'il en reste.
+med_02|[amazed] L'Afrique a poussé vers le nord, quelques centimètres par an. La Méditerranée a disparu. Refermée. À sa place: des montagnes de la taille de l'Himalaya.
+med_03|[curious] Pareil à l'autre bout du monde: l'Australie a percuté l'Asie.
+med_04|[warm, relieved] Et ici, dans les vallées? Le monde le plus clément de la liste. Des rivières. Des plantes. Des étés doux.
+med_05|[hopeful] Personne pour t'aider. Pas d'outils. Mais avec de l'eau douce et de quoi manger, des mois.
+med_06|[wistful] Profites-en. La Terre ne sera plus jamais aussi douce.
+sub_01|[warm, playful] Si le voyage te plaît, abonne-toi. La suite, c'est là que ça chauffe.
+pan_01|[grave] Dans deux cent cinquante millions d'années. Tous les continents se sont ressoudés.
+pan_02|[intrigued] On l'appelle la Pangée Ultime. Un seul bloc posé sur l'équateur.
+pan_03|[curious] La Lune s'est éloignée. Elle freine la Terre. Ici, un jour dure vingt-cinq heures.
+pan_04|[serious] À Bristol, des climatologues ont simulé ce monde sur superordinateur. Le Soleil est plus fort. Les volcans crachent du dioxyde de carbone. Et le cœur du continent est loin de toute brise marine.
+pan_05|[tense] Presque partout, plus de quarante degrés. Et ça monte.
+pan_06|[serious] Ton corps se refroidit en transpirant. Mais dans un air trop chaud et humide, la sueur ne s'évapore plus. Rien ne te refroidit. Ni l'ombre. Ni l'eau.
+pan_07|[quiet, ominous] Ici, tu as quelques heures.
+pan_08|[sober] Selon l'étude, huit à vingt-cinq pour cent seulement restent habitables pour les mammifères. Surtout les côtes fraîches.
+pan_09|[determined] Après cinquante-cinq millions d'années au sommet, les mammifères reculent. Mais la vie continue. Pour l'instant.
+ecl_01|[calm] Dans six cents millions d'années. Le Soleil brille six pour cent de plus.
+ecl_02|[hushed] Et il se passe quelque chose dans le ciel.
+ecl_03|[curious] Chaque année, la Lune s'éloigne de trois virgule huit centimètres. La vitesse de tes ongles.
+ecl_04|[awed] Elle est désormais trop loin pour toujours cacher le Soleil. Les éclipses totales se raréfient. À la place... ceci. Un anneau de feu.
+ecl_05|[uneasy] Et ces arbres souffrent. Le Soleil chauffe, et la pluie et la roche retirent peu à peu le dioxyde de carbone de l'air. Or les plantes en ont besoin.
+ecl_06|[thoughtful] D'anciennes études voyaient les forêts dépérir maintenant. Une récente leur donne un milliard d'années de plus. Quoi qu'il en soit, cette forêt est maigre.
+ecl_07|[wry] Tu respires. Tu trouves un peu d'eau. Mais presque rien à manger. Des semaines.
+oxy_01|[knowing] Dans un milliard d'années. On connaît. C'est là qu'on a commencé.
+oxy_02|[serious] Voilà ce qui s'est passé. Les plantes et les algues vertes manquent de dioxyde de carbone depuis des centaines de millions d'années. Or ce sont elles qui font l'oxygène.
+oxy_03|[grave] Une étude de Nature Geoscience a simulé l'avenir de la Terre des centaines de milliers de fois. L'air riche en oxygène tient encore un milliard d'années. Puis il s'effondre. Vite. Comme il y a trois milliards d'années.
+oxy_04|[sadly] Fin des forêts. Fin des animaux. De tout ce qui dépasse le microbe.
+oxy_05|[quiet] Et toi? Comme à l'Archéen dans notre dernier épisode. Tu t'évanouis en quelques secondes. Deux minutes plus tard, ton cœur s'arrête.
+oxy_06|[ominous] Et ensuite, les océans.
+sea_01|[grave] Dans un à deux milliards d'années, le Soleil devient assez chaud pour soulever les océans dans le ciel.
+sea_02|[intense] La vapeur piège la chaleur. Plus de chaleur, plus de vapeur. Plus de vapeur, plus de chaleur. Et là-haut, la lumière brise l'eau, qui fuit dans l'espace.
+sea_03|[sadly] Quatre milliards d'années d'océans. Et maintenant, la Terre les perd.
+sea_04|[dry] Pas de risque de noyade. Tu n'as même pas le temps d'avoir soif.
+last_01|[bleak] Dans deux virgule huit milliards d'années. Plus d'océans. La surface est un désert brûlant.
+last_02|[hushed] Mais ici, près du pôle, très loin sous terre... il reste un peu d'eau.
+last_03|[hushed, tender] Et dedans... quelqu'un.
+last_04|[tender] Des microbes. La dernière vie sur Terre.
+last_05|[emotional] Tu te souviens de la toute première vie de notre dernier épisode? Des tapis de microbes sous un ciel orange, il y a trois milliards d'années. La vie a commencé ainsi. Elle finira ainsi.
+last_06|[sincere, intimate] Et voici ce qui m'obsède. Tout être vivant garde ses instructions dans l'ADN, avec le même code. Bactéries. Chênes. Baleines. Toi.
+last_07|[emotional, tender] Ces cellules descendent presque sûrement de la vie actuelle. Elles lisent ce même code. Dans des milliards d'années, le dernier être vivant... c'est de la famille.
+last_08|[softly] Tu ne peux pas rester. Quelques secondes.
+last_09|[quiet] C'est la dernière ère habitée.
+end_01|[quiet] Sans personne, la simulation continue. Pour la planète.
+end_02|[intrigued] On dit que notre galaxie va percuter Andromède. En 2025, des astronomes ont lancé des milliers de simulations. Dans la moitié, les galaxies fusionnent d'ici dix milliards d'années. Dans l'autre... elles se ratent. Pile ou face.
+end_03|[serious] Mais le Soleil, pas de hasard. Dans cinq milliards d'années, il gonfle. À sept milliards et demi, c'est une géante rouge. Sa surface dépasse l'orbite actuelle de la Terre. Des milliers de fois plus brillant.
+end_04|[softly] Et la Terre est engloutie.
+today_01|[warm] Retour à aujourd'hui. Toutes les icônes sont vertes. Toute la vie est là.
+today_02|[thoughtful] Mettons toute l'histoire de la Terre dans une seule journée. De sa naissance au jour où le Soleil l'avale.
+today_03|[curious] Les animaux arrivent vers huit heures moins cinq. L'oxygène s'épuise vers onze heures.
+today_04|[amazed, warm] La vie complexe a environ trois heures. Et là... il est neuf heures moins une.
+today_05|[sincere, uplifting] Tu n'es pas à la fin de l'histoire. Tu es au cœur du meilleur passage.
+today_06|[playful] Alors, quelle ère pensais-tu être la pire? Et si tu pouvais visiter une seule ère du futur, une journée... laquelle? Dis-le en dessous.
+outro_01|[intrigued] La prochaine fois... et si la Terre s'arrêtait de tourner?
+outro_02|[confident] Simulation terminée.

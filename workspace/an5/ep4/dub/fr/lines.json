@@ -1,0 +1,677 @@
+[
+{
+"key": "cold_01",
+"text": "[hushed, awed] Dans un milliard d'années... tu ouvres les yeux sur Terre.",
+"out": "dub/fr/cold_01.wav",
+"win": 4.76,
+"dur": 4.42,
+"tempo": 1.0,
+"over": -0.34
+},
+{
+"key": "cold_02",
+"text": "[uneasy] Le Soleil est plus gros. Plus brillant. Le ciel est d'un étrange blanc doré, et la mer fume à l'horizon.",
+"out": "dub/fr/cold_02.wav",
+"win": 9.68,
+"dur": 8.83,
+"tempo": 1.0,
+"over": -0.85
+},
+{
+"key": "cold_03",
+"text": "[intrigued] Tu respires... et ça te semble familier.",
+"out": "dub/fr/cold_03.wav",
+"win": 4.52,
+"dur": 3.46,
+"tempo": 1.0,
+"over": -1.06
+},
+{
+"key": "cold_04",
+"text": "[knowing] Si tu as vu notre dernier épisode, tu connais cet air. Trois milliards d'années dans le passé.",
+"out": "dub/fr/cold_04.wav",
+"win": 7.19,
+"dur": 6.3,
+"tempo": 1.0,
+"over": -0.89
+},
+{
+"key": "cold_05",
+"text": "[excited] Ce soir, on avance. Dans chaque ère du futur de la Terre... jusqu'à son dernier jour. Et on verra combien de temps tu tiens dans chacune.",
+"out": "dub/fr/cold_05.wav",
+"win": 10.96,
+"dur": 10.96,
+"tempo": 1.055,
+"over": 0.0
+},
+{
+"key": "cold_06",
+"text": "[ominous] L'une d'elles est la dernière ère habitée.",
+"out": "dub/fr/cold_06.wav",
+"win": 3.89,
+"dur": 2.91,
+"tempo": 1.0,
+"over": -0.98
+},
+{
+"key": "welcome_01",
+"text": "[warm, confident] Bienvenue dans Simulatium. Ici, tout est vraie science. Ce soir: tu voyages dans le futur de la Terre... mais sans rien. Ni combinaison. Ni outils. Juste toi.",
+"out": "dub/fr/welcome_01.wav",
+"win": 15.0,
+"dur": 15.209,
+"tempo": 1.1,
+"over": 0.21
+},
+{
+"key": "welcome_02",
+"text": "[sincere] Une règle. La simulation ne devine pas ce que construiront les humains. Seulement ce que prévoient physique et géologie. Où que tu atterrisses... tu es seul.",
+"out": "dub/fr/welcome_02.wav",
+"win": 13.14,
+"dur": 12.75,
+"tempo": 1.0,
+"over": -0.39
+},
+{
+"key": "welcome_sci",
+"text": "[sincere] Chaque chiffre vient d'une étude publiée. Sa source s'affiche en bas, dans le coin.",
+"out": "dub/fr/welcome_sci.wav",
+"win": 6.94,
+"dur": 6.0,
+"tempo": 1.0,
+"over": -0.94
+},
+{
+"key": "welcome_03",
+"text": "[intrigued] Ces icônes, c'est la vie sur Terre. Quand la dernière s'éteint, la simulation s'arrête.",
+"out": "dub/fr/welcome_03.wav",
+"win": 8.24,
+"dur": 6.96,
+"tempo": 1.0,
+"over": -1.28
+},
+{
+"key": "welcome_04",
+"text": "[playful] Aujourd'hui est déjà en tête. Ton pari: quelle ère du futur est la pire? Dis-le en commentaire.",
+"out": "dub/fr/welcome_04.wav",
+"win": 9.53,
+"dur": 8.32,
+"tempo": 1.0,
+"over": -1.21
+},
+{
+"key": "ice_01",
+"text": "[calm] Dans cent mille ans. Tu reconnaîtrais presque l'endroit. Mêmes continents. Même Lune.",
+"out": "dub/fr/ice_01.wav",
+"win": 8.47,
+"dur": 7.2,
+"tempo": 1.0,
+"over": -1.27
+},
+{
+"key": "ice_02",
+"text": "[wonder] Mais regarde le ciel... la Grande Casserole s'est déformée.",
+"out": "dub/fr/ice_02.wav",
+"win": 6.25,
+"dur": 4.31,
+"tempo": 1.0,
+"over": -1.94
+},
+{
+"key": "ice_03",
+"text": "[curious] Et il fait froid. La Terre alterne les glaciations au rythme de son orbite. On aurait frôlé le début d'une nouvelle, juste avant la révolution industrielle.",
+"out": "dub/fr/ice_03.wav",
+"win": 13.57,
+"dur": 11.79,
+"tempo": 1.0,
+"over": -1.78
+},
+{
+"key": "ice_04",
+"text": "[intrigued] Seule, la Terre serait retombée en glaciation dans cinquante mille ans. Mais notre dioxyde de carbone la repousse. Jusqu'ici, à peu près.",
+"out": "dub/fr/ice_04.wav",
+"win": 11.45,
+"dur": 10.83,
+"tempo": 1.0,
+"over": -0.62
+},
+{
+"key": "ice_05",
+"text": "[serious] Nos deux derniers épisodes l'ont montré: en tribu, tu tiens des années. Seul... quelques jours.",
+"out": "dub/fr/ice_05.wav",
+"win": 10.0,
+"dur": 7.96,
+"tempo": 1.0,
+"over": -2.04
+},
+{
+"key": "afar_01",
+"text": "[calm] Dans dix millions d'années. L'Afrique de l'Est.",
+"out": "dub/fr/afar_01.wav",
+"win": 3.68,
+"dur": 3.68,
+"tempo": 1.046,
+"over": 0.0
+},
+{
+"key": "afar_02",
+"text": "[excited] Tu es au bord d'une faille qui coupe le continent en deux. Ça a commencé: en 2005, une fissure de soixante kilomètres s'est ouverte en Éthiopie en quelques jours.",
+"out": "dub/fr/afar_02.wav",
+"win": 13.8,
+"dur": 11.29,
+"tempo": 1.0,
+"over": -2.51
+},
+{
+"key": "afar_03",
+"text": "[awed] La mer est entrée. Un nouvel océan est en train de naître. La Corne de l'Afrique s'éloigne, bientôt une île.",
+"out": "dub/fr/afar_03.wav",
+"win": 10.12,
+"dur": 8.95,
+"tempo": 1.0,
+"over": -1.17
+},
+{
+"key": "afar_04",
+"text": "[wry] C'est spectaculaire. Et brûlant. De l'eau partout... mais pas une goutte d'eau douce.",
+"out": "dub/fr/afar_04.wav",
+"win": 9.66,
+"dur": 8.08,
+"tempo": 1.0,
+"over": -1.58
+},
+{
+"key": "afar_05",
+"text": "[dry] Au bord d'un océan tout neuf, tu meurs de soif. Avec cette chaleur, en deux jours.",
+"out": "dub/fr/afar_05.wav",
+"win": 7.59,
+"dur": 7.35,
+"tempo": 1.0,
+"over": -0.24
+},
+{
+"key": "med_01",
+"text": "[warm] Dans cinquante millions d'années. Le sud de l'Europe. Ou ce qu'il en reste.",
+"out": "dub/fr/med_01.wav",
+"win": 4.85,
+"dur": 5.845,
+"tempo": 1.1,
+"over": 1.0
+},
+{
+"key": "med_02",
+"text": "[amazed] L'Afrique a poussé vers le nord, quelques centimètres par an. La Méditerranée a disparu. Refermée. À sa place: des montagnes de la taille de l'Himalaya.",
+"out": "dub/fr/med_02.wav",
+"win": 12.9,
+"dur": 12.9,
+"tempo": 1.012,
+"over": 0.0
+},
+{
+"key": "med_03",
+"text": "[curious] Pareil à l'autre bout du monde: l'Australie a percuté l'Asie.",
+"out": "dub/fr/med_03.wav",
+"win": 5.15,
+"dur": 4.76,
+"tempo": 1.0,
+"over": -0.39
+},
+{
+"key": "med_04",
+"text": "[warm, relieved] Et ici, dans les vallées? Le monde le plus clément de la liste. Des rivières. Des plantes. Des étés doux.",
+"out": "dub/fr/med_04.wav",
+"win": 8.89,
+"dur": 10.336,
+"tempo": 1.1,
+"over": 1.45
+},
+{
+"key": "med_05",
+"text": "[hopeful] Personne pour t'aider. Pas d'outils. Mais avec de l'eau douce et de quoi manger, des mois.",
+"out": "dub/fr/med_05.wav",
+"win": 7.15,
+"dur": 7.182,
+"tempo": 1.1,
+"over": 0.03
+},
+{
+"key": "med_06",
+"text": "[wistful] Profites-en. La Terre ne sera plus jamais aussi douce.",
+"out": "dub/fr/med_06.wav",
+"win": 4.55,
+"dur": 4.26,
+"tempo": 1.0,
+"over": -0.29
+},
+{
+"key": "sub_01",
+"text": "[warm, playful] Si le voyage te plaît, abonne-toi. La suite, c'est là que ça chauffe.",
+"out": "dub/fr/sub_01.wav",
+"win": 5.18,
+"dur": 5.445,
+"tempo": 1.1,
+"over": 0.27
+},
+{
+"key": "pan_01",
+"text": "[grave] Dans deux cent cinquante millions d'années. Tous les continents se sont ressoudés.",
+"out": "dub/fr/pan_01.wav",
+"win": 6.33,
+"dur": 5.24,
+"tempo": 1.0,
+"over": -1.09
+},
+{
+"key": "pan_02",
+"text": "[intrigued] On l'appelle la Pangée Ultime. Un seul bloc posé sur l'équateur.",
+"out": "dub/fr/pan_02.wav",
+"win": 6.92,
+"dur": 6.5,
+"tempo": 1.0,
+"over": -0.42
+},
+{
+"key": "pan_03",
+"text": "[curious] La Lune s'est éloignée. Elle freine la Terre. Ici, un jour dure vingt-cinq heures.",
+"out": "dub/fr/pan_03.wav",
+"win": 8.39,
+"dur": 8.25,
+"tempo": 1.0,
+"over": -0.14
+},
+{
+"key": "pan_04",
+"text": "[serious] À Bristol, des climatologues ont simulé ce monde sur superordinateur. Le Soleil est plus fort. Les volcans crachent du dioxyde de carbone. Et le cœur du continent est loin de toute brise marine.",
+"out": "dub/fr/pan_04.wav",
+"win": 15.23,
+"dur": 16.191,
+"tempo": 1.1,
+"over": 0.96
+},
+{
+"key": "pan_05",
+"text": "[tense] Presque partout, plus de quarante degrés. Et ça monte.",
+"out": "dub/fr/pan_05.wav",
+"win": 4.95,
+"dur": 4.77,
+"tempo": 1.0,
+"over": -0.18
+},
+{
+"key": "pan_06",
+"text": "[serious] Ton corps se refroidit en transpirant. Mais dans un air trop chaud et humide, la sueur ne s'évapore plus. Rien ne te refroidit. Ni l'ombre. Ni l'eau.",
+"out": "dub/fr/pan_06.wav",
+"win": 12.51,
+"dur": 13.509,
+"tempo": 1.1,
+"over": 1.0
+},
+{
+"key": "pan_07",
+"text": "[quiet, ominous] Ici, tu as quelques heures.",
+"out": "dub/fr/pan_07.wav",
+"win": 3.09,
+"dur": 2.34,
+"tempo": 1.0,
+"over": -0.75
+},
+{
+"key": "pan_08",
+"text": "[sober] Selon l'étude, huit à vingt-cinq pour cent seulement restent habitables pour les mammifères. Surtout les côtes fraîches.",
+"out": "dub/fr/pan_08.wav",
+"win": 9.2,
+"dur": 8.89,
+"tempo": 1.0,
+"over": -0.31
+},
+{
+"key": "pan_09",
+"text": "[determined] Après cinquante-cinq millions d'années au sommet, les mammifères reculent. Mais la vie continue. Pour l'instant.",
+"out": "dub/fr/pan_09.wav",
+"win": 8.18,
+"dur": 8.327,
+"tempo": 1.1,
+"over": 0.15
+},
+{
+"key": "ecl_01",
+"text": "[calm] Dans six cents millions d'années. Le Soleil brille six pour cent de plus.",
+"out": "dub/fr/ecl_01.wav",
+"win": 6.3,
+"dur": 5.05,
+"tempo": 1.0,
+"over": -1.25
+},
+{
+"key": "ecl_02",
+"text": "[hushed] Et il se passe quelque chose dans le ciel.",
+"out": "dub/fr/ecl_02.wav",
+"win": 5.98,
+"dur": 2.47,
+"tempo": 1.0,
+"over": -3.51
+},
+{
+"key": "ecl_03",
+"text": "[curious] Chaque année, la Lune s'éloigne de trois virgule huit centimètres. La vitesse de tes ongles.",
+"out": "dub/fr/ecl_03.wav",
+"win": 8.29,
+"dur": 6.46,
+"tempo": 1.0,
+"over": -1.83
+},
+{
+"key": "ecl_04",
+"text": "[awed] Elle est désormais trop loin pour toujours cacher le Soleil. Les éclipses totales se raréfient. À la place... ceci. Un anneau de feu.",
+"out": "dub/fr/ecl_04.wav",
+"win": 12.55,
+"dur": 11.62,
+"tempo": 1.0,
+"over": -0.93
+},
+{
+"key": "ecl_05",
+"text": "[uneasy] Et ces arbres souffrent. Le Soleil chauffe, et la pluie et la roche retirent peu à peu le dioxyde de carbone de l'air. Or les plantes en ont besoin.",
+"out": "dub/fr/ecl_05.wav",
+"win": 10.82,
+"dur": 10.82,
+"tempo": 1.057,
+"over": 0.0
+},
+{
+"key": "ecl_06",
+"text": "[thoughtful] D'anciennes études voyaient les forêts dépérir maintenant. Une récente leur donne un milliard d'années de plus. Quoi qu'il en soit, cette forêt est maigre.",
+"out": "dub/fr/ecl_06.wav",
+"win": 10.88,
+"dur": 10.71,
+"tempo": 1.0,
+"over": -0.17
+},
+{
+"key": "ecl_07",
+"text": "[wry] Tu respires. Tu trouves un peu d'eau. Mais presque rien à manger. Des semaines.",
+"out": "dub/fr/ecl_07.wav",
+"win": 7.62,
+"dur": 6.92,
+"tempo": 1.0,
+"over": -0.7
+},
+{
+"key": "oxy_01",
+"text": "[knowing] Dans un milliard d'années. On connaît. C'est là qu'on a commencé.",
+"out": "dub/fr/oxy_01.wav",
+"win": 7.42,
+"dur": 5.16,
+"tempo": 1.0,
+"over": -2.26
+},
+{
+"key": "oxy_02",
+"text": "[serious] Voilà ce qui s'est passé. Les plantes et les algues vertes manquent de dioxyde de carbone depuis des centaines de millions d'années. Or ce sont elles qui font l'oxygène.",
+"out": "dub/fr/oxy_02.wav",
+"win": 12.25,
+"dur": 12.25,
+"tempo": 1.013,
+"over": 0.0
+},
+{
+"key": "oxy_03",
+"text": "[grave] Une étude de Nature Geoscience a simulé l'avenir de la Terre des centaines de milliers de fois. L'air riche en oxygène tient encore un milliard d'années. Puis il s'effondre. Vite. Comme il y a trois milliards d'années.",
+"out": "dub/fr/oxy_03.wav",
+"win": 18.29,
+"dur": 17.26,
+"tempo": 1.0,
+"over": -1.03
+},
+{
+"key": "oxy_04",
+"text": "[sadly] Fin des forêts. Fin des animaux. De tout ce qui dépasse le microbe.",
+"out": "dub/fr/oxy_04.wav",
+"win": 7.0,
+"dur": 5.75,
+"tempo": 1.0,
+"over": -1.25
+},
+{
+"key": "oxy_05",
+"text": "[quiet] Et toi? Comme à l'Archéen dans notre dernier épisode. Tu t'évanouis en quelques secondes. Deux minutes plus tard, ton cœur s'arrête.",
+"out": "dub/fr/oxy_05.wav",
+"win": 11.73,
+"dur": 10.3,
+"tempo": 1.0,
+"over": -1.43
+},
+{
+"key": "oxy_06",
+"text": "[ominous] Et ensuite, les océans.",
+"out": "dub/fr/oxy_06.wav",
+"win": 2.12,
+"dur": 2.12,
+"tempo": 1.08,
+"over": 0.0
+},
+{
+"key": "sea_01",
+"text": "[grave] Dans un à deux milliards d'années, le Soleil devient assez chaud pour soulever les océans dans le ciel.",
+"out": "dub/fr/sea_01.wav",
+"win": 7.69,
+"dur": 6.22,
+"tempo": 1.0,
+"over": -1.47
+},
+{
+"key": "sea_02",
+"text": "[intense] La vapeur piège la chaleur. Plus de chaleur, plus de vapeur. Plus de vapeur, plus de chaleur. Et là-haut, la lumière brise l'eau, qui fuit dans l'espace.",
+"out": "dub/fr/sea_02.wav",
+"win": 14.02,
+"dur": 14.02,
+"tempo": 1.073,
+"over": 0.0
+},
+{
+"key": "sea_03",
+"text": "[sadly] Quatre milliards d'années d'océans. Et maintenant, la Terre les perd.",
+"out": "dub/fr/sea_03.wav",
+"win": 6.08,
+"dur": 5.39,
+"tempo": 1.0,
+"over": -0.69
+},
+{
+"key": "sea_04",
+"text": "[dry] Pas de risque de noyade. Tu n'as même pas le temps d'avoir soif.",
+"out": "dub/fr/sea_04.wav",
+"win": 4.81,
+"dur": 4.1,
+"tempo": 1.0,
+"over": -0.71
+},
+{
+"key": "last_01",
+"text": "[bleak] Dans deux virgule huit milliards d'années. Plus d'océans. La surface est un désert brûlant.",
+"out": "dub/fr/last_01.wav",
+"win": 7.93,
+"dur": 7.55,
+"tempo": 1.0,
+"over": -0.38
+},
+{
+"key": "last_02",
+"text": "[hushed] Mais ici, près du pôle, très loin sous terre... il reste un peu d'eau.",
+"out": "dub/fr/last_02.wav",
+"win": 8.72,
+"dur": 6.37,
+"tempo": 1.0,
+"over": -2.35
+},
+{
+"key": "last_03",
+"text": "[hushed, tender] Et dedans... quelqu'un.",
+"out": "dub/fr/last_03.wav",
+"win": 4.21,
+"dur": 2.26,
+"tempo": 1.0,
+"over": -1.95
+},
+{
+"key": "last_04",
+"text": "[tender] Des microbes. La dernière vie sur Terre.",
+"out": "dub/fr/last_04.wav",
+"win": 4.04,
+"dur": 3.66,
+"tempo": 1.0,
+"over": -0.38
+},
+{
+"key": "last_05",
+"text": "[emotional] Tu te souviens de la toute première vie de notre dernier épisode? Des tapis de microbes sous un ciel orange, il y a trois milliards d'années. La vie a commencé ainsi. Elle finira ainsi.",
+"out": "dub/fr/last_05.wav",
+"win": 13.93,
+"dur": 13.93,
+"tempo": 1.094,
+"over": 0.0
+},
+{
+"key": "last_06",
+"text": "[sincere, intimate] Et voici ce qui m'obsède. Tout être vivant garde ses instructions dans l'ADN, avec le même code. Bactéries. Chênes. Baleines. Toi.",
+"out": "dub/fr/last_06.wav",
+"win": 14.56,
+"dur": 14.56,
+"tempo": 1.067,
+"over": -0.0
+},
+{
+"key": "last_07",
+"text": "[emotional, tender] Ces cellules descendent presque sûrement de la vie actuelle. Elles lisent ce même code. Dans des milliards d'années, le dernier être vivant... c'est de la famille.",
+"out": "dub/fr/last_07.wav",
+"win": 13.43,
+"dur": 13.43,
+"tempo": 1.02,
+"over": 0.0
+},
+{
+"key": "last_08",
+"text": "[softly] Tu ne peux pas rester. Quelques secondes.",
+"out": "dub/fr/last_08.wav",
+"win": 5.06,
+"dur": 3.32,
+"tempo": 1.0,
+"over": -1.74
+},
+{
+"key": "last_09",
+"text": "[quiet] C'est la dernière ère habitée.",
+"out": "dub/fr/last_09.wav",
+"win": 3.06,
+"dur": 2.33,
+"tempo": 1.0,
+"over": -0.73
+},
+{
+"key": "end_01",
+"text": "[quiet] Sans personne, la simulation continue. Pour la planète.",
+"out": "dub/fr/end_01.wav",
+"win": 5.57,
+"dur": 5.17,
+"tempo": 1.0,
+"over": -0.4
+},
+{
+"key": "end_02",
+"text": "[intrigued] On dit que notre galaxie va percuter Andromède. En 2025, des astronomes ont lancé des milliers de simulations. Dans la moitié, les galaxies fusionnent d'ici dix milliards d'années. Dans l'autre... elles se ratent. Pile ou face.",
+"out": "dub/fr/end_02.wav",
+"win": 20.61,
+"dur": 20.61,
+"tempo": 1.05,
+"over": 0.0
+},
+{
+"key": "end_03",
+"text": "[serious] Mais le Soleil, pas de hasard. Dans cinq milliards d'années, il gonfle. À sept milliards et demi, c'est une géante rouge. Sa surface dépasse l'orbite actuelle de la Terre. Des milliers de fois plus brillant.",
+"out": "dub/fr/end_03.wav",
+"win": 17.77,
+"dur": 17.873,
+"tempo": 1.1,
+"over": 0.1
+},
+{
+"key": "end_04",
+"text": "[softly] Et la Terre est engloutie.",
+"out": "dub/fr/end_04.wav",
+"win": 2.67,
+"dur": 1.86,
+"tempo": 1.0,
+"over": -0.81
+},
+{
+"key": "today_01",
+"text": "[warm] Retour à aujourd'hui. Toutes les icônes sont vertes. Toute la vie est là.",
+"out": "dub/fr/today_01.wav",
+"win": 6.73,
+"dur": 6.26,
+"tempo": 1.0,
+"over": -0.47
+},
+{
+"key": "today_02",
+"text": "[thoughtful] Mettons toute l'histoire de la Terre dans une seule journée. De sa naissance au jour où le Soleil l'avale.",
+"out": "dub/fr/today_02.wav",
+"win": 8.89,
+"dur": 7.7,
+"tempo": 1.0,
+"over": -1.19
+},
+{
+"key": "today_03",
+"text": "[curious] Les animaux arrivent vers huit heures moins cinq. L'oxygène s'épuise vers onze heures.",
+"out": "dub/fr/today_03.wav",
+"win": 6.57,
+"dur": 5.53,
+"tempo": 1.0,
+"over": -1.04
+},
+{
+"key": "today_04",
+"text": "[amazed, warm] La vie complexe a environ trois heures. Et là... il est neuf heures moins une.",
+"out": "dub/fr/today_04.wav",
+"win": 7.33,
+"dur": 6.66,
+"tempo": 1.0,
+"over": -0.67
+},
+{
+"key": "today_05",
+"text": "[sincere, uplifting] Tu n'es pas à la fin de l'histoire. Tu es au cœur du meilleur passage.",
+"out": "dub/fr/today_05.wav",
+"win": 5.31,
+"dur": 5.31,
+"tempo": 1.017,
+"over": 0.0
+},
+{
+"key": "today_06",
+"text": "[playful] Alors, quelle ère pensais-tu être la pire? Et si tu pouvais visiter une seule ère du futur, une journée... laquelle? Dis-le en dessous.",
+"out": "dub/fr/today_06.wav",
+"win": 11.18,
+"dur": 11.264,
+"tempo": 1.1,
+"over": 0.08
+},
+{
+"key": "outro_01",
+"text": "[intrigued] La prochaine fois... et si la Terre s'arrêtait de tourner?",
+"out": "dub/fr/outro_01.wav",
+"win": 3.77,
+"dur": 3.77,
+"tempo": 1.058,
+"over": 0.0
+},
+{
+"key": "outro_02",
+"text": "[confident] Simulation terminée.",
+"out": "dub/fr/outro_02.wav",
+"win": 1.98,
+"dur": 1.02,
+"tempo": 1.0,
+"over": -0.96
+}
+]

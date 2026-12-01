@@ -1,0 +1,75 @@
+cold_01|[hushed, awed] Satu miliar tahun dari sekarang... kamu membuka mata di Bumi.
+cold_02|[uneasy] Mataharinya lebih besar. Lebih terang. Langit berubah menjadi putih keemasan yang aneh, dan laut di cakrawala mengepulkan uap.
+cold_03|[intrigued] Kamu menarik napas... dan ada yang terasa sangat akrab.
+cold_04|[knowing] Kalau kamu menonton episode kami yang lalu, kamu pernah menghirup udara ini. Tiga miliar tahun di masa lalu.
+cold_05|[excited] Malam ini, kita bergerak maju. Ke setiap era masa depan Bumi... sampai hari terakhirnya. Dan kita akan cari tahu berapa lama kamu bertahan di masing-masing.
+cold_06|[ominous] Salah satunya adalah era terakhir yang masih ada penghuninya.
+welcome_01|[warm, confident] Selamat datang di Simulatium. Setiap simulasi berjalan dengan sains sungguhan. Yang baru malam ini: kamu bisa pergi ke saat mana pun di masa depan Bumi... tapi kamu tiba tanpa apa-apa. Tanpa baju pelindung. Tanpa alat. Hanya kamu.
+welcome_02|[sincere] Dan satu aturan. Simulasi ini tidak menebak apa yang dibangun manusia, atau di mana mereka berada. Ia hanya menjalankan yang bisa diramalkan fisika dan geologi. Jadi di mana pun kamu mendarat... kamu sendirian.
+welcome_sci|[sincere] Setiap angka berasal dari penelitian yang diterbitkan. Setiap kali kami memakainya, kamu bisa lihat sumbernya, di pojok bawah.
+welcome_03|[intrigued] Ikon-ikon kecil itu adalah kehidupan di Bumi. Perhatikan. Saat yang terakhir padam, simulasi berakhir.
+welcome_04|[playful] Hari ini sudah memegang posisi teratas. Jadi, tebakanmu: era masa depan mana yang paling buruk di seluruh daftar? Tulis di komentar sekarang.
+ice_01|[calm] Seratus ribu tahun dari sekarang. Kamu hampir mengenali tempat ini. Benua yang sama. Bulan yang sama.
+ice_02|[wonder] Tapi lihat bintang malam ini... rasi Biduk sudah berubah bentuk. Bintang-bintang sudah bergeser.
+ice_03|[curious] Dan udaranya mulai dingin. Bumi keluar masuk zaman es, mengikuti jam yang diatur oleh orbitnya. Para ilmuwan mengira kita nyaris memasuki zaman es baru, sebelum Revolusi Industri.
+ice_04|[intrigued] Jika dibiarkan, Bumi mungkin kembali ke zaman es sekitar lima puluh ribu tahun lagi. Tapi karbon dioksida yang sudah kita tambahkan menundanya. Sampai kira-kira di sini.
+ice_05|[serious] Dua episode terakhir kami mengajarkan satu hal tentang zaman es. Bersama suku, kamu bisa bertahan bertahun-tahun. Sendirian... beberapa hari.
+afar_01|[calm] Sepuluh juta tahun dari sekarang. Afrika Timur.
+afar_02|[excited] Kamu berdiri di tepi retakan yang membelah benua menjadi dua. Ini sudah dimulai: pada 2005, retakan sepanjang sekitar enam puluh kilometer terbuka di gurun Etiopia hanya dalam beberapa hari.
+afar_03|[awed] Sekarang laut sudah masuk. Kamu menyaksikan lahirnya samudra baru. Tanduk Afrika menjauh, perlahan menjadi sebuah pulau.
+afar_04|[wry] Luar biasa. Tapi juga salah satu tempat terpanas di Bumi. Ada air di mana-mana... tapi tidak ada yang tawar.
+afar_05|[dry] Di tepi samudra yang baru lahir, kamu mati kehausan. Dalam panas seperti ini, sekitar dua hari.
+med_01|[warm] Lima puluh juta tahun lagi. Eropa Selatan. Atau bekasnya.
+med_02|[amazed] Afrika terus mendorong ke utara, beberapa sentimeter per tahun. Dan Laut Tengah sudah hilang. Terjepit sampai tertutup. Gantinya: pegunungan seukuran Himalaya.
+med_03|[curious] Hal yang sama di sisi lain dunia: Australia sudah menabrak Asia.
+med_04|[warm, relieved] Dan di bawah sini, di lembah? Ini dunia paling ramah di daftar kita sejauh ini. Sungai. Tumbuhan. Musim panas yang sejuk.
+med_05|[hopeful] Tak ada yang menolong. Tanpa alat. Tapi dengan air tawar dan makanan yang bisa kamu temukan, berbulan-bulan.
+med_06|[wistful] Nikmati saja. Ini terakhir kalinya Bumi seramah ini.
+sub_01|[warm, playful] Dan kalau kamu menikmati perjalanannya, subscribe. Karena perhentian berikutnya mulai panas.
+pan_01|[grave] Dua ratus lima puluh juta tahun dari sekarang. Semua benua di Bumi sudah bertabrakan dan menyatu lagi.
+pan_02|[intrigued] Ilmuwan menyebutnya Pangea Ultima. Satu daratan raksasa yang membentang di khatulistiwa.
+pan_03|[curious] Bulan juga makin menjauh. Ia memperlambat putaran Bumi. Satu hari di sini sekitar dua puluh lima jam.
+pan_04|[serious] Ilmuwan iklim di Bristol membuat model superkomputer pertama dunia ini. Matahari lebih kuat. Gunung berapi memompa karbon dioksida. Dan bagian tengah benua sebesar ini sangat jauh dari angin laut.
+pan_05|[tense] Sebagian besar daratan lebih panas dari empat puluh derajat. Dan terus naik.
+pan_06|[serious] Tubuhmu mendinginkan diri dengan berkeringat. Tapi saat udara cukup panas dan cukup lembap, keringat tidak bisa menguap. Lalu tidak ada yang bisa mendinginkanmu. Tidak juga keteduhan. Tidak juga air.
+pan_07|[quiet, ominous] Di luar sini, kamu punya beberapa jam.
+pan_08|[sober] Studi itu menemukan hanya delapan sampai dua puluh lima persen superbenua ini yang layak huni bagi mamalia. Kebanyakan di tepi pantai yang sejuk.
+pan_09|[determined] Setelah lima puluh lima juta tahun berkuasa, mamalia tersingkir ke pinggiran. Tapi kehidupan belum selesai. Belum.
+ecl_01|[calm] Enam ratus juta tahun dari sekarang. Matahari sekitar enam persen lebih terang dari yang kamu kenal.
+ecl_02|[hushed] Dan ada yang terjadi di langit.
+ecl_03|[curious] Setiap tahun, Bulan menjauh dari Bumi sekitar tiga koma delapan sentimeter. Kira-kira secepat kukumu tumbuh.
+ecl_04|[awed] Sekarang, ia sudah cukup jauh sehingga tidak selalu bisa menutupi Matahari. Gerhana total makin jarang. Sebagai gantinya... ini. Cincin api.
+ecl_05|[uneasy] Dan pohon-pohon ini dalam bahaya. Saat Matahari memanas, hujan dan batuan perlahan menarik karbon dioksida dari udara. Padahal tumbuhan membutuhkannya untuk tumbuh.
+ecl_06|[thoughtful] Studi lama bilang hutan mulai gagal sekitar sekarang. Studi yang lebih baru memberi mereka hingga satu miliar tahun lagi. Bagaimanapun, hutan ini sudah tipis.
+ecl_07|[wry] Kamu bisa bernapas. Kamu bisa menemukan sedikit air. Tapi hampir tidak ada yang bisa dimakan. Beberapa minggu.
+oxy_01|[knowing] Satu miliar tahun dari sekarang. Kita pernah ke sini. Di sinilah kita mulai malam ini.
+oxy_02|[serious] Inilah yang terjadi. Tumbuhan dan alga hijau di laut sudah ratusan juta tahun kelaparan karbon dioksida. Dan merekalah yang membuat oksigen.
+oxy_03|[grave] Sebuah studi di Nature Geoscience menjalankan masa depan Bumi ratusan ribu kali. Rata-rata, udara kaya oksigen bertahan sekitar satu miliar tahun lagi. Lalu anjlok. Cepat. Kembali seperti tiga miliar tahun lalu.
+oxy_04|[sadly] Itulah akhir hutan. Akhir hewan. Semua yang lebih besar dari mikroba.
+oxy_05|[quiet] Dan untukmu? Sama seperti zaman Arkean di episode kami yang lalu. Kamu pingsan dalam hitungan detik. Sekitar dua menit kemudian, jantungmu berhenti.
+oxy_06|[ominous] Dan berikutnya adalah lautan.
+sea_01|[grave] Suatu saat antara satu dan dua miliar tahun dari sekarang, Matahari cukup panas untuk mulai mengangkat lautan ke langit.
+sea_02|[intense] Uap air memerangkap panas. Makin panas, makin banyak uap. Makin banyak uap, makin panas. Dan tinggi di atmosfer, sinar Matahari memecah air dan air itu bocor ke luar angkasa.
+sea_03|[sadly] Bumi sudah punya lautan selama lebih dari empat miliar tahun. Sekarang ia kehilangannya.
+sea_04|[dry] Kamu tidak perlu khawatir tenggelam. Kamu bahkan tidak sempat merasa haus.
+last_01|[bleak] Dua koma delapan miliar tahun dari sekarang. Lautan sudah lama hilang. Permukaannya gurun yang membakar.
+last_02|[hushed] Tapi di bawah sini, dekat kutub, jauh di dalam tanah... masih ada sedikit air.
+last_03|[hushed, tender] Dan di dalamnya... seseorang.
+last_04|[tender] Mikroba. Kehidupan terakhir di Bumi.
+last_05|[emotional] Ingat kehidupan pertama yang kamu lihat di episode kami yang lalu? Hamparan mikroba di laut berlangit jingga, tiga miliar tahun lalu. Kehidupan di Bumi dimulai seperti ini. Dan akan berakhir seperti ini.
+last_06|[sincere, intimate] Dan inilah bagian yang terus saya pikirkan. Setiap makhluk hidup di Bumi saat ini menyimpan petunjuknya di DNA, dengan kode yang sama. Bakteri. Pohon ek. Paus. Kamu.
+last_07|[emotional, tender] Sel-sel ini hampir pasti keturunan kehidupan yang ada sekarang. Jadi mereka membaca kode yang sama. Miliaran tahun dari sekarang, makhluk hidup terakhir di Bumi... adalah keluarga.
+last_08|[softly] Kamu tidak bisa tinggal. Dalam panas ini, beberapa detik.
+last_09|[quiet] Itulah era terakhir yang masih ada penghuninya.
+end_01|[quiet] Tanpa siapa pun, simulasi terus berjalan. Hanya untuk planet ini.
+end_02|[intrigued] Mungkin kamu pernah dengar galaksi kita akan bertabrakan dengan galaksi Andromeda. Pada 2025, para astronom menjalankan ribuan simulasi dengan data terbaru. Di sekitar separuhnya, kedua galaksi menyatu dalam sepuluh miliar tahun. Di separuh lainnya... mereka meleset. Seperti lempar koin.
+end_03|[serious] Tapi Matahari bukan lempar koin. Sekitar lima miliar tahun lagi, ia mulai membengkak. Dan pada tujuh setengah miliar tahun, ia menjadi raksasa merah. Permukaannya melampaui orbit Bumi saat ini. Ribuan kali lebih terang dari sekarang.
+end_04|[softly] Dan Bumi pun tertelan.
+today_01|[warm] Dan kembali ke hari ini. Semua ikon hijau. Semua jenis kehidupan masih ada.
+today_02|[thoughtful] Mari kita masukkan seluruh kisah Bumi ke dalam satu hari. Dari saat ia terbentuk, sampai saat Matahari menelannya.
+today_03|[curious] Hewan muncul sekitar pukul delapan kurang lima pagi. Oksigen habis sekitar pukul sebelas.
+today_04|[amazed, warm] Kehidupan kompleks dapat sekitar tiga jam dari hari Bumi. Dan sekarang... jam sembilan kurang satu.
+today_05|[sincere, uplifting] Kamu tidak hidup di dekat akhir cerita. Kamu ada di tengah bagian terbaiknya.
+today_06|[playful] Jadi, era mana yang kamu tebak paling buruk? Dan kalau kamu bisa mengunjungi satu era masa depan saja, selama satu hari... mana yang kamu pilih? Tulis di bawah.
+outro_01|[intrigued] Lain kali... bagaimana jika Bumi berhenti berputar?
+outro_02|[confident] Simulasi selesai.

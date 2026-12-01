@@ -1,0 +1,677 @@
+[
+{
+"key": "cold_01",
+"text": "[hushed, awed] Satu miliar tahun dari sekarang... kamu membuka mata di Bumi.",
+"out": "dub/id/cold_01.wav",
+"win": 4.76,
+"dur": 4.54,
+"tempo": 1.0,
+"over": -0.22
+},
+{
+"key": "cold_02",
+"text": "[uneasy] Mataharinya lebih besar. Lebih terang. Langit berubah menjadi putih keemasan yang aneh, dan laut di cakrawala mengepulkan uap.",
+"out": "dub/id/cold_02.wav",
+"win": 9.68,
+"dur": 9.16,
+"tempo": 1.0,
+"over": -0.52
+},
+{
+"key": "cold_03",
+"text": "[intrigued] Kamu menarik napas... dan ada yang terasa sangat akrab.",
+"out": "dub/id/cold_03.wav",
+"win": 4.52,
+"dur": 4.03,
+"tempo": 1.0,
+"over": -0.49
+},
+{
+"key": "cold_04",
+"text": "[knowing] Kalau kamu menonton episode kami yang lalu, kamu pernah menghirup udara ini. Tiga miliar tahun di masa lalu.",
+"out": "dub/id/cold_04.wav",
+"win": 7.19,
+"dur": 7.19,
+"tempo": 1.018,
+"over": 0.0
+},
+{
+"key": "cold_05",
+"text": "[excited] Malam ini, kita bergerak maju. Ke setiap era masa depan Bumi... sampai hari terakhirnya. Dan kita akan cari tahu berapa lama kamu bertahan di masing-masing.",
+"out": "dub/id/cold_05.wav",
+"win": 10.96,
+"dur": 10.96,
+"tempo": 1.026,
+"over": 0.0
+},
+{
+"key": "cold_06",
+"text": "[ominous] Salah satunya adalah era terakhir yang masih ada penghuninya.",
+"out": "dub/id/cold_06.wav",
+"win": 3.89,
+"dur": 3.89,
+"tempo": 1.013,
+"over": -0.0
+},
+{
+"key": "welcome_01",
+"text": "[warm, confident] Selamat datang di Simulatium. Setiap simulasi berjalan dengan sains sungguhan. Yang baru malam ini: kamu bisa pergi ke saat mana pun di masa depan Bumi... tapi kamu tiba tanpa apa-apa. Tanpa baju pelindung. Tanpa alat. Hanya kamu.",
+"out": "dub/id/welcome_01.wav",
+"win": 15.0,
+"dur": 15.491,
+"tempo": 1.1,
+"over": 0.49
+},
+{
+"key": "welcome_02",
+"text": "[sincere] Dan satu aturan. Simulasi ini tidak menebak apa yang dibangun manusia, atau di mana mereka berada. Ia hanya menjalankan yang bisa diramalkan fisika dan geologi. Jadi di mana pun kamu mendarat... kamu sendirian.",
+"out": "dub/id/welcome_02.wav",
+"win": 13.14,
+"dur": 13.764,
+"tempo": 1.1,
+"over": 0.62
+},
+{
+"key": "welcome_sci",
+"text": "[sincere] Setiap angka berasal dari penelitian yang diterbitkan. Setiap kali kami memakainya, kamu bisa lihat sumbernya, di pojok bawah.",
+"out": "dub/id/welcome_sci.wav",
+"win": 6.94,
+"dur": 7.318,
+"tempo": 1.1,
+"over": 0.38
+},
+{
+"key": "welcome_03",
+"text": "[intrigued] Ikon-ikon kecil itu adalah kehidupan di Bumi. Perhatikan. Saat yang terakhir padam, simulasi berakhir.",
+"out": "dub/id/welcome_03.wav",
+"win": 8.24,
+"dur": 7.37,
+"tempo": 1.0,
+"over": -0.87
+},
+{
+"key": "welcome_04",
+"text": "[playful] Hari ini sudah memegang posisi teratas. Jadi, tebakanmu: era masa depan mana yang paling buruk di seluruh daftar? Tulis di komentar sekarang.",
+"out": "dub/id/welcome_04.wav",
+"win": 9.53,
+"dur": 9.53,
+"tempo": 1.08,
+"over": 0.0
+},
+{
+"key": "ice_01",
+"text": "[calm] Seratus ribu tahun dari sekarang. Kamu hampir mengenali tempat ini. Benua yang sama. Bulan yang sama.",
+"out": "dub/id/ice_01.wav",
+"win": 8.47,
+"dur": 7.48,
+"tempo": 1.0,
+"over": -0.99
+},
+{
+"key": "ice_02",
+"text": "[wonder] Tapi lihat bintang malam ini... rasi Biduk sudah berubah bentuk. Bintang-bintang sudah bergeser.",
+"out": "dub/id/ice_02.wav",
+"win": 6.25,
+"dur": 6.19,
+"tempo": 1.0,
+"over": -0.06
+},
+{
+"key": "ice_03",
+"text": "[curious] Dan udaranya mulai dingin. Bumi keluar masuk zaman es, mengikuti jam yang diatur oleh orbitnya. Para ilmuwan mengira kita nyaris memasuki zaman es baru, sebelum Revolusi Industri.",
+"out": "dub/id/ice_03.wav",
+"win": 13.57,
+"dur": 12.45,
+"tempo": 1.0,
+"over": -1.12
+},
+{
+"key": "ice_04",
+"text": "[intrigued] Jika dibiarkan, Bumi mungkin kembali ke zaman es sekitar lima puluh ribu tahun lagi. Tapi karbon dioksida yang sudah kita tambahkan menundanya. Sampai kira-kira di sini.",
+"out": "dub/id/ice_04.wav",
+"win": 11.45,
+"dur": 11.45,
+"tempo": 1.057,
+"over": 0.0
+},
+{
+"key": "ice_05",
+"text": "[serious] Dua episode terakhir kami mengajarkan satu hal tentang zaman es. Bersama suku, kamu bisa bertahan bertahun-tahun. Sendirian... beberapa hari.",
+"out": "dub/id/ice_05.wav",
+"win": 10.0,
+"dur": 10.0,
+"tempo": 1.043,
+"over": 0.0
+},
+{
+"key": "afar_01",
+"text": "[calm] Sepuluh juta tahun dari sekarang. Afrika Timur.",
+"out": "dub/id/afar_01.wav",
+"win": 3.68,
+"dur": 4.136,
+"tempo": 1.1,
+"over": 0.46
+},
+{
+"key": "afar_02",
+"text": "[excited] Kamu berdiri di tepi retakan yang membelah benua menjadi dua. Ini sudah dimulai: pada 2005, retakan sepanjang sekitar enam puluh kilometer terbuka di gurun Etiopia hanya dalam beberapa hari.",
+"out": "dub/id/afar_02.wav",
+"win": 13.8,
+"dur": 12.74,
+"tempo": 1.0,
+"over": -1.06
+},
+{
+"key": "afar_03",
+"text": "[awed] Sekarang laut sudah masuk. Kamu menyaksikan lahirnya samudra baru. Tanduk Afrika menjauh, perlahan menjadi sebuah pulau.",
+"out": "dub/id/afar_03.wav",
+"win": 10.12,
+"dur": 8.73,
+"tempo": 1.0,
+"over": -1.39
+},
+{
+"key": "afar_04",
+"text": "[wry] Luar biasa. Tapi juga salah satu tempat terpanas di Bumi. Ada air di mana-mana... tapi tidak ada yang tawar.",
+"out": "dub/id/afar_04.wav",
+"win": 9.66,
+"dur": 8.15,
+"tempo": 1.0,
+"over": -1.51
+},
+{
+"key": "afar_05",
+"text": "[dry] Di tepi samudra yang baru lahir, kamu mati kehausan. Dalam panas seperti ini, sekitar dua hari.",
+"out": "dub/id/afar_05.wav",
+"win": 7.59,
+"dur": 6.38,
+"tempo": 1.0,
+"over": -1.21
+},
+{
+"key": "med_01",
+"text": "[warm] Lima puluh juta tahun lagi. Eropa Selatan. Atau bekasnya.",
+"out": "dub/id/med_01.wav",
+"win": 4.85,
+"dur": 4.855,
+"tempo": 1.1,
+"over": 0.0
+},
+{
+"key": "med_02",
+"text": "[amazed] Afrika terus mendorong ke utara, beberapa sentimeter per tahun. Dan Laut Tengah sudah hilang. Terjepit sampai tertutup. Gantinya: pegunungan seukuran Himalaya.",
+"out": "dub/id/med_02.wav",
+"win": 12.9,
+"dur": 11.11,
+"tempo": 1.0,
+"over": -1.79
+},
+{
+"key": "med_03",
+"text": "[curious] Hal yang sama di sisi lain dunia: Australia sudah menabrak Asia.",
+"out": "dub/id/med_03.wav",
+"win": 5.15,
+"dur": 4.21,
+"tempo": 1.0,
+"over": -0.94
+},
+{
+"key": "med_04",
+"text": "[warm, relieved] Dan di bawah sini, di lembah? Ini dunia paling ramah di daftar kita sejauh ini. Sungai. Tumbuhan. Musim panas yang sejuk.",
+"out": "dub/id/med_04.wav",
+"win": 8.89,
+"dur": 8.89,
+"tempo": 1.02,
+"over": -0.0
+},
+{
+"key": "med_05",
+"text": "[hopeful] Tak ada yang menolong. Tanpa alat. Tapi dengan air tawar dan makanan yang bisa kamu temukan, berbulan-bulan.",
+"out": "dub/id/med_05.wav",
+"win": 7.15,
+"dur": 7.15,
+"tempo": 1.008,
+"over": 0.0
+},
+{
+"key": "med_06",
+"text": "[wistful] Nikmati saja. Ini terakhir kalinya Bumi seramah ini.",
+"out": "dub/id/med_06.wav",
+"win": 4.55,
+"dur": 3.78,
+"tempo": 1.0,
+"over": -0.77
+},
+{
+"key": "sub_01",
+"text": "[warm, playful] Dan kalau kamu menikmati perjalanannya, subscribe. Karena perhentian berikutnya mulai panas.",
+"out": "dub/id/sub_01.wav",
+"win": 5.18,
+"dur": 5.18,
+"tempo": 1.083,
+"over": 0.0
+},
+{
+"key": "pan_01",
+"text": "[grave] Dua ratus lima puluh juta tahun dari sekarang. Semua benua di Bumi sudah bertabrakan dan menyatu lagi.",
+"out": "dub/id/pan_01.wav",
+"win": 6.33,
+"dur": 6.436,
+"tempo": 1.1,
+"over": 0.11
+},
+{
+"key": "pan_02",
+"text": "[intrigued] Ilmuwan menyebutnya Pangea Ultima. Satu daratan raksasa yang membentang di khatulistiwa.",
+"out": "dub/id/pan_02.wav",
+"win": 6.92,
+"dur": 5.92,
+"tempo": 1.0,
+"over": -1.0
+},
+{
+"key": "pan_03",
+"text": "[curious] Bulan juga makin menjauh. Ia memperlambat putaran Bumi. Satu hari di sini sekitar dua puluh lima jam.",
+"out": "dub/id/pan_03.wav",
+"win": 8.39,
+"dur": 6.85,
+"tempo": 1.0,
+"over": -1.54
+},
+{
+"key": "pan_04",
+"text": "[serious] Ilmuwan iklim di Bristol membuat model superkomputer pertama dunia ini. Matahari lebih kuat. Gunung berapi memompa karbon dioksida. Dan bagian tengah benua sebesar ini sangat jauh dari angin laut.",
+"out": "dub/id/pan_04.wav",
+"win": 15.23,
+"dur": 12.68,
+"tempo": 1.0,
+"over": -2.55
+},
+{
+"key": "pan_05",
+"text": "[tense] Sebagian besar daratan lebih panas dari empat puluh derajat. Dan terus naik.",
+"out": "dub/id/pan_05.wav",
+"win": 4.95,
+"dur": 4.85,
+"tempo": 1.0,
+"over": -0.1
+},
+{
+"key": "pan_06",
+"text": "[serious] Tubuhmu mendinginkan diri dengan berkeringat. Tapi saat udara cukup panas dan cukup lembap, keringat tidak bisa menguap. Lalu tidak ada yang bisa mendinginkanmu. Tidak juga keteduhan. Tidak juga air.",
+"out": "dub/id/pan_06.wav",
+"win": 12.51,
+"dur": 12.51,
+"tempo": 1.045,
+"over": 0.0
+},
+{
+"key": "pan_07",
+"text": "[quiet, ominous] Di luar sini, kamu punya beberapa jam.",
+"out": "dub/id/pan_07.wav",
+"win": 3.09,
+"dur": 2.65,
+"tempo": 1.0,
+"over": -0.44
+},
+{
+"key": "pan_08",
+"text": "[sober] Studi itu menemukan hanya delapan sampai dua puluh lima persen superbenua ini yang layak huni bagi mamalia. Kebanyakan di tepi pantai yang sejuk.",
+"out": "dub/id/pan_08.wav",
+"win": 9.2,
+"dur": 9.2,
+"tempo": 1.002,
+"over": 0.0
+},
+{
+"key": "pan_09",
+"text": "[determined] Setelah lima puluh lima juta tahun berkuasa, mamalia tersingkir ke pinggiran. Tapi kehidupan belum selesai. Belum.",
+"out": "dub/id/pan_09.wav",
+"win": 8.18,
+"dur": 8.18,
+"tempo": 1.0,
+"over": 0.0
+},
+{
+"key": "ecl_01",
+"text": "[calm] Enam ratus juta tahun dari sekarang. Matahari sekitar enam persen lebih terang dari yang kamu kenal.",
+"out": "dub/id/ecl_01.wav",
+"win": 6.3,
+"dur": 6.3,
+"tempo": 1.032,
+"over": -0.0
+},
+{
+"key": "ecl_02",
+"text": "[hushed] Dan ada yang terjadi di langit.",
+"out": "dub/id/ecl_02.wav",
+"win": 5.98,
+"dur": 2.2,
+"tempo": 1.0,
+"over": -3.78
+},
+{
+"key": "ecl_03",
+"text": "[curious] Setiap tahun, Bulan menjauh dari Bumi sekitar tiga koma delapan sentimeter. Kira-kira secepat kukumu tumbuh.",
+"out": "dub/id/ecl_03.wav",
+"win": 8.29,
+"dur": 7.48,
+"tempo": 1.0,
+"over": -0.81
+},
+{
+"key": "ecl_04",
+"text": "[awed] Sekarang, ia sudah cukup jauh sehingga tidak selalu bisa menutupi Matahari. Gerhana total makin jarang. Sebagai gantinya... ini. Cincin api.",
+"out": "dub/id/ecl_04.wav",
+"win": 12.55,
+"dur": 11.06,
+"tempo": 1.0,
+"over": -1.49
+},
+{
+"key": "ecl_05",
+"text": "[uneasy] Dan pohon-pohon ini dalam bahaya. Saat Matahari memanas, hujan dan batuan perlahan menarik karbon dioksida dari udara. Padahal tumbuhan membutuhkannya untuk tumbuh.",
+"out": "dub/id/ecl_05.wav",
+"win": 10.82,
+"dur": 10.82,
+"tempo": 1.044,
+"over": 0.0
+},
+{
+"key": "ecl_06",
+"text": "[thoughtful] Studi lama bilang hutan mulai gagal sekitar sekarang. Studi yang lebih baru memberi mereka hingga satu miliar tahun lagi. Bagaimanapun, hutan ini sudah tipis.",
+"out": "dub/id/ecl_06.wav",
+"win": 10.88,
+"dur": 10.8,
+"tempo": 1.0,
+"over": -0.08
+},
+{
+"key": "ecl_07",
+"text": "[wry] Kamu bisa bernapas. Kamu bisa menemukan sedikit air. Tapi hampir tidak ada yang bisa dimakan. Beberapa minggu.",
+"out": "dub/id/ecl_07.wav",
+"win": 7.62,
+"dur": 7.745,
+"tempo": 1.1,
+"over": 0.13
+},
+{
+"key": "oxy_01",
+"text": "[knowing] Satu miliar tahun dari sekarang. Kita pernah ke sini. Di sinilah kita mulai malam ini.",
+"out": "dub/id/oxy_01.wav",
+"win": 7.42,
+"dur": 6.47,
+"tempo": 1.0,
+"over": -0.95
+},
+{
+"key": "oxy_02",
+"text": "[serious] Inilah yang terjadi. Tumbuhan dan alga hijau di laut sudah ratusan juta tahun kelaparan karbon dioksida. Dan merekalah yang membuat oksigen.",
+"out": "dub/id/oxy_02.wav",
+"win": 12.25,
+"dur": 9.53,
+"tempo": 1.0,
+"over": -2.72
+},
+{
+"key": "oxy_03",
+"text": "[grave] Sebuah studi di Nature Geoscience menjalankan masa depan Bumi ratusan ribu kali. Rata-rata, udara kaya oksigen bertahan sekitar satu miliar tahun lagi. Lalu anjlok. Cepat. Kembali seperti tiga miliar tahun lalu.",
+"out": "dub/id/oxy_03.wav",
+"win": 18.29,
+"dur": 15.46,
+"tempo": 1.0,
+"over": -2.83
+},
+{
+"key": "oxy_04",
+"text": "[sadly] Itulah akhir hutan. Akhir hewan. Semua yang lebih besar dari mikroba.",
+"out": "dub/id/oxy_04.wav",
+"win": 7.0,
+"dur": 5.54,
+"tempo": 1.0,
+"over": -1.46
+},
+{
+"key": "oxy_05",
+"text": "[quiet] Dan untukmu? Sama seperti zaman Arkean di episode kami yang lalu. Kamu pingsan dalam hitungan detik. Sekitar dua menit kemudian, jantungmu berhenti.",
+"out": "dub/id/oxy_05.wav",
+"win": 11.73,
+"dur": 11.21,
+"tempo": 1.0,
+"over": -0.52
+},
+{
+"key": "oxy_06",
+"text": "[ominous] Dan berikutnya adalah lautan.",
+"out": "dub/id/oxy_06.wav",
+"win": 2.12,
+"dur": 2.12,
+"tempo": 1.028,
+"over": 0.0
+},
+{
+"key": "sea_01",
+"text": "[grave] Suatu saat antara satu dan dua miliar tahun dari sekarang, Matahari cukup panas untuk mulai mengangkat lautan ke langit.",
+"out": "dub/id/sea_01.wav",
+"win": 7.69,
+"dur": 7.06,
+"tempo": 1.0,
+"over": -0.63
+},
+{
+"key": "sea_02",
+"text": "[intense] Uap air memerangkap panas. Makin panas, makin banyak uap. Makin banyak uap, makin panas. Dan tinggi di atmosfer, sinar Matahari memecah air dan air itu bocor ke luar angkasa.",
+"out": "dub/id/sea_02.wav",
+"win": 14.02,
+"dur": 13.63,
+"tempo": 1.0,
+"over": -0.39
+},
+{
+"key": "sea_03",
+"text": "[sadly] Bumi sudah punya lautan selama lebih dari empat miliar tahun. Sekarang ia kehilangannya.",
+"out": "dub/id/sea_03.wav",
+"win": 6.08,
+"dur": 5.69,
+"tempo": 1.0,
+"over": -0.39
+},
+{
+"key": "sea_04",
+"text": "[dry] Kamu tidak perlu khawatir tenggelam. Kamu bahkan tidak sempat merasa haus.",
+"out": "dub/id/sea_04.wav",
+"win": 4.81,
+"dur": 4.67,
+"tempo": 1.0,
+"over": -0.14
+},
+{
+"key": "last_01",
+"text": "[bleak] Dua koma delapan miliar tahun dari sekarang. Lautan sudah lama hilang. Permukaannya gurun yang membakar.",
+"out": "dub/id/last_01.wav",
+"win": 7.93,
+"dur": 7.64,
+"tempo": 1.0,
+"over": -0.29
+},
+{
+"key": "last_02",
+"text": "[hushed] Tapi di bawah sini, dekat kutub, jauh di dalam tanah... masih ada sedikit air.",
+"out": "dub/id/last_02.wav",
+"win": 8.72,
+"dur": 6.39,
+"tempo": 1.0,
+"over": -2.33
+},
+{
+"key": "last_03",
+"text": "[hushed, tender] Dan di dalamnya... seseorang.",
+"out": "dub/id/last_03.wav",
+"win": 4.21,
+"dur": 2.5,
+"tempo": 1.0,
+"over": -1.71
+},
+{
+"key": "last_04",
+"text": "[tender] Mikroba. Kehidupan terakhir di Bumi.",
+"out": "dub/id/last_04.wav",
+"win": 4.04,
+"dur": 3.17,
+"tempo": 1.0,
+"over": -0.87
+},
+{
+"key": "last_05",
+"text": "[emotional] Ingat kehidupan pertama yang kamu lihat di episode kami yang lalu? Hamparan mikroba di laut berlangit jingga, tiga miliar tahun lalu. Kehidupan di Bumi dimulai seperti ini. Dan akan berakhir seperti ini.",
+"out": "dub/id/last_05.wav",
+"win": 13.93,
+"dur": 13.54,
+"tempo": 1.0,
+"over": -0.39
+},
+{
+"key": "last_06",
+"text": "[sincere, intimate] Dan inilah bagian yang terus saya pikirkan. Setiap makhluk hidup di Bumi saat ini menyimpan petunjuknya di DNA, dengan kode yang sama. Bakteri. Pohon ek. Paus. Kamu.",
+"out": "dub/id/last_06.wav",
+"win": 14.56,
+"dur": 12.44,
+"tempo": 1.0,
+"over": -2.12
+},
+{
+"key": "last_07",
+"text": "[emotional, tender] Sel-sel ini hampir pasti keturunan kehidupan yang ada sekarang. Jadi mereka membaca kode yang sama. Miliaran tahun dari sekarang, makhluk hidup terakhir di Bumi... adalah keluarga.",
+"out": "dub/id/last_07.wav",
+"win": 13.43,
+"dur": 12.17,
+"tempo": 1.0,
+"over": -1.26
+},
+{
+"key": "last_08",
+"text": "[softly] Kamu tidak bisa tinggal. Dalam panas ini, beberapa detik.",
+"out": "dub/id/last_08.wav",
+"win": 5.06,
+"dur": 4.27,
+"tempo": 1.0,
+"over": -0.79
+},
+{
+"key": "last_09",
+"text": "[quiet] Itulah era terakhir yang masih ada penghuninya.",
+"out": "dub/id/last_09.wav",
+"win": 3.06,
+"dur": 2.7,
+"tempo": 1.0,
+"over": -0.36
+},
+{
+"key": "end_01",
+"text": "[quiet] Tanpa siapa pun, simulasi terus berjalan. Hanya untuk planet ini.",
+"out": "dub/id/end_01.wav",
+"win": 5.57,
+"dur": 4.93,
+"tempo": 1.0,
+"over": -0.64
+},
+{
+"key": "end_02",
+"text": "[intrigued] Mungkin kamu pernah dengar galaksi kita akan bertabrakan dengan galaksi Andromeda. Pada 2025, para astronom menjalankan ribuan simulasi dengan data terbaru. Di sekitar separuhnya, kedua galaksi menyatu dalam sepuluh miliar tahun. Di separuh lainnya... mereka meleset. Seperti lempar koin.",
+"out": "dub/id/end_02.wav",
+"win": 20.61,
+"dur": 20.1,
+"tempo": 1.0,
+"over": -0.51
+},
+{
+"key": "end_03",
+"text": "[serious] Tapi Matahari bukan lempar koin. Sekitar lima miliar tahun lagi, ia mulai membengkak. Dan pada tujuh setengah miliar tahun, ia menjadi raksasa merah. Permukaannya melampaui orbit Bumi saat ini. Ribuan kali lebih terang dari sekarang.",
+"out": "dub/id/end_03.wav",
+"win": 17.77,
+"dur": 15.8,
+"tempo": 1.0,
+"over": -1.97
+},
+{
+"key": "end_04",
+"text": "[softly] Dan Bumi pun tertelan.",
+"out": "dub/id/end_04.wav",
+"win": 2.67,
+"dur": 1.67,
+"tempo": 1.0,
+"over": -1.0
+},
+{
+"key": "today_01",
+"text": "[warm] Dan kembali ke hari ini. Semua ikon hijau. Semua jenis kehidupan masih ada.",
+"out": "dub/id/today_01.wav",
+"win": 6.73,
+"dur": 6.03,
+"tempo": 1.0,
+"over": -0.7
+},
+{
+"key": "today_02",
+"text": "[thoughtful] Mari kita masukkan seluruh kisah Bumi ke dalam satu hari. Dari saat ia terbentuk, sampai saat Matahari menelannya.",
+"out": "dub/id/today_02.wav",
+"win": 8.89,
+"dur": 7.61,
+"tempo": 1.0,
+"over": -1.28
+},
+{
+"key": "today_03",
+"text": "[curious] Hewan muncul sekitar pukul delapan kurang lima pagi. Oksigen habis sekitar pukul sebelas.",
+"out": "dub/id/today_03.wav",
+"win": 6.57,
+"dur": 6.01,
+"tempo": 1.0,
+"over": -0.56
+},
+{
+"key": "today_04",
+"text": "[amazed, warm] Kehidupan kompleks dapat sekitar tiga jam dari hari Bumi. Dan sekarang... jam sembilan kurang satu.",
+"out": "dub/id/today_04.wav",
+"win": 7.33,
+"dur": 7.33,
+"tempo": 1.007,
+"over": 0.0
+},
+{
+"key": "today_05",
+"text": "[sincere, uplifting] Kamu tidak hidup di dekat akhir cerita. Kamu ada di tengah bagian terbaiknya.",
+"out": "dub/id/today_05.wav",
+"win": 5.31,
+"dur": 5.29,
+"tempo": 1.0,
+"over": -0.02
+},
+{
+"key": "today_06",
+"text": "[playful] Jadi, era mana yang kamu tebak paling buruk? Dan kalau kamu bisa mengunjungi satu era masa depan saja, selama satu hari... mana yang kamu pilih? Tulis di bawah.",
+"out": "dub/id/today_06.wav",
+"win": 11.18,
+"dur": 10.3,
+"tempo": 1.0,
+"over": -0.88
+},
+{
+"key": "outro_01",
+"text": "[intrigued] Lain kali... bagaimana jika Bumi berhenti berputar?",
+"out": "dub/id/outro_01.wav",
+"win": 3.77,
+"dur": 3.39,
+"tempo": 1.0,
+"over": -0.38
+},
+{
+"key": "outro_02",
+"text": "[confident] Simulasi selesai.",
+"out": "dub/id/outro_02.wav",
+"win": 1.98,
+"dur": 1.71,
+"tempo": 1.0,
+"over": -0.27
+}
+]

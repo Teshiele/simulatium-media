@@ -1,0 +1,75 @@
+cold_01|[hushed, awed] In einer Milliarde Jahren... öffnest du die Augen auf der Erde.
+cold_02|[uneasy] Die Sonne ist größer. Heller. Der Himmel ist seltsam weißgolden, und das Meer am Horizont dampft.
+cold_03|[intrigued] Du atmest ein... und etwas kommt dir sehr bekannt vor.
+cold_04|[knowing] Wenn du unsere letzte Folge kennst, kennst du diese Luft. Drei Milliarden Jahre zurück.
+cold_05|[excited] Heute geht es vorwärts. In jedes Zeitalter der Zukunft der Erde... bis zu ihrem letzten Tag. Und wir finden heraus, wie lange du in jedem durchhältst.
+cold_06|[ominous] Eines davon ist das letzte Zeitalter, in dem noch jemand lebt.
+welcome_01|[warm, confident] Willkommen bei Simulatium. Hier zählt echte Wissenschaft. Neu heute: Du reist in jeden Moment der Zukunft der Erde... aber ohne alles. Kein Anzug. Kein Werkzeug. Nur du.
+welcome_02|[sincere] Eine Regel. Die Simulation rät nicht, was Menschen bauen. Sie zeigt nur, was Physik und Geologie vorhersagen. Wo du auch landest... du bist allein.
+welcome_sci|[sincere] Jede Zahl stammt aus Studien. Die Quelle siehst du unten in der Ecke.
+welcome_03|[intrigued] Diese Symbole sind das Leben auf der Erde. Erlischt das letzte, endet die Simulation.
+welcome_04|[playful] Heute ist schon auf Platz eins. Dein Tipp: Welches Zeitalter ist das schlimmste? Ab in die Kommentare.
+ice_01|[calm] In hunderttausend Jahren. Du würdest diesen Ort fast wiedererkennen. Dieselben Kontinente. Derselbe Mond.
+ice_02|[wonder] Aber sieh dir die Sterne an... der Große Wagen ist verzogen.
+ice_03|[curious] Und es wird kalt. Die Erde pendelt im Takt ihrer Umlaufbahn zwischen Eiszeiten. Vor der Industriellen Revolution sind wir knapp einer neuen entgangen.
+ice_04|[intrigued] Von allein käme in etwa fünfzigtausend Jahren wieder eine Eiszeit. Aber unser Kohlendioxid schiebt sie hinaus. Bis ungefähr hierher.
+ice_05|[serious] Aus unseren letzten Folgen wissen wir: Mit einem Stamm hältst du Jahre durch. Allein... ein paar Tage.
+afar_01|[calm] In zehn Millionen Jahren. Ostafrika.
+afar_02|[excited] Du stehst am Rand eines Risses, der den Kontinent in zwei Teile reißt. Es hat schon begonnen: 2005 öffnete sich in der äthiopischen Wüste innerhalb weniger Tage ein etwa sechzig Kilometer langer Spalt.
+afar_03|[awed] Jetzt ist das Meer eingedrungen. Du siehst, wie ein neuer Ozean entsteht. Das Horn von Afrika driftet davon, auf dem Weg, eine Insel zu werden.
+afar_04|[wry] Es ist spektakulär. Und einer der heißesten Orte der Erde. Überall ist Wasser... nur keines davon ist Süßwasser.
+afar_05|[dry] Am Ufer eines brandneuen Ozeans verdurstest du. Bei dieser Hitze in etwa zwei Tagen.
+med_01|[warm] In fünfzig Millionen Jahren. Südeuropa. Oder was davon übrig ist.
+med_02|[amazed] Afrika hat sich weiter nach Norden geschoben, ein paar Zentimeter pro Jahr. Und das Mittelmeer ist verschwunden. Zugedrückt. An seiner Stelle: ein Gebirge so groß wie der Himalaya.
+med_03|[curious] Dasselbe auf der anderen Seite der Welt: Australien ist mit Asien zusammengestoßen.
+med_04|[warm, relieved] Und hier unten in den Tälern? Das ist die freundlichste Welt auf unserer Liste bisher. Flüsse. Pflanzen. Milde Sommer.
+med_05|[hopeful] Niemand hilft dir. Kein Werkzeug. Aber mit frischem Wasser und Essen, das du findest: Monate.
+med_06|[wistful] Genieß es. Es ist das letzte Mal, dass die Erde so sanft ist.
+sub_01|[warm, playful] Und wenn dir die Reise gefällt, abonnier den Kanal. Denn beim nächsten Halt wird es heiß.
+pan_01|[grave] In zweihundertfünfzig Millionen Jahren. Alle Kontinente der Erde sind wieder zusammengekracht.
+pan_02|[intrigued] Forscher nennen es Pangaea Ultima. Eine riesige Landmasse quer über dem Äquator.
+pan_03|[curious] Auch der Mond hat sich weiter entfernt. Er bremst die Drehung der Erde. Ein Tag dauert hier etwa fünfundzwanzig Stunden.
+pan_04|[serious] Klimaforscher in Bristol haben die ersten Supercomputer-Modelle dieser Welt gerechnet. Die Sonne ist stärker. Vulkane stoßen Kohlendioxid aus. Und die Mitte eines so großen Kontinents ist weit weg von jeder Meeresbrise.
+pan_05|[tense] Fast das ganze Land ist heißer als vierzig Grad. Und es wird immer heißer.
+pan_06|[serious] Dein Körper kühlt sich durch Schwitzen. Aber wenn die Luft heiß und feucht genug ist, kann der Schweiß nicht verdunsten. Dann kann dich nichts mehr kühlen. Kein Schatten. Kein Wasser.
+pan_07|[quiet, ominous] Hier draußen hast du Stunden.
+pan_08|[sober] Laut der Studie bleiben nur acht bis fünfundzwanzig Prozent dieses Superkontinents für Säugetiere bewohnbar. Vor allem die kühlen Ränder am Meer.
+pan_09|[determined] Nach fünfundfünfzig Millionen Jahren an der Spitze werden die Säugetiere an den Rand gedrängt. Aber das Leben ist nicht vorbei. Noch nicht.
+ecl_01|[calm] In sechshundert Millionen Jahren. Die Sonne ist etwa sechs Prozent heller als die, die du kennst.
+ecl_02|[hushed] Und am Himmel passiert etwas.
+ecl_03|[curious] Jedes Jahr entfernt sich der Mond um etwa drei Komma acht Zentimeter von der Erde. Ungefähr so schnell, wie deine Fingernägel wachsen.
+ecl_04|[awed] Inzwischen ist er so weit weg, dass er die Sonne nicht immer ganz verdecken kann. Totale Finsternisse werden selten. Stattdessen... das hier. Ein Feuerring.
+ecl_05|[uneasy] Und diese Bäume sind in Not. Während die Sonne heißer wird, ziehen Regen und Gestein langsam Kohlendioxid aus der Luft. Und Pflanzen brauchen es zum Wachsen.
+ecl_06|[thoughtful] Ältere Studien sagten, die Wälder gehen etwa jetzt ein. Eine neuere gibt ihnen bis zu eine weitere Milliarde Jahre. So oder so: Dieser Wald ist dünn.
+ecl_07|[wry] Du kannst atmen. Du findest etwas Wasser. Aber es gibt fast nichts zu essen. Wochen.
+oxy_01|[knowing] In einer Milliarde Jahren. Hier waren wir schon. Hier haben wir heute angefangen.
+oxy_02|[serious] Das ist passiert: Die Pflanzen und die Grünalgen im Meer hungern seit Hunderten Millionen Jahren nach Kohlendioxid. Und sie sind es, die den Sauerstoff herstellen.
+oxy_03|[grave] Eine Studie in Nature Geoscience hat die Zukunft der Erde Hunderttausende Male simuliert. Im Schnitt hält die sauerstoffreiche Luft noch etwa eine Milliarde Jahre. Dann bricht sie ein. Schnell. Zurück zu dem Zustand vor drei Milliarden Jahren.
+oxy_04|[sadly] Das ist das Ende der Wälder. Das Ende der Tiere. Von allem, was größer ist als eine Mikrobe.
+oxy_05|[quiet] Und für dich? Dasselbe wie im Archaikum in unserer letzten Folge. Du wirst in Sekunden ohnmächtig. Etwa zwei Minuten später bleibt dein Herz stehen.
+oxy_06|[ominous] Und als Nächstes sind die Ozeane dran.
+sea_01|[grave] Irgendwann zwischen einer und zwei Milliarden Jahren von heute ist die Sonne heiß genug, um die Ozeane in den Himmel zu heben.
+sea_02|[intense] Wasserdampf hält Wärme fest. Mehr Wärme, mehr Dampf. Mehr Dampf, mehr Wärme. Und hoch oben in der Atmosphäre spaltet das Sonnenlicht das Wasser, und es entweicht ins All.
+sea_03|[sadly] Die Erde hat seit über vier Milliarden Jahren Ozeane. Jetzt verliert sie sie.
+sea_04|[dry] Ertrinken ist nicht deine Sorge. Du hast nicht mal Zeit, durstig zu werden.
+last_01|[bleak] In zwei Komma acht Milliarden Jahren. Die Ozeane sind längst verschwunden. Die Oberfläche ist eine glühende Wüste.
+last_02|[hushed] Aber hier unten, nahe am Pol, tief unter der Erde... gibt es noch ein wenig Wasser.
+last_03|[hushed, tender] Und darin... jemand.
+last_04|[tender] Mikroben. Das letzte Leben auf der Erde.
+last_05|[emotional] Erinnerst du dich an das allererste Leben aus unserer letzten Folge? Mikrobenmatten in einem Meer unter orangem Himmel, vor drei Milliarden Jahren. So hat das Leben auf der Erde begonnen. Und so wird es enden.
+last_06|[sincere, intimate] Und das ist der Teil, über den ich nicht aufhören kann nachzudenken. Jedes Lebewesen auf der Erde speichert seine Anleitung in der DNA, mit demselben Code. Bakterien. Eichen. Wale. Du.
+last_07|[emotional, tender] Diese Zellen stammen fast sicher vom heutigen Leben ab. Sie lesen also denselben Code. In Milliarden Jahren ist das letzte Lebewesen auf der Erde... Familie.
+last_08|[softly] Du kannst nicht bleiben. Bei dieser Hitze: Sekunden.
+last_09|[quiet] Das letzte Zeitalter, in dem noch jemand lebt.
+end_01|[quiet] Ohne jemanden läuft die Simulation weiter. Nur für den Planeten.
+end_02|[intrigued] Vielleicht hast du gehört, dass unsere Galaxie mit Andromeda zusammenstößt. 2025 rechneten Astronomen mit den neuesten Daten Tausende Simulationen. In etwa der Hälfte verschmelzen die Galaxien binnen zehn Milliarden Jahren. In der anderen Hälfte... verfehlen sie sich. Ein Münzwurf.
+end_03|[serious] Aber die Sonne ist kein Münzwurf. In etwa fünf Milliarden Jahren beginnt sie anzuschwellen. Und mit siebeneinhalb Milliarden ist sie ein Roter Riese. Ihre Oberfläche reicht über die heutige Erdbahn hinaus. Tausende Male heller als jetzt.
+end_04|[softly] Und die Erde wird verschluckt.
+today_01|[warm] Und zurück ins Heute. Jedes Symbol ist grün. Jede Art von Leben ist noch da.
+today_02|[thoughtful] Packen wir die ganze Erdgeschichte in einen Tag. Von ihrer Entstehung, bis die Sonne sie verschluckt.
+today_03|[curious] Tiere tauchen um etwa fünf vor acht am Morgen auf. Der Sauerstoff geht gegen elf aus.
+today_04|[amazed, warm] Komplexes Leben bekommt etwa drei Stunden vom Tag der Erde. Und gerade jetzt... ist es eine Minute vor neun.
+today_05|[sincere, uplifting] Du lebst nicht am Ende der Geschichte. Du bist mitten im besten Teil.
+today_06|[playful] Also, welches Zeitalter hast du für das schlimmste gehalten? Und wenn du nur ein Zeitalter der Zukunft besuchen könntest, für einen Tag... welches wäre es? Schreib es uns unten.
+outro_01|[intrigued] Nächstes Mal... was, wenn die Erde stillsteht?
+outro_02|[confident] Simulation abgeschlossen.

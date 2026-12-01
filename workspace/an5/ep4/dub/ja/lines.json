@@ -1,0 +1,677 @@
+[
+{
+"key": "cold_01",
+"text": "[hushed, awed] 十億年後... あなたは地球で目を開ける。",
+"out": "dub/ja/cold_01.wav",
+"win": 4.76,
+"dur": 5.245,
+"tempo": 1.1,
+"over": 0.49
+},
+{
+"key": "cold_02",
+"text": "[uneasy] 太陽は大きく、まぶしい。空は奇妙な白金色。水平線の海から湯気が立つ。",
+"out": "dub/ja/cold_02.wav",
+"win": 9.68,
+"dur": 9.04,
+"tempo": 1.0,
+"over": -0.64
+},
+{
+"key": "cold_03",
+"text": "[intrigued] 息を吸う... なぜか懐かしい。",
+"out": "dub/ja/cold_03.wav",
+"win": 4.52,
+"dur": 3.63,
+"tempo": 1.0,
+"over": -0.89
+},
+{
+"key": "cold_04",
+"text": "[knowing] 前回を見た人なら、この空気は知っている。三十億年前の空気だ。",
+"out": "dub/ja/cold_04.wav",
+"win": 7.19,
+"dur": 6.92,
+"tempo": 1.0,
+"over": -0.27
+},
+{
+"key": "cold_05",
+"text": "[excited] 今夜は未来へ。地球のすべての時代を、最後の日まで。それぞれでどれだけ生きられるか確かめよう。",
+"out": "dub/ja/cold_05.wav",
+"win": 10.96,
+"dur": 10.06,
+"tempo": 1.0,
+"over": -0.9
+},
+{
+"key": "cold_06",
+"text": "[ominous] その一つが、誰かが生きる最後の時代。",
+"out": "dub/ja/cold_06.wav",
+"win": 3.89,
+"dur": 3.982,
+"tempo": 1.1,
+"over": 0.09
+},
+{
+"key": "welcome_01",
+"text": "[warm, confident] ようこそ、Simulatiumへ。すべて本物の科学で動く。今夜は、地球の未来のどこへでも行ける... ただし手ぶらで。スーツも道具もない。あなただけ。",
+"out": "dub/ja/welcome_01.wav",
+"win": 15.0,
+"dur": 15.3,
+"tempo": 1.1,
+"over": 0.3
+},
+{
+"key": "welcome_02",
+"text": "[sincere] ルールは一つ。人が何を作り、どこにいるかは予想しない。物理学と地質学で予測できることだけ。だから、どこに降りても... あなたは一人。",
+"out": "dub/ja/welcome_02.wav",
+"win": 13.14,
+"dur": 13.909,
+"tempo": 1.1,
+"over": 0.77
+},
+{
+"key": "welcome_sci",
+"text": "[sincere] 数字はすべて発表された研究から。出典は画面の隅に出る。",
+"out": "dub/ja/welcome_sci.wav",
+"win": 6.94,
+"dur": 6.07,
+"tempo": 1.0,
+"over": -0.87
+},
+{
+"key": "welcome_03",
+"text": "[intrigued] このアイコンは地球の生命。最後の一つが消えたら、シミュレーションは終わる。",
+"out": "dub/ja/welcome_03.wav",
+"win": 8.24,
+"dur": 6.78,
+"tempo": 1.0,
+"over": -1.46
+},
+{
+"key": "welcome_04",
+"text": "[playful] 今日はすでに一位。では予想を。一番ひどい未来の時代はどこ？コメントへ。",
+"out": "dub/ja/welcome_04.wav",
+"win": 9.53,
+"dur": 8.28,
+"tempo": 1.0,
+"over": -1.25
+},
+{
+"key": "ice_01",
+"text": "[calm] 十万年後。見覚えのある場所だ。同じ大陸。同じ月。",
+"out": "dub/ja/ice_01.wav",
+"win": 8.47,
+"dur": 7.32,
+"tempo": 1.0,
+"over": -1.15
+},
+{
+"key": "ice_02",
+"text": "[wonder] でも星を見て... 北斗七星の形が崩れている。",
+"out": "dub/ja/ice_02.wav",
+"win": 6.25,
+"dur": 5.21,
+"tempo": 1.0,
+"over": -1.04
+},
+{
+"key": "ice_03",
+"text": "[curious] そして寒くなる。地球は軌道の時計に合わせて氷河期を繰り返す。産業革命の前、次の氷河期をぎりぎり逃れたと考えられている。",
+"out": "dub/ja/ice_03.wav",
+"win": 13.57,
+"dur": 12.9,
+"tempo": 1.0,
+"over": -0.67
+},
+{
+"key": "ice_04",
+"text": "[intrigued] 本来なら約五万年後に氷河期が来たかもしれない。でも私たちが増やした二酸化炭素が、それを遅らせる。ほぼ、ここまで。",
+"out": "dub/ja/ice_04.wav",
+"win": 11.45,
+"dur": 11.45,
+"tempo": 1.086,
+"over": -0.0
+},
+{
+"key": "ice_05",
+"text": "[serious] 前の二話で学んだ。仲間がいれば何年も。一人なら... 数日。",
+"out": "dub/ja/ice_05.wav",
+"win": 10.0,
+"dur": 7.6,
+"tempo": 1.0,
+"over": -2.4
+},
+{
+"key": "afar_01",
+"text": "[calm] 一千万年後。東アフリカ。",
+"out": "dub/ja/afar_01.wav",
+"win": 3.68,
+"dur": 1.37,
+"tempo": 1.0,
+"over": -2.31
+},
+{
+"key": "afar_02",
+"text": "[excited] 大陸を二つに裂く割れ目のふちに立っている。もう始まっている。2005年、エチオピアの砂漠に、約六十キロの裂け目が数日で開いた。",
+"out": "dub/ja/afar_02.wav",
+"win": 13.8,
+"dur": 14.127,
+"tempo": 1.1,
+"over": 0.33
+},
+{
+"key": "afar_03",
+"text": "[awed] いま海が流れ込んだ。新しい海の誕生だ。アフリカの角は離れ、やがて島になる。",
+"out": "dub/ja/afar_03.wav",
+"win": 10.12,
+"dur": 10.12,
+"tempo": 1.063,
+"over": 0.0
+},
+{
+"key": "afar_04",
+"text": "[wry] 壮観だ。そして地球屈指の暑さ。水はどこにでもある... でも真水はない。",
+"out": "dub/ja/afar_04.wav",
+"win": 9.66,
+"dur": 9.4,
+"tempo": 1.0,
+"over": -0.26
+},
+{
+"key": "afar_05",
+"text": "[dry] 生まれたての海のほとりで、渇き死ぬ。この暑さなら約二日。",
+"out": "dub/ja/afar_05.wav",
+"win": 7.59,
+"dur": 7.14,
+"tempo": 1.0,
+"over": -0.45
+},
+{
+"key": "med_01",
+"text": "[warm] 五千万年後。南ヨーロッパ、だった場所。",
+"out": "dub/ja/med_01.wav",
+"win": 4.85,
+"dur": 4.85,
+"tempo": 1.021,
+"over": 0.0
+},
+{
+"key": "med_02",
+"text": "[amazed] アフリカは年に数センチずつ北へ押し続けた。地中海は消えた。押しつぶされて閉じたのだ。代わりにヒマラヤほどの山脈。",
+"out": "dub/ja/med_02.wav",
+"win": 12.9,
+"dur": 12.9,
+"tempo": 1.043,
+"over": 0.0
+},
+{
+"key": "med_03",
+"text": "[curious] 世界の裏側でも、オーストラリアがアジアにぶつかった。",
+"out": "dub/ja/med_03.wav",
+"win": 5.15,
+"dur": 4.31,
+"tempo": 1.0,
+"over": -0.84
+},
+{
+"key": "med_04",
+"text": "[warm, relieved] そしてこの谷は？ここまでで一番やさしい世界。川。植物。穏やかな夏。",
+"out": "dub/ja/med_04.wav",
+"win": 8.89,
+"dur": 9.6,
+"tempo": 1.1,
+"over": 0.71
+},
+{
+"key": "med_05",
+"text": "[hopeful] 助けも道具もない。でも真水と食べ物があれば、数か月。",
+"out": "dub/ja/med_05.wav",
+"win": 7.15,
+"dur": 6.0,
+"tempo": 1.0,
+"over": -1.15
+},
+{
+"key": "med_06",
+"text": "[wistful] 楽しんで。地球がこれほど穏やかなのは最後だ。",
+"out": "dub/ja/med_06.wav",
+"win": 4.55,
+"dur": 4.9,
+"tempo": 1.1,
+"over": 0.35
+},
+{
+"key": "sub_01",
+"text": "[warm, playful] 旅を楽しんでいるなら、チャンネル登録を。次から暑くなる。",
+"out": "dub/ja/sub_01.wav",
+"win": 5.18,
+"dur": 4.88,
+"tempo": 1.0,
+"over": -0.3
+},
+{
+"key": "pan_01",
+"text": "[grave] 二億五千万年後。すべての大陸が、再びぶつかり合った。",
+"out": "dub/ja/pan_01.wav",
+"win": 6.33,
+"dur": 5.73,
+"tempo": 1.0,
+"over": -0.6
+},
+{
+"key": "pan_02",
+"text": "[intrigued] 科学者はパンゲア・ウルティマと呼ぶ。赤道にまたがる巨大な陸地だ。",
+"out": "dub/ja/pan_02.wav",
+"win": 6.92,
+"dur": 6.67,
+"tempo": 1.0,
+"over": -0.25
+},
+{
+"key": "pan_03",
+"text": "[curious] 月はさらに遠ざかり、自転を遅らせる。ここでは一日が約二十五時間。",
+"out": "dub/ja/pan_03.wav",
+"win": 8.39,
+"dur": 7.64,
+"tempo": 1.0,
+"over": -0.75
+},
+{
+"key": "pan_04",
+"text": "[serious] ブリストルの気候科学者が、この世界を初めてスーパーコンピューターで再現した。太陽は強く、火山は二酸化炭素を吐く。巨大な大陸の中心には、海風が届かない。",
+"out": "dub/ja/pan_04.wav",
+"win": 15.23,
+"dur": 15.23,
+"tempo": 1.056,
+"over": 0.0
+},
+{
+"key": "pan_05",
+"text": "[tense] 陸のほとんどが四十度超え。まだ上がる。",
+"out": "dub/ja/pan_05.wav",
+"win": 4.95,
+"dur": 4.38,
+"tempo": 1.0,
+"over": -0.57
+},
+{
+"key": "pan_06",
+"text": "[serious] 体は汗で冷える。でも空気が熱く湿りすぎると、汗は蒸発しない。もう何も冷やせない。日陰も、水も。",
+"out": "dub/ja/pan_06.wav",
+"win": 12.51,
+"dur": 12.51,
+"tempo": 1.018,
+"over": -0.0
+},
+{
+"key": "pan_07",
+"text": "[quiet, ominous] ここでは、数時間。",
+"out": "dub/ja/pan_07.wav",
+"win": 3.09,
+"dur": 2.15,
+"tempo": 1.0,
+"over": -0.94
+},
+{
+"key": "pan_08",
+"text": "[sober] 研究では、哺乳類が住めるのはこの超大陸のわずか八から二十五パーセント。主に涼しい海沿いだ。",
+"out": "dub/ja/pan_08.wav",
+"win": 9.2,
+"dur": 9.2,
+"tempo": 1.088,
+"over": 0.0
+},
+{
+"key": "pan_09",
+"text": "[determined] 五千五百万年の支配のあと、哺乳類は隅へ追いやられる。でも生命は終わらない。まだ。",
+"out": "dub/ja/pan_09.wav",
+"win": 8.18,
+"dur": 8.591,
+"tempo": 1.1,
+"over": 0.41
+},
+{
+"key": "ecl_01",
+"text": "[calm] 六億年後。太陽は今より約六パーセント明るい。",
+"out": "dub/ja/ecl_01.wav",
+"win": 6.3,
+"dur": 6.3,
+"tempo": 1.067,
+"over": 0.0
+},
+{
+"key": "ecl_02",
+"text": "[hushed] そして、空で何かが起きる。",
+"out": "dub/ja/ecl_02.wav",
+"win": 5.98,
+"dur": 3.91,
+"tempo": 1.0,
+"over": -2.07
+},
+{
+"key": "ecl_03",
+"text": "[curious] 月は毎年約三・八センチ遠ざかる。爪が伸びる速さだ。",
+"out": "dub/ja/ecl_03.wav",
+"win": 8.29,
+"dur": 6.63,
+"tempo": 1.0,
+"over": -1.66
+},
+{
+"key": "ecl_04",
+"text": "[awed] もう遠すぎて、太陽を隠しきれない。皆既日食は珍しくなる。代わりに... これ。炎の輪。",
+"out": "dub/ja/ecl_04.wav",
+"win": 12.55,
+"dur": 12.55,
+"tempo": 1.008,
+"over": 0.0
+},
+{
+"key": "ecl_05",
+"text": "[uneasy] この木々は危うい。太陽が熱くなると、雨と岩が空気から二酸化炭素を奪う。植物の成長に必要なのに。",
+"out": "dub/ja/ecl_05.wav",
+"win": 10.82,
+"dur": 10.7,
+"tempo": 1.0,
+"over": -0.12
+},
+{
+"key": "ecl_06",
+"text": "[thoughtful] 古い研究では、森はこの頃に衰える。新しい研究では、最大あと十億年。どちらにせよ、この森はまばらだ。",
+"out": "dub/ja/ecl_06.wav",
+"win": 10.88,
+"dur": 11.718,
+"tempo": 1.1,
+"over": 0.84
+},
+{
+"key": "ecl_07",
+"text": "[wry] 息はできる。水も少しある。でも食べ物がない。数週間。",
+"out": "dub/ja/ecl_07.wav",
+"win": 7.62,
+"dur": 8.091,
+"tempo": 1.1,
+"over": 0.47
+},
+{
+"key": "oxy_01",
+"text": "[knowing] 十億年後。ここは知っている。今夜の始まりの場所だ。",
+"out": "dub/ja/oxy_01.wav",
+"win": 7.42,
+"dur": 7.12,
+"tempo": 1.0,
+"over": -0.3
+},
+{
+"key": "oxy_02",
+"text": "[serious] 何が起きたのか。植物と海の緑藻は、何億年も二酸化炭素に飢えてきた。酸素を作っているのは、彼らだ。",
+"out": "dub/ja/oxy_02.wav",
+"win": 12.25,
+"dur": 11.15,
+"tempo": 1.0,
+"over": -1.1
+},
+{
+"key": "oxy_03",
+"text": "[grave] ネイチャー・ジオサイエンスの研究は、地球の未来を何十万回も試算した。酸素の豊かな空気は、平均であと約十億年。そして急落する。一気に。三十億年前の空気に戻る。",
+"out": "dub/ja/oxy_03.wav",
+"win": 18.29,
+"dur": 18.29,
+"tempo": 1.048,
+"over": 0.0
+},
+{
+"key": "oxy_04",
+"text": "[sadly] 森の終わり。動物の終わり。微生物より大きなすべての終わり。",
+"out": "dub/ja/oxy_04.wav",
+"win": 7.0,
+"dur": 7.4,
+"tempo": 1.1,
+"over": 0.4
+},
+{
+"key": "oxy_05",
+"text": "[quiet] あなたは？前回の太古代と同じ。数秒で気を失い、約二分後、心臓が止まる。",
+"out": "dub/ja/oxy_05.wav",
+"win": 11.73,
+"dur": 10.0,
+"tempo": 1.0,
+"over": -1.73
+},
+{
+"key": "oxy_06",
+"text": "[ominous] 次は、海だ。",
+"out": "dub/ja/oxy_06.wav",
+"win": 2.12,
+"dur": 1.55,
+"tempo": 1.0,
+"over": -0.57
+},
+{
+"key": "sea_01",
+"text": "[grave] 十億年から二十億年後のどこかで、太陽は海を空へ持ち上げ始めるほど熱くなる。",
+"out": "dub/ja/sea_01.wav",
+"win": 7.69,
+"dur": 7.51,
+"tempo": 1.0,
+"over": -0.18
+},
+{
+"key": "sea_02",
+"text": "[intense] 水蒸気は熱を閉じ込める。熱が増えれば蒸気が増え、蒸気が増えれば熱が増える。大気の上で、日光が水を分解し、宇宙へ逃がす。",
+"out": "dub/ja/sea_02.wav",
+"win": 14.02,
+"dur": 14.02,
+"tempo": 1.007,
+"over": 0.0
+},
+{
+"key": "sea_03",
+"text": "[sadly] 四十億年以上あった海を、地球はいま失っていく。",
+"out": "dub/ja/sea_03.wav",
+"win": 6.08,
+"dur": 4.76,
+"tempo": 1.0,
+"over": -1.32
+},
+{
+"key": "sea_04",
+"text": "[dry] 溺れる心配はない。喉が渇く暇もない。",
+"out": "dub/ja/sea_04.wav",
+"win": 4.81,
+"dur": 4.81,
+"tempo": 1.006,
+"over": 0.0
+},
+{
+"key": "last_01",
+"text": "[bleak] 二十八億年後。海はとうに消え、地表は灼熱の砂漠。",
+"out": "dub/ja/last_01.wav",
+"win": 7.93,
+"dur": 7.93,
+"tempo": 1.019,
+"over": 0.0
+},
+{
+"key": "last_02",
+"text": "[hushed] でも極の近く、地下深くに... まだ少し水がある。",
+"out": "dub/ja/last_02.wav",
+"win": 8.72,
+"dur": 6.76,
+"tempo": 1.0,
+"over": -1.96
+},
+{
+"key": "last_03",
+"text": "[hushed, tender] その中に... 誰かがいる。",
+"out": "dub/ja/last_03.wav",
+"win": 4.21,
+"dur": 3.16,
+"tempo": 1.0,
+"over": -1.05
+},
+{
+"key": "last_04",
+"text": "[tender] 微生物。地球最後の生命。",
+"out": "dub/ja/last_04.wav",
+"win": 4.04,
+"dur": 3.89,
+"tempo": 1.0,
+"over": -0.15
+},
+{
+"key": "last_05",
+"text": "[emotional] 前回見た最初の生命を覚えている？オレンジの空の海の、微生物のマット。三十億年前。生命はこうして始まり、こうして終わる。",
+"out": "dub/ja/last_05.wav",
+"win": 13.93,
+"dur": 14.382,
+"tempo": 1.1,
+"over": 0.45
+},
+{
+"key": "last_06",
+"text": "[sincere, intimate] ここが頭から離れない。今の生き物はすべて、同じ暗号でDNAに設計図をしまう。細菌も、オークも、クジラも、あなたも。",
+"out": "dub/ja/last_06.wav",
+"win": 14.56,
+"dur": 14.56,
+"tempo": 1.031,
+"over": 0.0
+},
+{
+"key": "last_07",
+"text": "[emotional, tender] この細胞は、ほぼ確実に今の生命の子孫。だから同じ暗号を読む。何十億年先、地球最後の生き物は... 家族なのだ。",
+"out": "dub/ja/last_07.wav",
+"win": 13.43,
+"dur": 14.764,
+"tempo": 1.1,
+"over": 1.33
+},
+{
+"key": "last_08",
+"text": "[softly] ここにはいられない。この暑さでは数秒。",
+"out": "dub/ja/last_08.wav",
+"win": 5.06,
+"dur": 4.09,
+"tempo": 1.0,
+"over": -0.97
+},
+{
+"key": "last_09",
+"text": "[quiet] 誰かが生きる、最後の時代だ。",
+"out": "dub/ja/last_09.wav",
+"win": 3.06,
+"dur": 3.06,
+"tempo": 1.01,
+"over": 0.0
+},
+{
+"key": "end_01",
+"text": "[quiet] 誰もいなくても、シミュレーションは続く。惑星のためだけに。",
+"out": "dub/ja/end_01.wav",
+"win": 5.57,
+"dur": 5.57,
+"tempo": 1.068,
+"over": -0.0
+},
+{
+"key": "end_02",
+"text": "[intrigued] 天の川銀河はアンドロメダ銀河と衝突すると聞いたかもしれない。2025年、最新データで何千回もシミュレーションした結果、約半分では百億年以内に合体。残りの半分では... すれ違う。コイントスだ。",
+"out": "dub/ja/end_02.wav",
+"win": 20.61,
+"dur": 20.61,
+"tempo": 1.087,
+"over": 0.0
+},
+{
+"key": "end_03",
+"text": "[serious] でも太陽はコイントスではない。約五十億年後に膨らみ始め、七十五億年後には赤色巨星。表面は今の地球の軌道を超え、今の何千倍も明るい。",
+"out": "dub/ja/end_03.wav",
+"win": 17.77,
+"dur": 16.99,
+"tempo": 1.0,
+"over": -0.78
+},
+{
+"key": "end_04",
+"text": "[softly] 地球は、のみ込まれる。",
+"out": "dub/ja/end_04.wav",
+"win": 2.67,
+"dur": 2.67,
+"tempo": 1.0,
+"over": 0.0
+},
+{
+"key": "today_01",
+"text": "[warm] 今日に戻る。アイコンはすべて緑。生命はみんなここにいる。",
+"out": "dub/ja/today_01.wav",
+"win": 6.73,
+"dur": 7.609,
+"tempo": 1.1,
+"over": 0.88
+},
+{
+"key": "today_02",
+"text": "[thoughtful] 地球の歴史を一日にしてみよう。誕生から、太陽にのみ込まれるまで。",
+"out": "dub/ja/today_02.wav",
+"win": 8.89,
+"dur": 7.21,
+"tempo": 1.0,
+"over": -1.68
+},
+{
+"key": "today_03",
+"text": "[curious] 動物の登場は朝八時五分前ごろ。酸素が尽きるのは十一時ごろ。",
+"out": "dub/ja/today_03.wav",
+"win": 6.57,
+"dur": 6.636,
+"tempo": 1.1,
+"over": 0.07
+},
+{
+"key": "today_04",
+"text": "[amazed, warm] 複雑な生命の持ち時間は約三時間。そして今は... 九時一分前。",
+"out": "dub/ja/today_04.wav",
+"win": 7.33,
+"dur": 7.33,
+"tempo": 1.055,
+"over": -0.0
+},
+{
+"key": "today_05",
+"text": "[sincere, uplifting] 物語の終わりじゃない。一番いいところの真ん中だ。",
+"out": "dub/ja/today_05.wav",
+"win": 5.31,
+"dur": 4.92,
+"tempo": 1.0,
+"over": -0.39
+},
+{
+"key": "today_06",
+"text": "[playful] 一番ひどいと予想した時代は？未来の時代を一つ、一日だけ訪れるなら... どこ？下で教えて。",
+"out": "dub/ja/today_06.wav",
+"win": 11.18,
+"dur": 10.45,
+"tempo": 1.0,
+"over": -0.73
+},
+{
+"key": "outro_01",
+"text": "[intrigued] 次回... もし地球の自転が止まったら？",
+"out": "dub/ja/outro_01.wav",
+"win": 3.77,
+"dur": 3.46,
+"tempo": 1.0,
+"over": -0.31
+},
+{
+"key": "outro_02",
+"text": "[confident] シミュレーション完了。",
+"out": "dub/ja/outro_02.wav",
+"win": 1.98,
+"dur": 1.43,
+"tempo": 1.0,
+"over": -0.55
+}
+]

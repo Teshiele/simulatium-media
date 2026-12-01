@@ -1,0 +1,75 @@
+cold_01|[hushed, awed] Dentro de mil millones de años... abres los ojos en la Tierra.
+cold_02|[uneasy] El Sol es más grande. Más brillante. El cielo se ha vuelto de un extraño blanco dorado, y el mar en el horizonte echa vapor.
+cold_03|[intrigued] Respiras... y algo te resulta muy familiar.
+cold_04|[knowing] Si viste nuestro último episodio, ya has respirado este aire. Tres mil millones de años en el pasado.
+cold_05|[excited] Esta noche vamos hacia adelante. A cada era del futuro de la Tierra... hasta su último día. Y veremos cuánto durarías en cada una.
+cold_06|[ominous] Una de ellas es la última era en la que queda alguien.
+welcome_01|[warm, confident] Bienvenido a Simulatium. Cada simulación se basa en ciencia real. El cambio de esta noche: puedes viajar a cualquier momento del futuro de la Tierra... pero llegas sin nada. Sin traje. Sin herramientas. Solo tú.
+welcome_02|[sincere] Y una regla. La simulación no adivina qué construirá la gente, ni dónde estará. Solo ejecuta lo que la física y la geología pueden predecir. Así que, aterrices donde aterrices... estás solo.
+welcome_sci|[sincere] Cada número viene de investigaciones publicadas. Cuando usemos uno, verás de dónde sale, abajo en la esquina.
+welcome_03|[intrigued] Esos iconos son la vida en la Tierra. Obsérvalos. Cuando se apague el último, la simulación termina.
+welcome_04|[playful] Hoy ya tiene el primer puesto. Así que dinos: ¿qué era del futuro es el peor lugar de toda la lista? Déjalo en los comentarios ahora.
+ice_01|[calm] Dentro de cien mil años. Casi reconocerías este lugar. Los mismos continentes. La misma Luna.
+ice_02|[wonder] Pero mira las estrellas esta noche... el Carro se ha deformado. Las estrellas se han movido.
+ice_03|[curious] Y empieza a hacer frío. La Tierra entra y sale de glaciaciones, con un reloj marcado por su órbita. Los científicos creen que por poco nos libramos de una nueva, antes de la Revolución Industrial.
+ice_04|[intrigued] Por sí sola, la Tierra podría haber vuelto a una glaciación dentro de unos cincuenta mil años. Pero el dióxido de carbono que ya hemos añadido la retrasa. Hasta más o menos aquí.
+ice_05|[serious] Nuestros dos últimos episodios nos enseñaron algo sobre las glaciaciones. Con una tribu, aguantas años. Solo... unos pocos días.
+afar_01|[calm] Dentro de diez millones de años. África oriental.
+afar_02|[excited] Estás al borde de una grieta que parte el continente en dos. Ya ha empezado: en 2005, se abrió una fisura de unos sesenta kilómetros en el desierto de Etiopía en cuestión de días.
+afar_03|[awed] Ahora el mar ha entrado. Estás viendo nacer un océano nuevo. El Cuerno de África se aleja, camino de convertirse en una isla.
+afar_04|[wry] Es espectacular. Y también uno de los lugares más calurosos de la Tierra. Hay agua por todas partes... pero nada es dulce.
+afar_05|[dry] A orillas de un océano recién nacido, mueres de sed. Con este calor, en unos dos días.
+med_01|[warm] Dentro de cincuenta millones de años. El sur de Europa. O lo que era.
+med_02|[amazed] África ha seguido empujando hacia el norte, unos centímetros al año. Y el mar Mediterráneo ha desaparecido. Cerrado. En su lugar: una cordillera del tamaño del Himalaya.
+med_03|[curious] Lo mismo al otro lado del mundo: Australia ha chocado con Asia.
+med_04|[warm, relieved] ¿Y aquí abajo, en los valles? Es el mundo más amable de la lista hasta ahora. Ríos. Plantas. Veranos suaves.
+med_05|[hopeful] Nadie que te ayude. Sin herramientas. Pero con agua dulce y comida que puedes encontrar, meses.
+med_06|[wistful] Disfrútalo. Es la última vez que la Tierra será tan amable.
+sub_01|[warm, playful] Y si te está gustando el viaje, suscríbete. Porque en la próxima parada empieza el calor.
+pan_01|[grave] Dentro de doscientos cincuenta millones de años. Todos los continentes han vuelto a chocar entre sí.
+pan_02|[intrigued] Los científicos lo llaman Pangea Última. Una sola masa de tierra sobre el ecuador.
+pan_03|[curious] La Luna también se ha alejado. Frena el giro de la Tierra. Aquí, un día dura unas veinticinco horas.
+pan_04|[serious] Científicos del clima en Bristol hicieron los primeros modelos de este mundo con superordenadores. El Sol es más fuerte. Los volcanes expulsan dióxido de carbono. Y el centro de un continente así queda muy lejos de cualquier brisa marina.
+pan_05|[tense] Casi toda la tierra supera los cuarenta grados. Y sigue subiendo.
+pan_06|[serious] Tu cuerpo se enfría sudando. Pero si el aire es lo bastante caliente y húmedo, el sudor no se evapora. Y entonces nada puede enfriarte. Ni la sombra. Ni el agua.
+pan_07|[quiet, ominous] Aquí fuera, tienes horas.
+pan_08|[sober] Según el estudio, solo entre el ocho y el veinticinco por ciento de este supercontinente es habitable para mamíferos. Sobre todo las costas frescas.
+pan_09|[determined] Tras cincuenta y cinco millones de años al mando, los mamíferos quedan arrinconados. Pero la vida no ha terminado. Todavía no.
+ecl_01|[calm] Dentro de seiscientos millones de años. El Sol brilla un seis por ciento más que el que conoces.
+ecl_02|[hushed] Y algo está pasando en el cielo.
+ecl_03|[curious] Cada año, la Luna se aleja de la Tierra unos tres coma ocho centímetros. Más o menos lo que crecen tus uñas.
+ecl_04|[awed] Ahora ya está tan lejos que no siempre puede tapar el Sol. Los eclipses totales escasean. En su lugar... esto. Un anillo de fuego.
+ecl_05|[uneasy] Y estos árboles sufren. Al calentarse el Sol, la lluvia y las rocas retiran poco a poco el dióxido de carbono del aire. Y las plantas lo necesitan.
+ecl_06|[thoughtful] Estudios antiguos decían que los bosques fallarían por ahora. Uno nuevo les da hasta mil millones de años más. Aun así, este bosque está ralo.
+ecl_07|[wry] Puedes respirar. Puedes encontrar algo de agua. Pero casi no hay nada que comer. Semanas.
+oxy_01|[knowing] Dentro de mil millones de años. Ya hemos estado aquí. Aquí empezamos esta noche.
+oxy_02|[serious] Esto es lo que pasó. Las plantas y las algas verdes del mar llevan cientos de millones de años hambrientas de dióxido de carbono. Y son ellas las que producen el oxígeno.
+oxy_03|[grave] Un estudio en Nature Geoscience simuló el futuro de la Tierra cientos de miles de veces. De media, el aire rico en oxígeno dura unos mil millones de años más. Luego se desploma. Rápido. Vuelve a como era hace tres mil millones de años.
+oxy_04|[sadly] Es el fin de los bosques. El fin de los animales. De todo lo que sea más grande que un microbio.
+oxy_05|[quiet] ¿Y para ti? Lo mismo que en el Arcaico de nuestro último episodio. Te desmayas en segundos. Unos dos minutos después, tu corazón se para.
+oxy_06|[ominous] Y los océanos son los siguientes.
+sea_01|[grave] Entre mil y dos mil millones de años en el futuro, el Sol calienta lo bastante para empezar a subir los océanos al cielo.
+sea_02|[intense] El vapor de agua atrapa el calor. Más calor, más vapor. Más vapor, más calor. Y en lo alto de la atmósfera, la luz del Sol rompe el agua y esta se escapa al espacio.
+sea_03|[sadly] La Tierra ha tenido océanos durante más de cuatro mil millones de años. Ahora los está perdiendo.
+sea_04|[dry] No tienes que preocuparte por ahogarte. Ni siquiera te da tiempo a tener sed.
+last_01|[bleak] Dentro de dos mil ochocientos millones de años. Los océanos ya no existen. La superficie es un desierto abrasador.
+last_02|[hushed] Pero aquí abajo, cerca del polo, a gran profundidad... aún queda un poco de agua.
+last_03|[hushed, tender] Y en ella... alguien.
+last_04|[tender] Microbios. La última vida de la Tierra.
+last_05|[emotional] ¿Recuerdas la primera vida que viste en nuestro último episodio? Tapetes de microbios en un mar bajo un cielo naranja, hace tres mil millones de años. La vida en la Tierra empezó así. Y así va a terminar.
+last_06|[sincere, intimate] Y esta es la parte en la que no dejo de pensar. Todo ser vivo de hoy guarda sus instrucciones en el ADN, con el mismo código. Bacterias. Robles. Ballenas. Tú.
+last_07|[emotional, tender] Estas células casi seguro que descienden de la vida actual. Así que leen ese mismo código. Dentro de miles de millones de años, el último ser vivo de la Tierra... es familia.
+last_08|[softly] No puedes quedarte. Con este calor, segundos.
+last_09|[quiet] Esta es la última era en la que queda alguien.
+end_01|[quiet] Sin nadie, la simulación sigue en marcha. Solo para el planeta.
+end_02|[intrigued] Quizá hayas oído que nuestra galaxia chocará con la galaxia de Andrómeda. En 2025, los astrónomos hicieron miles de simulaciones con los datos más recientes. En la mitad, las galaxias se fusionan en diez mil millones de años. En la otra mitad... no se tocan. Es cara o cruz.
+end_03|[serious] Pero el Sol no es cara o cruz. Dentro de unos cinco mil millones de años, empieza a hincharse. Y a los siete mil quinientos millones, es una gigante roja. Su superficie llega más allá de la órbita actual de la Tierra. Miles de veces más brillante que ahora.
+end_04|[softly] Y la Tierra es engullida.
+today_01|[warm] Y de vuelta a hoy. Todos los iconos están en verde. Todas las formas de vida siguen aquí.
+today_02|[thoughtful] Pongamos toda la historia de la Tierra en un solo día. Desde que se formó, hasta que el Sol se la traga.
+today_03|[curious] Los animales aparecen hacia las ocho menos cinco de la mañana. El oxígeno se acaba hacia las once.
+today_04|[amazed, warm] La vida compleja tiene unas tres horas del día terrestre. Y ahora mismo... son las nueve menos un minuto.
+today_05|[sincere, uplifting] No vives cerca del final de la historia. Estás en mitad de la mejor parte.
+today_06|[playful] Entonces, ¿qué era pensaste que sería la peor? Y si pudieras visitar una sola era del futuro, durante un día... ¿cuál sería? Cuéntanoslo abajo.
+outro_01|[intrigued] La próxima vez... ¿y si la Tierra dejara de girar?
+outro_02|[confident] Simulación completada.
