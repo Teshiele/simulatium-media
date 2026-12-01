@@ -190,3 +190,11 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 
 ## Era/location labels (Tesh, 1 Dec, after Ep 3)
 Viewers need to know which era/place they're in. Frames stay language-neutral, so label with: (1) a big numeric date card at each section start (e.g. −700 000 000, plus the sim chip), and (2) the era name as a localized caption cue at each section start in every SRT (e.g. "[SNOWBALL EARTH]"), with chapters matching. Plan this at script stage.
+
+## Ep 4 lessons (1 Dec 2026)
+- 4K upload master: size the bitrate from the runtime so it lands ~330–380 MiB (under the 400 MiB chat limit / ~440 MiB rule). Ep 4: 3.6 Mb/s for 12:14 → 327.9 MiB.
+- Veo: seated shots → "hands resting flat on his knees the whole time", waist-up (else shoes + pointing); "only white water vapour, no fire, no explosion" for steam.
+- Keyframes: ask for a "completely blank glowing cyan screen, no digits"; restate the pyjamas on every edit/recompose prompt; eclipses can draw a halo over his head.
+- Globes drift onto today's continents: check geography; hflip or re-roll.
+- Shots share a line by usable (post-trim) seconds; add H3 alternate-angle cutaways where a line exceeds 1.8× its clips.
+- Dubs: draft ja/fr/ar ~15% shorter than English; run dubdrift.py; jump check per channel.
