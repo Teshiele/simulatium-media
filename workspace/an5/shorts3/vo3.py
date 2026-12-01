@@ -1,0 +1,40 @@
+"""Ep 3 Short scripts (science from claude/Simulatium_Ep3_science_sheet.md). Hook in second one, a beat every 2-4 s,
+last line runs straight back into the first. One continuous Isla take each."""
+VO = {
+ 'asteroid': [
+  "[tense] That flash? That was the asteroid. Three thousand kilometres away.",
+  "[building] Ten kilometres of rock just hit the Earth. And out here... you think you're safe.",
+  "[urgent] You're not. Rock blasted into space is coming back down. Millions of pieces, burning as they fall.",
+  "[awed, building] The whole sky starts to glow, fifty times brighter than daylight.",
+  "[urgent] The forest ignites. The dinosaurs run. There's nowhere to run to.",
+  "[low] You have about an hour.",
+  "[whispers] And it all starts... with that flash.",
+ ],
+ 'snowball': [
+  "[tense] Minus fifty. The whole planet is frozen.",
+  "[awed] Ice from the poles to the equator. Snowball Earth, seven hundred million years ago.",
+  "[urgent] Your pyjamas won't last long out here. But that's not your problem.",
+  "[low, ominous] It isn't the cold that kills you.",
+  "[urgent] There's barely any oxygen in this air. At levels this low, people black out in about forty seconds.",
+  "[quiet] You won't even feel it coming.",
+  "[whispers] You'll go down still thinking about the cold...",
+ ],
+ 'dunk': [
+  "[tense] Don't go in the water.",
+  "[intrigued] Three hundred and seventy-five million years ago, the first forests are growing on land.",
+  "[dread, building] But the sea belongs to this. Dunkleosteus. As long as a car, with a head covered in armour.",
+  "[low] It has no real teeth. Its jaws are bones sharpened into blades, and they close like guillotines.",
+  "[urgent] On land, you'd last weeks. In this water...",
+  "[flat] about as long as it takes to notice it.",
+  "[whispers] So whatever you do...",
+ ],
+ 'titanoboa': [
+  "[tense] That's not a log.",
+  "[building] Fifty-nine million years ago, this was the hottest rainforest on Earth. Over thirty degrees, day and night.",
+  "[awed] And it grew the biggest snake that ever lived. Titanoboa.",
+  "[building] Thirteen metres long. Over a tonne. Heavier than a car.",
+  "[intrigued] Scientists use its size like a thermometer. Only a world this hot could grow a snake this big.",
+  "[dread] And the river you're standing in... is its home.",
+  "[whispers] So that log you're about to step over...",
+ ],
+}
