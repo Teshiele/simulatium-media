@@ -10,7 +10,7 @@ SD = '/home/claude/an5/ep3/sfx/sd'; CL = '/home/claude/an5/ep3/clean/sfx/sd'
 os.chdir('/home/claude/an5/shorts3')
 EDL = {
  'asteroid': [('S1', .6, 2.0), ('S2', 0, 2.4), ('S3', .5, 2.9), ('S1', 3.6, 2.4), ('S3', 3.3, 3.1), ('S4', 0, 2.4), ('S5', 0, 1.3),
-              ('S2', 3.0, 3.55), ('S5', 1.4, 3.6), ('S6', 0, 1.7), ('S4', 0.2, 1.5), ('S6', 3.75, 2.25)],   # v2: last line ends on "with" -> loops into "That flash"
+              ('S2', 3.0, 3.55), ('S5', 1.4, 3.6), ('S6', 0, 1.7), ('S4', 0.2, 1.5), ('S6', 4.11, 1.89)],   # v2: last line ends on "with" -> loops into "That flash"
  'snowball': [('F1', 0, 1.6), ('F2', 0, 5.0), ('F3', 0, 3.5), ('F1', 1.6, 3.8), ('F4', 0, 4.6), ('F5', 0, 3.6), ('F3', 3.5, 2.3), ('F6', 1.8, 4.2)],
  'dunk': [('D1', 0, 1.6), ('D2', 0, 5.3), ('D5', 0, 2.2), ('D3', 0, 4.8), ('D4', 0, 6.3), ('D1', 1.6, 2.8), ('D5', 2.2, 3.7), ('D6', 3.6, 2.4)],
  'titanoboa': [('T1', 0, 1.4), ('T2', 0, 4.6), ('T1', 1.4, 2.7), ('T3', 0, 3.0), ('T4', 0, 1.3), ('T5', 0, 4.0), ('T4', 1.3, 2.7), ('T3', 3.0, 3.0),
@@ -35,6 +35,7 @@ BED = {'asteroid': [('e_crackle_embers', 15.2, -10)], 'snowball': [('e_cold_wind
 CHIP = {'asteroid': '−66 Ma', 'snowball': '−700 Ma', 'dunk': '−375 Ma', 'titanoboa': '−59 Ma'}
 FIX = {'kilometers': 'kilometres', 'meters': 'metres', 'pajamas': 'pyjamas', 'armor': 'armour', 'ton,': 'tonne,'}
 LOOPFADE = 0.2; VO_T0 = 0.05
+VOEND = {'asteroid': 28.70}   # Tesh 1 Dec: no pause after the last word -> loop runs straight into the first
 
 
 def sh(a): subprocess.run(['ffmpeg', '-v', 'error', '-y', *a], check=True)
@@ -103,8 +104,12 @@ def chip(name):
 def build(name):
     edl = EDL[name]; T = round(sum(e[2] for e in edl), 3); N = int(T * SR)
     vo = f'vo/{name}_t.wav'
+    global VO_T0
+    VO_T0 = 0.0 if name in VOEND else 0.05
+    if name in VOEND:
+        e = VOEND[name]; sh(['-i', vo, '-af', f'atrim=0:{e},afade=out:st={e-0.03}:d=0.03', f'build/{name}_vo.wav']); vo = f'build/{name}_vo.wav'
     vo_len = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', vo], capture_output=True, text=True).stdout)
-    assert vo_len + VO_T0 < T - 0.05, (name, vo_len, T)
+    assert vo_len + VO_T0 <= T + 0.001, (name, vo_len, T)
     ins, vf, af = [], [], []
     for i, (c, a, d) in enumerate(edl):
         ins += ['-ss', f'{a:.3f}', '-t', f'{d + 0.1:.3f}', '-i', f'clips/{c}.mp4']
