@@ -8,7 +8,7 @@ VO = {
   "[awed, building] The whole sky starts to glow, fifty times brighter than daylight.",
   "[urgent] The forest ignites. The dinosaurs run. There's nowhere to run to.",
   "[low] You have about an hour.",
-  "[whispers] And it all starts... with that flash.",
+  "[whispers] And it all starts... with",
  ],
  'snowball': [
   "[tense] Minus fifty. The whole planet is frozen.",

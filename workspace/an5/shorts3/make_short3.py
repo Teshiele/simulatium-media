@@ -9,8 +9,8 @@ SR = 48000; FPS = 24; W, H = 1080, 1920
 SD = '/home/claude/an5/ep3/sfx/sd'; CL = '/home/claude/an5/ep3/clean/sfx/sd'
 os.chdir('/home/claude/an5/shorts3')
 EDL = {
- 'asteroid': [('S1', .6, 2.0), ('S2', 0, 2.6), ('S3', .5, 2.8), ('S1', 3.6, 2.4), ('S3', 3.3, 3.2), ('S4', 0, 2.4), ('S5', 0, 1.4),
-              ('S2', 3.0, 3.5), ('S5', 1.4, 4.0), ('S6', 0, 1.7), ('S6', 1.7, 4.3)],
+ 'asteroid': [('S1', .6, 2.0), ('S2', 0, 2.4), ('S3', .5, 2.9), ('S1', 3.6, 2.4), ('S3', 3.3, 3.1), ('S4', 0, 2.4), ('S5', 0, 1.3),
+              ('S2', 3.0, 3.55), ('S5', 1.4, 3.6), ('S6', 0, 1.7), ('S4', 0.2, 1.5), ('S6', 3.75, 2.25)],   # v2: last line ends on "with" -> loops into "That flash"
  'snowball': [('F1', 0, 1.6), ('F2', 0, 5.0), ('F3', 0, 3.5), ('F1', 1.6, 3.8), ('F4', 0, 4.6), ('F5', 0, 3.6), ('F3', 3.5, 2.3), ('F6', 1.8, 4.2)],
  'dunk': [('D1', 0, 1.6), ('D2', 0, 5.3), ('D5', 0, 2.2), ('D3', 0, 4.8), ('D4', 0, 6.3), ('D1', 1.6, 2.8), ('D5', 2.2, 3.7), ('D6', 3.6, 2.4)],
  'titanoboa': [('T1', 0, 1.4), ('T2', 0, 4.6), ('T1', 1.4, 2.7), ('T3', 0, 3.0), ('T4', 0, 1.3), ('T5', 0, 4.0), ('T4', 1.3, 2.7), ('T3', 3.0, 3.0),
@@ -18,9 +18,9 @@ EDL = {
 }
 # designed hits: (time, file, gain dB, sub?)  sub=True adds a synthesized sub drop under it
 HITS = {
- 'asteroid': [(0.55, 'h_flash_boom', 2, True), (2.0, 'h_shockwave', -2, True), (4.6, 'h_whoosh_big', -4, False), (9.75, 'h_meteor_hits', -1, False),
-              (13.0, 'h_meteor_hits', -3, False), (15.4, 'h_firestorm', -3, False), (16.8, 'h_eruption_big', -2, True), (20.3, 'h_firestorm', 0, False),
-              (22.6, 'h_dino_stomp', -4, False), (25.9, 'h_boom_cine', 1, True), (24.3, 'h_riser', -8, False)],
+ 'asteroid': [(0.55, 'h_flash_boom', 2, True), (2.0, 'h_shockwave', -2, True), (4.4, 'h_whoosh_big', -4, False), (9.7, 'h_meteor_hits', -1, False),
+              (12.8, 'h_meteor_hits', -3, False), (15.2, 'h_firestorm', -3, False), (16.5, 'h_eruption_big', -2, True), (20.0, 'h_firestorm', 0, False),
+              (22.3, 'h_dino_stomp', -4, False), (25.35, 'h_boom_cine', 1, True), (23.7, 'h_riser', -8, False)],
  'snowball': [(0.05, 'e_ice_groan', -4, True), (1.6, 'h_whoosh_big', -6, False), (6.6, 'h_ice_break', -6, False), (12.4, 'h_riser', -6, False),
               (13.85, 'h_boom_cine', 0, True), (18.5, 'h_quake', -10, False), (22.1, 'h_whoosh_big', -10, False), (24.4, 'h_boom_cine', -6, True)],
  'dunk': [(0.05, 'h_water_slam', -8, False), (6.9, 'h_roar_low', -4, True), (9.05, 'h_boom_cine', 0, True), (9.1, 'c_big_swim', -2, False),
@@ -30,7 +30,7 @@ HITS = {
                (13.0, 'h_water_surge', -3, True), (17.0, 'c_snake_flick', 0, False), (19.7, 'c_coils', -2, False), (21.0, 'h_riser', -8, False),
                (22.65, 'h_boom_cine', -2, True)],
 }
-BED = {'asteroid': [('e_crackle_embers', 15.4, -10)], 'snowball': [('e_cold_wind', 0, -8)], 'dunk': [('e_underwater', 6.9, -12)],
+BED = {'asteroid': [('e_crackle_embers', 15.2, -10)], 'snowball': [('e_cold_wind', 0, -8)], 'dunk': [('e_underwater', 6.9, -12)],
        'titanoboa': [('e_jungle_drip', 0, -12), ('e_heat_wind', 0, -14)]}
 CHIP = {'asteroid': '−66 Ma', 'snowball': '−700 Ma', 'dunk': '−375 Ma', 'titanoboa': '−59 Ma'}
 FIX = {'kilometers': 'kilometres', 'meters': 'metres', 'pajamas': 'pyjamas', 'armor': 'armour', 'ton,': 'tonne,'}
