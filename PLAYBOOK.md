@@ -181,3 +181,9 @@ Work through the stages in order. Each one ends in a **gate**; don't start the n
 3. Multi-era episodes: round gold-ringed medallions (~250 px on a 2560 canvas) on an arc, in time order, with clear space under "PRESENTS". At most one medallion may contain the hero. Crop each medallion tight on a recognisable subject.
 4. Backgrounds are episode keyframes (no new credits). Scripts: an5/ep3/thumb/poster2.py, eras.py, medal.py (fonts from npm @fontsource/cinzel and cormorant-garamond, copied to thumb/fonts).
 5. Ep 3 choice: lead A8b (arc over the meteor-storm forest), Test & Compare A3b (arc over the asteroid strike).
+
+
+## Shorts loop rules (Ep 3, Tesh 1 Dec)
+1. The last line ends on the bridging word that runs into the first line ("…and it all starts with" → "That flash?").
+2. No pause at the seam: trim the narration to the end of the last word (no breath), start the first line at 0.0 s, and end the Short right after the last word.
+3. Close the picture loop with a Veo end frame equal to the first keyframe.
